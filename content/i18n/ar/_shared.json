@@ -3,6 +3,10 @@
   "en": "Previous photo",
   "t": "الصورة السابقة"
  },
+ "15c61d430df1": {
+  "en": "You’re using the installed app.",
+  "t": "أنت تستخدم التطبيق المثبَّت."
+ },
  "3cc6e124a8e4": {
   "en": "Text size",
   "t": "حجم النص"
@@ -15,6 +19,10 @@
   "en": "Language",
   "t": "اللغة"
  },
+ "9e3f4c60afcd": {
+  "en": "No install button? Open this page in Chrome (⋮ → Open in Chrome), then ⋮ → Install app.",
+  "t": "لا يوجد زر تثبيت؟ افتح هذه الصفحة في Chrome (⋮ ← فتح في Chrome)، ثم ⋮ ← تثبيت التطبيق."
+ },
  "b7ac1c49db50": {
   "en": "Enlarge",
   "t": "تكبير"
@@ -23,9 +31,17 @@
   "en": "Close",
   "t": "إغلاق"
  },
+ "bd1cf21678f6": {
+  "en": "Installed! Open it from your home screen or app list.",
+  "t": "تم التثبيت! افتحه من الشاشة الرئيسية أو قائمة التطبيقات."
+ },
  "c7f73bb54d92": {
   "en": "Settings",
   "t": "الإعدادات"
+ },
+ "ccd62e5d37a0": {
+  "en": "To install it, open this page in Chrome, Edge or Samsung Internet. On iPhone or iPad: Share, then Add to Home Screen.",
+  "t": "لتثبيته، افتح هذه الصفحة في Chrome أو Edge أو Samsung Internet. على iPhone أو iPad: مشاركة ← إضافة إلى الشاشة الرئيسية."
  },
  "cf01481f626d": {
   "en": "Privacy",
@@ -39,6 +55,14 @@
   "en": "Want a language added?",
   "t": "هل تريد إضافة لغة؟"
  },
+ "d5636c56abfd": {
+  "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
+  "t": "على iPhone أو iPad: اضغط مشاركة، ثم إضافة إلى الشاشة الرئيسية."
+ },
+ "e5f79aa13bd5": {
+  "en": "Install app",
+  "t": "تثبيت التطبيق"
+ },
  "e9b450d14bc2": {
   "en": "Done",
   "t": "تم"
@@ -46,6 +70,10 @@
  "f254171c8443": {
   "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/Superb-Hawk/#privacy\">Privacy</a>.",
   "t": "صُنع بمساعدة الذكاء الاصطناعي انطلاقًا من أعمال المؤلف الأصلية: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">الإفصاح عن الذكاء الاصطناعي</a>. <a href=\"/Superb-Hawk/#privacy\">الخصوصية</a>."
+ },
+ "fc4a695f02a8": {
+  "en": "App",
+  "t": "التطبيق"
  },
  "fe6687820101": {
   "en": "Next photo",

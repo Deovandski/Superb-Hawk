@@ -7,6 +7,7 @@ Copy one into another repo as is.
 | Component | What it is | Used on |
 |---|---|---|
 | [GodotGame.astro](GodotGame.astro) | A browser game (a Godot web export or any game page) behind a press-to-play cover: nothing loads until play is pressed, then it opens in a frame with a Full screen button and a link to the game on its own. Adapted from Deovandski/Deovandski's `YouTube.astro`. | v1 and v2 pages |
+| [InstallApp.astro](InstallApp.astro) | An "Install app" button for an installable site (PWA): shown only when the browser can install it right now, otherwise a short line on how (open in Chrome on Android, Share → Add to Home Screen on iPhone), and "You're using the installed app" inside the app. Copied unchanged from Deovandski/Deovandski. | Settings dialog (#1) |
 | [PhotoViewer.astro](PhotoViewer.astro) | The one photo viewer (lightbox) for a page: every content picture, gallery button and link to an image file opens in it, with its caption and date; ‹ › between pictures. From Deovandski/Deovandski, with translatable words and dates in the page's language. | Every page (in `Base.astro`) |
 
 ## PhotoViewer
@@ -61,3 +62,22 @@ import GodotGame from './reusable/GodotGame.astro';
 
 Theme with `--game-accent`, `--game-on-accent`, `--game-text`, `--game-muted`, `--game-width` and `--game-radius`.
 After it loads, the game gets the keyboard focus. Every word is a prop, so translated pages translate it.
+
+## InstallApp
+
+An "Install app" button for a site that's installable (a web app manifest and a service worker). The browser fires
+`beforeinstallprompt` when the site can be installed; a tiny inline script keeps that event, and the button calls its
+`prompt()`. When the browser can't install it right now, a short line says how: on Android, open the page in Chrome (links
+opened from WhatsApp, Instagram or Gmail land in a viewer with no install option); on iPhone and iPad, Share → Add to
+Home Screen; elsewhere, which browsers can. Inside the installed app it says so. Nothing is saved.
+
+```astro
+<InstallApp />
+```
+
+| Prop | Default | |
+|---|---|---|
+| `text` | | Replace any of its words: `install`, `installed`, `done`, `android`, `ios`, `other`. |
+
+Theme with `--install-accent`, `--install-ink` and `--install-muted`. Its words sit in a hidden block in its markup, so
+the site's translations reach them.

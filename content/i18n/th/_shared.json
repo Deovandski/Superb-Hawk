@@ -3,6 +3,10 @@
   "en": "Previous photo",
   "t": "รูปก่อนหน้า"
  },
+ "15c61d430df1": {
+  "en": "You’re using the installed app.",
+  "t": "คุณกำลังใช้แอปที่ติดตั้งแล้ว"
+ },
  "3cc6e124a8e4": {
   "en": "Text size",
   "t": "ขนาดตัวอักษร"
@@ -15,6 +19,10 @@
   "en": "Language",
   "t": "ภาษา"
  },
+ "9e3f4c60afcd": {
+  "en": "No install button? Open this page in Chrome (⋮ → Open in Chrome), then ⋮ → Install app.",
+  "t": "ไม่เห็นปุ่มติดตั้ง? เปิดหน้านี้ใน Chrome (⋮ → เปิดใน Chrome) แล้ว ⋮ → ติดตั้งแอป"
+ },
  "b7ac1c49db50": {
   "en": "Enlarge",
   "t": "ขยาย"
@@ -23,9 +31,17 @@
   "en": "Close",
   "t": "ปิด"
  },
+ "bd1cf21678f6": {
+  "en": "Installed! Open it from your home screen or app list.",
+  "t": "ติดตั้งแล้ว! เปิดได้จากหน้าจอโฮมหรือรายการแอป"
+ },
  "c7f73bb54d92": {
   "en": "Settings",
   "t": "การตั้งค่า"
+ },
+ "ccd62e5d37a0": {
+  "en": "To install it, open this page in Chrome, Edge or Samsung Internet. On iPhone or iPad: Share, then Add to Home Screen.",
+  "t": "หากต้องการติดตั้ง ให้เปิดหน้านี้ใน Chrome, Edge หรือ Samsung Internet บน iPhone หรือ iPad: แชร์ → เพิ่มไปยังหน้าจอโฮม"
  },
  "cf01481f626d": {
   "en": "Privacy",
@@ -39,6 +55,14 @@
   "en": "Want a language added?",
   "t": "อยากให้เพิ่มภาษาไหม?"
  },
+ "d5636c56abfd": {
+  "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
+  "t": "บน iPhone หรือ iPad: แตะแชร์ แล้วเพิ่มไปยังหน้าจอโฮม"
+ },
+ "e5f79aa13bd5": {
+  "en": "Install app",
+  "t": "ติดตั้งแอป"
+ },
  "e9b450d14bc2": {
   "en": "Done",
   "t": "เสร็จ"
@@ -46,6 +70,10 @@
  "f254171c8443": {
   "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/Superb-Hawk/#privacy\">Privacy</a>.",
   "t": "สร้างขึ้นด้วยความช่วยเหลือของ AI จากผลงานต้นฉบับของผู้เขียน: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">การเปิดเผยการใช้ AI</a> <a href=\"/Superb-Hawk/#privacy\">ความเป็นส่วนตัว</a>"
+ },
+ "fc4a695f02a8": {
+  "en": "App",
+  "t": "แอป"
  },
  "fe6687820101": {
   "en": "Next photo",
