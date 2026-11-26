@@ -1,4 +1,8 @@
 {
+ "09972524c11e": {
+  "en": "Previous photo",
+  "t": "Photo précédente"
+ },
  "3cc6e124a8e4": {
   "en": "Text size",
   "t": "Taille du texte"
@@ -7,21 +11,17 @@
   "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">MIT license</a>.",
   "t": "Réalisé par <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code sous <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">licence MIT</a>."
  },
- "62bce9422ff2": {
-  "en": "Main",
-  "t": "Principal"
- },
- "6b21fb791ac0": {
-  "en": "About",
-  "t": "À propos"
- },
- "70440046a3dc": {
-  "en": "Notes",
-  "t": "Notes"
- },
  "89b86ab0e66f": {
   "en": "Language",
   "t": "Langue"
+ },
+ "b7ac1c49db50": {
+  "en": "Enlarge",
+  "t": "Agrandir"
+ },
+ "bbfa773e5a63": {
+  "en": "Close",
+  "t": "Fermer"
  },
  "c7f73bb54d92": {
   "en": "Settings",
@@ -30,6 +30,10 @@
  "cf01481f626d": {
   "en": "Privacy",
   "t": "Confidentialité"
+ },
+ "d01d900383e4": {
+  "en": "Photo",
+  "t": "Photo"
  },
  "d36880a182c5": {
   "en": "Want a language added?",
@@ -42,5 +46,9 @@
  "f254171c8443": {
   "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/Superb-Hawk/#privacy\">Privacy</a>.",
   "t": "Réalisé avec l'aide de l'IA à partir des originaux de l'auteur : <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">déclaration sur l'IA</a>. <a href=\"/Superb-Hawk/#privacy\">Confidentialité</a>."
+ },
+ "fe6687820101": {
+  "en": "Next photo",
+  "t": "Photo suivante"
  }
 }

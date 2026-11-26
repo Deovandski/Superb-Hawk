@@ -1,0 +1,130 @@
+{
+ "06bec7698f6e": {
+  "en": "Kept on purpose",
+  "t": "जानबूझकर रखी गई बातें"
+ },
+ "0d6a87aaeec9": {
+  "en": "<strong>Fonts:</strong> free look-alikes of Arial and Segoe UI Mono.",
+  "t": "<strong>फ़ॉन्ट:</strong> Arial और Segoe UI Mono जैसे दिखने वाले मुफ़्त फ़ॉन्ट।"
+ },
+ "13936eed9070": {
+  "en": "v1 is a museum piece, so these 2014 behaviours were kept rather than fixed. v2 is where they're fixed.",
+  "t": "v1 एक संग्रहालय की चीज़ है, इसलिए 2014 के ये व्यवहार ठीक करने के बजाय वैसे ही रखे गए। सुधार v2 में हैं।"
+ },
+ "2080c2d144a9": {
+  "en": "The debug text (next spawn and background lists) is on screen, as in every 2014 screenshot.",
+  "t": "डीबग टेक्स्ट (अगली बार आना और पृष्ठभूमि की सूचियाँ) स्क्रीन पर है, जैसा 2014 के हर स्क्रीनशॉट में है।"
+ },
+ "216bca227fe3": {
+  "en": "Fly into the small birds (light blue, green, dark blue) for points. Bigger birds, telephone poles, windmills, buildings and helicopters cost 20 points and one block of the stamina bar.",
+  "t": "अंक पाने के लिए छोटे पक्षियों (हल्के नीले, हरे, गहरे नीले) में उड़ें। बड़े पक्षी, टेलीफ़ोन के खंभे, पवनचक्कियाँ, इमारतें और हेलीकॉप्टर 20 अंक और स्टैमिना बार का एक खाना कम कर देते हैं।"
+ },
+ "24d3b3b59118": {
+  "en": "<a href=\"/Superb-Hawk/\">Home</a> › v1",
+  "t": "<a href=\"/Superb-Hawk/\">होम</a> › v1"
+ },
+ "258e0023624e": {
+  "en": "Play Superb Hawk v1 (2014)",
+  "t": "Superb Hawk v1 (2014) खेलें"
+ },
+ "3305f94a572e": {
+  "en": "Hold the mouse or a finger to climb, let go to fall. Esc or the Back key leaves a screen. D hides the debug text.",
+  "t": "ऊपर जाने के लिए माउस या उँगली दबाए रखें, गिरने के लिए छोड़ दें। Esc या Back बटन स्क्रीन से बाहर ले जाता है। D डीबग टेक्स्ट छिपाता है।"
+ },
+ "332b2b619621": {
+  "en": "The music button waits 12 seconds before it can be pressed again.",
+  "t": "संगीत बटन एक बार दबाने के बाद 12 सेकंड तक फिर नहीं दबता।"
+ },
+ "361de14fd6eb": {
+  "en": "Superb Hawk v1 (2014)",
+  "t": "Superb Hawk v1 (2014)"
+ },
+ "3f6a0a9254b0": {
+  "en": "<strong>Tutorial</strong> shows the 2014 help screen. The speaker in the corner turns the music off and on.",
+  "t": "<strong>Tutorial</strong> 2014 की मदद स्क्रीन दिखाता है। कोने का स्पीकर संगीत बंद और चालू करता है।"
+ },
+ "409edc1c6f7b": {
+  "en": "v1: the 2014 game, as it was · Superb Hawk",
+  "t": "v1: 2014 का गेम, जैसा था · Superb Hawk"
+ },
+ "4ec00394908f": {
+  "en": "How to play",
+  "t": "कैसे खेलें"
+ },
+ "5860b90cff99": {
+  "en": "Difficulty keeps climbing between games; it only resets when the page reloads.",
+  "t": "कठिनाई खेलों के बीच बढ़ती रहती है; सिर्फ़ पेज दोबारा लोड करने पर शुरू से होती है।"
+ },
+ "5d37af2a54c4": {
+  "en": "Loads the game (about 14 MB, once for both versions) when you press play",
+  "t": "प्ले दबाने पर गेम लोड होता है (लगभग 14 MB, दोनों संस्करणों के लिए एक ही बार)"
+ },
+ "5efada0e1f1b": {
+  "en": "<strong>Music:</strong> the 2014 songs were licensed tracks whose license doesn't allow sharing the files, so v1 plays two new tunes in their place.",
+  "t": "<strong>संगीत:</strong> 2014 के गाने लाइसेंस वाले थे, जिनका लाइसेंस फ़ाइलें साझा करने की अनुमति नहीं देता, इसलिए v1 उनकी जगह दो नई धुनें बजाता है।"
+ },
+ "5f05fdccd529": {
+  "en": "<strong>Play</strong> starts the flight. Hold to climb; the longer you hold, the faster Hawk rises. Let go and he falls faster and faster.",
+  "t": "<strong>Play</strong> से उड़ान शुरू होती है। ऊपर जाने के लिए दबाए रखें; जितनी देर दबाएँगे, हॉक उतनी तेज़ी से ऊपर जाएगा। छोड़ने पर वह और तेज़ी से गिरता जाता है।"
+ },
+ "5fd3b61b463a": {
+  "en": "What's different",
+  "t": "क्या अलग है"
+ },
+ "651393bc3cef": {
+  "en": "The red bigger bird was added to the game twice, so it flies twice as fast.",
+  "t": "लाल बड़ा पक्षी गेम में दो बार जोड़ा गया था, इसलिए वह दोगुनी तेज़ी से उड़ता है।"
+ },
+ "7c9f77ee7abf": {
+  "en": "Every obstacle that leaves the screen is worth 10 points; every small bird that gets away costs 20.",
+  "t": "स्क्रीन से बाहर जाने वाली हर बाधा 10 अंक देती है; बच निकलने वाला हर छोटा पक्षी 20 अंक घटाता है।"
+ },
+ "7eaffb39317a": {
+  "en": "Credits and Challenges were never wired up in v0.9, so they do nothing.",
+  "t": "v0.9 में Credits और Challenges कभी जोड़े ही नहीं गए, इसलिए वे कुछ नहीं करते।"
+ },
+ "912fbbbc64a6": {
+  "en": "<strong>A Back key:</strong> phones had a hardware Back button. On screen it's the small \"Back\" box in the top-right corner (or Esc).",
+  "t": "<strong>एक बैक बटन:</strong> फ़ोन में असली Back बटन होता था। स्क्रीन पर यह ऊपर दाएँ कोने का छोटा \"Back\" बॉक्स है (या Esc)।"
+ },
+ "9dd656c5d0b4": {
+  "en": "After any hit or meal, nothing else counts for about 3.6 seconds, not even food.",
+  "t": "हर टक्कर या खाने के बाद लगभग 3.6 सेकंड तक कुछ भी नहीं गिना जाता, खाना भी नहीं।"
+ },
+ "bf817349b777": {
+  "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a>, next to the 2014 original in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a>. More about the original: <a href=\"/Superb-Hawk/original/\">the 2014 original</a>.",
+  "t": "कोड <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a> में है, <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a> में रखे 2014 के मूल गेम के बगल में। मूल के बारे में और: <a href=\"/Superb-Hawk/original/\">2014 का मूल गेम</a>।"
+ },
+ "c387454c57b1": {
+  "en": "The game ticks 16 times a second (every 60 ms), as the original did.",
+  "t": "गेम हर सेकंड 16 बार चलता है (हर 60 ms), मूल की तरह।"
+ },
+ "c4cf06fef341": {
+  "en": "Play Superb Hawk v0.9, the 2014 XNA college game, ported to Godot with the same numbers and the same quirks.",
+  "t": "Superb Hawk v0.9 खेलें, 2014 का XNA कॉलेज गेम, Godot में लाया गया, वही नंबर और वही अजीब आदतें।"
+ },
+ "d15f886d60b1": {
+  "en": "Full screen",
+  "t": "पूरी स्क्रीन"
+ },
+ "d5604fa7ee49": {
+  "en": "Open the game on its own",
+  "t": "गेम अलग से खोलें"
+ },
+ "e75165b9a7a0": {
+  "en": "Stamina only goes down: eating doesn't refill it yet.",
+  "t": "स्टैमिना सिर्फ़ घटता है: खाने से अभी भरता नहीं।"
+ },
+ "e798d86df066": {
+  "en": "When the stamina bar is empty, it's game over. Press Play to fly again.",
+  "t": "स्टैमिना बार खाली होते ही गेम ओवर। फिर से उड़ने के लिए Play दबाएँ।"
+ },
+ "ed8cab2b14b3": {
+  "en": "This is Superb Hawk version 0.9, the build handed in at the end of the class in May 2014, running again. Its C# code was ported line by line from XNA to Godot, keeping every number and the order of every step, so it plays the way it did on a Windows Phone.",
+  "t": "यह Superb Hawk संस्करण 0.9 है, वही बिल्ड जो मई 2014 में कोर्स के अंत में जमा हुआ था, फिर से चल रहा है। इसका C# कोड XNA से Godot में लाइन-दर-लाइन लाया गया, हर नंबर और हर कदम का क्रम बनाए रखते हुए, इसलिए यह वैसे ही खेलता है जैसे Windows Phone पर खेलता था।"
+ },
+ "f5cd793e3392": {
+  "en": "<strong>Smoother picture:</strong> things glide between ticks instead of jumping 16 times a second. The game itself still ticks at the old speed.",
+  "t": "<strong>ज़्यादा स्मूद तस्वीर:</strong> चीज़ें हर सेकंड 16 बार उछलने के बजाय बीच में सरकती हैं। गेम खुद अब भी पुरानी रफ़्तार से चलता है।"
+ }
+}

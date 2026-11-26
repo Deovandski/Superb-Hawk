@@ -1,0 +1,170 @@
+{
+ "06eae8309422": {
+  "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v2\" data-astro-cid-2vwsk6e5=\"\">game/v2</a>. Want the original instead? <a href=\"/Superb-Hawk/v1/\" data-astro-cid-2vwsk6e5=\"\">Play v1</a>.",
+  "t": "コードは <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v2\" data-astro-cid-2vwsk6e5=\"\">game/v2</a> にあります。オリジナルのほうがいいですか？ <a href=\"/Superb-Hawk/v1/\" data-astro-cid-2vwsk6e5=\"\">v1 を遊ぶ</a>。"
+ },
+ "0e0b9eb80854": {
+  "en": "Hawk Market",
+  "t": "Hawk Market"
+ },
+ "0f05563d9ae7": {
+  "en": "Helmet: one free hit",
+  "t": "ヘルメット：1回だけ無傷"
+ },
+ "12d20a682a7b": {
+  "en": "Play Superb Hawk v2: the endless flight the 2014 design planned, with food, hunters, power-ups, the Hawk Market, challenges and a boss.",
+  "t": "Superb Hawk v2 を遊ぼう：2014年の設計が計画した終わりのない飛行。食べ物、ハンター、パワーアップ、Hawk Market、チャレンジ、そしてボス。"
+ },
+ "1a3faf30823d": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Sound:</strong> new music for the menu, each scenario and the boss, and every sound effect on the 2014 list, all made in code.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">音：</strong>メニュー、各シナリオ、ボスの新しい音楽と、2014年のリストにあるすべての効果音。どれもコードで作りました。"
+ },
+ "1c8896b49e01": {
+  "en": "v2 in the desert: Hawk wearing a helmet while the RC helicopter boss flies in",
+  "t": "砂漠の v2：ヘルメットをかぶったホークのもとへ、ラジコンヘリのボスが飛んでくるところ"
+ },
+ "275855b30ece": {
+  "en": "In 2014 the design document described much more than the class had time to build. v2 builds that list: the same Hawk, backgrounds and bigger birds, now with hunger, hunters, power grids, wind, power-ups, a market, challenges and a boss.",
+  "t": "2014年の設計書には、授業の時間内に作りきれなかったものがたくさん書かれていました。v2 はそのリストを形にしたものです：同じホーク、背景、大きな鳥に、空腹、ハンター、送電線、風、パワーアップ、マーケット、チャレンジ、ボスが加わりました。"
+ },
+ "29b634243f1a": {
+  "en": "v2: the game it was meant to be · Superb Hawk",
+  "t": "v2：本来あるべき姿のゲーム · Superb Hawk"
+ },
+ "29d5cc679376": {
+  "en": "Eat a number of birds",
+  "t": "決まった数の鳥を食べる"
+ },
+ "2f4fa13d397d": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">No ads:</strong> the 2014 plan had ads in the menu and at game over. v2 has none.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">広告なし：</strong>2014年の計画では、メニューとゲームオーバー画面に広告が入る予定でした。v2 には一切ありません。"
+ },
+ "355e9795d108": {
+  "en": "Power-ups",
+  "t": "パワーアップ"
+ },
+ "358600a42a25": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Dodge:</strong> bigger birds, telephone poles, windmills, buildings, fences, drones, RC helicopters, hunters and kids with slingshots each cost stamina. Power grids and the pro hunters' red shots end the flight at once. Wind currents push Hawk up or down.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">よける：</strong>大きな鳥、電柱、風車、ビル、柵、ドローン、ラジコンヘリ、ハンター、パチンコを持った子どもは、どれもスタミナを減らします。送電線と、プロハンターの赤い弾は一発で飛行が終わります。風の流れはホークを上か下へ押します。"
+ },
+ "3f69ca2624b2": {
+  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses.",
+  "t": "押し続ける（マウス、指、スペース、上キー）と上昇、離すと滑空。Esc か P で一時停止。"
+ },
+ "45d4f0352caf": {
+  "en": "What's new in v2",
+  "t": "v2 の新しいところ"
+ },
+ "4d9ea94bf19b": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Art:</strong> the 2014 sprites and backgrounds are used as they were, including the two death animations that were drawn but never used. Their flat sky is made see-through so clouds and far hills can drift behind. The fence, drone, hunters, kids, wind and power-up badges never got 2014 art, so they're drawn in code in a matching flat style.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">絵：</strong>2014年のスプライトと背景をそのまま使っています。描かれていたのに一度も使われなかった2つのやられアニメーションも含めてです。平らな空は透けるようにして、その奥を雲や遠くの丘が流れていきます。柵、ドローン、ハンター、子ども、風、パワーアップのバッジには2014年の絵がなかったので、似た平らなスタイルでコードで描いています。"
+ },
+ "527c3d1fe746": {
+  "en": "Rocket: fly twice as fast",
+  "t": "ロケット：2倍の速さで飛ぶ"
+ },
+ "66b45bca3a44": {
+  "en": "v2 in the forest: a pro hunter in a red shirt aims at Hawk while he catches a small bird",
+  "t": "森の v2：小さな鳥を捕まえるホークを、赤いシャツのプロハンターがねらっているところ"
+ },
+ "6a3664b38aa0": {
+  "en": "Increase Stamina",
+  "t": "スタミナアップ"
+ },
+ "8352559fa9b4": {
+  "en": "Fly a distance in one flight",
+  "t": "1回の飛行で決まった距離を飛ぶ"
+ },
+ "85ddc4ed5779": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Fly:</strong> hold to climb, let go to glide. The ground stops Hawk but never hurts him.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">飛ぶ：</strong>押し続けると上昇、離すと滑空。地面はホークを止めますが、傷つけることはありません。"
+ },
+ "89026c8ec3a4": {
+  "en": "Food is the money, as in Jetpack Joyride. Spend it on upgrades that last: a bigger stomach, slower hunger, longer power-ups, more power-ups, and a helmet at the start of every flight.",
+  "t": "Jetpack Joyride のように、食べ物がお金になります。ずっと続くアップグレードに使いましょう：大きな胃袋、空腹になりにくい体、長持ちするパワーアップ、出やすくなるパワーアップ、そして毎回の飛行のはじめにかぶるヘルメット。"
+ },
+ "8bbcbca1726e": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Numbers:</strong> speeds, damage, costs and challenge targets are new; the 2014 document left them open.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">数値：</strong>速さ、ダメージ、値段、チャレンジの目標は新しく決めたものです。2014年の設計書では決まっていませんでした。"
+ },
+ "926cfa722bff": {
+  "en": "Eat every kind of small bird",
+  "t": "すべての種類の小さな鳥を食べる"
+ },
+ "935edbe91f7d": {
+  "en": "Pictures",
+  "t": "写真"
+ },
+ "9693a7c02041": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Score</strong> goes up with every metre, every bird eaten, every obstacle dodged and every challenge finished.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">スコア</strong>は、1メートル飛ぶごと、鳥を食べるごと、障害物をよけるごと、チャレンジを達成するごとに増えていきます。"
+ },
+ "a02e2557da97": {
+  "en": "Slow Time",
+  "t": "スローモーション"
+ },
+ "ad4800c326c8": {
+  "en": "Fly without eating for a while",
+  "t": "しばらく何も食べずに飛ぶ"
+ },
+ "b66e84210444": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Saving:</strong> progress stays in this browser only (see <a href=\"/Superb-Hawk/#privacy\" data-astro-cid-2vwsk6e5=\"\">Privacy</a>).",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">保存：</strong>進行状況はこのブラウザの中だけに残ります（<a href=\"/Superb-Hawk/#privacy\" data-astro-cid-2vwsk6e5=\"\">プライバシー</a>を参照）。"
+ },
+ "ba21d4c79ca5": {
+  "en": "From the 2014 design",
+  "t": "2014年の設計から"
+ },
+ "bfbcdd86e0fb": {
+  "en": "Hunt Mode: food counts double",
+  "t": "ハントモード：食べ物の効果が2倍"
+ },
+ "c4a728ca453f": {
+  "en": "Run out of stamina at a set distance",
+  "t": "決まった距離でスタミナを使い切る"
+ },
+ "cb338a4854be": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Boss:</strong> every 1,200 m an RC helicopter dives at Hawk's height three times, with a warning first. Survive and it leaves a reward.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">ボス：</strong>1,200 m ごとに、ラジコンヘリがホークの高さめがけて3回突っ込んできます。その前に警告が出ます。生き残れば、ごほうびを置いて去っていきます。"
+ },
+ "d27656e1ec9e": {
+  "en": "Superb Hawk v2",
+  "t": "Superb Hawk v2"
+ },
+ "d4857193db8d": {
+  "en": "Fly into every kind of obstacle",
+  "t": "すべての種類の障害物にぶつかる"
+ },
+ "d70bed8d773a": {
+  "en": "v2 in the desert: a power grid on the ground and a wind current in the sky",
+  "t": "砂漠の v2：地上の送電線と、空の風の流れ"
+ },
+ "dcdbb0e3909c": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Eat:</strong> Hawk gets hungry as he flies, and the stamina bar slowly empties. Small birds fill it up and go into your food bank.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">食べる：</strong>飛んでいるとホークはお腹がすき、スタミナバーが少しずつ減っていきます。小さな鳥を食べると回復し、食べ物の貯金にもなります。"
+ },
+ "eb7fe5c0337b": {
+  "en": "The v2 main menu, keeping the 2014 picture and buttons, with the Hawk Market and sound switches",
+  "t": "v2 のメインメニュー。2014年の絵とボタンをそのまま使い、Hawk Market と音のスイッチを加えたもの"
+ },
+ "f0abc371850d": {
+  "en": "Invincibility: hits cost nothing",
+  "t": "無敵：ぶつかっても平気"
+ },
+ "f643e0e00d56": {
+  "en": "Play Superb Hawk v2",
+  "t": "Superb Hawk v2 を遊ぶ"
+ },
+ "fd9738382f92": {
+  "en": "Strike Team: mini hawks catch the food",
+  "t": "ストライクチーム：ミニホークが食べ物を集める"
+ },
+ "ff38765fb13e": {
+  "en": "Challenges",
+  "t": "チャレンジ"
+ },
+ "ff3b41931001": {
+  "en": "<a href=\"/Superb-Hawk/\" data-astro-cid-2vwsk6e5=\"\">Home</a> › v2",
+  "t": "<a href=\"/Superb-Hawk/\" data-astro-cid-2vwsk6e5=\"\">ホーム</a> › v2"
+ }
+}

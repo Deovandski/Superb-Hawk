@@ -7,12 +7,64 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "Suas escolhas de Idioma e Tamanho do texto ficam salvas só neste navegador, para o site lembrar delas na próxima vez. Elas nunca saem do seu dispositivo."
  },
- "c60f2f817f12": {
-  "en": "Source on GitHub",
-  "t": "Código no GitHub"
+ "2874748eeb75": {
+  "en": "v2 saves your progress in this browser only: best score and distance, the food you've collected, Hawk Market upgrades, challenges done, the kinds of obstacles you've flown into, and your music and sound switches. v1 saves nothing. Sharing a score from v2 opens your device's own share sheet (or copies the text); the game itself sends nothing anywhere. v2's Credits screen has a button that erases its saved progress.",
+  "t": "A v2 salva o seu progresso só neste navegador: melhor pontuação e distância, a comida que você juntou, as melhorias do Hawk Market, os desafios concluídos, os tipos de obstáculo em que você já bateu e os seus botões de música e som. A v1 não salva nada. Compartilhar uma pontuação na v2 abre o menu de compartilhamento do próprio aparelho (ou copia o texto); o jogo em si não envia nada para lugar nenhum. A tela de Créditos da v2 tem um botão que apaga o progresso salvo."
  },
- "c6814a9127c0": {
-  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\">GitHub issues</a>.",
-  "t": "Este site não tem cookies, análises nem anúncios. Ele é hospedado no GitHub Pages, então o <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> vê o seu endereço IP quando envia a página. Dúvidas vão para as <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\">issues do GitHub</a>."
+ "37c4cbd170f8": {
+  "en": "From 2014, back in 2026",
+  "t": "De 2014, de volta em 2026"
+ },
+ "3a9ad9e582b8": {
+  "en": "Version 0.9, the build handed in at the end of the class, ported from XNA to Godot with the same numbers and the same quirks.",
+  "t": "A versão 0.9, a build entregue no fim da disciplina, portada do XNA para o Godot com os mesmos números e as mesmas manias."
+ },
+ "41da77f14299": {
+  "en": "Two ways to play",
+  "t": "Duas formas de jogar"
+ },
+ "4df02cc740c3": {
+  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
+  "t": "Para abrir sem conexão, o site guarda cópias das páginas que você visita, com seus estilos e scripts, no armazenamento do navegador. Imagens nunca são guardadas. As cópias ficam no seu aparelho e nunca são enviadas a lugar nenhum; limpar os dados do site as remove."
+ },
+ "502f253ee02d": {
+  "en": "Hawk is a young bird who has to leave the nest and eat or starve. Hold to fly up, let go to glide, catch the small birds and dodge everything else. Superb Hawk was a college game made in 2014; here it is again, playable in your browser.",
+  "t": "Hawk é um jovem pássaro que precisa sair do ninho e comer, ou vai morrer de fome. Segure para subir, solte para planar, pegue os passarinhos e desvie de todo o resto. Superb Hawk foi um jogo de faculdade feito em 2014; aqui está ele de novo, para jogar no navegador."
+ },
+ "8d124782277c": {
+  "en": "v1: the 2014 game, as it was",
+  "t": "v1: o jogo de 2014, como era"
+ },
+ "9b5f6fb13303": {
+  "en": "The 2014 original →",
+  "t": "O original de 2014 →"
+ },
+ "b279b1e6c3a8": {
+  "en": "v2: the game it was meant to be",
+  "t": "v2: o jogo que ele deveria ser"
+ },
+ "c7623f13f758": {
+  "en": "Everything the 2014 design document planned: food that keeps Hawk alive, hunters, power grids, wind, seven power-ups, the Hawk Market, challenges and an RC helicopter boss.",
+  "t": "Tudo o que o documento de design de 2014 planejou: comida que mantém Hawk vivo, caçadores, redes elétricas, vento, sete power-ups, o Hawk Market, desafios e um chefão helicóptero de controle remoto."
+ },
+ "e2670601b453": {
+  "en": "Superb Hawk",
+  "t": "Superb Hawk"
+ },
+ "e70473fb2f22": {
+  "en": "Superb Hawk began in spring 2014 as a group project for CSCI 313 at North Dakota State University, made with XNA for Windows Phone. See the original: its screenshots, poster, logo, how it was built, and what's kept in the repository.",
+  "t": "Superb Hawk começou na primavera de 2014 como um projeto em grupo da disciplina CSCI 313 na North Dakota State University, feito com XNA para Windows Phone. Veja o original: capturas de tela, pôster, logo, como foi feito e o que está guardado no repositório."
+ },
+ "e98e8b1ba5b9": {
+  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>.",
+  "t": "Este site não tem cookies, nem análise de acessos, nem anúncios. Ele fica hospedado no GitHub Pages, então o <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> vê o seu endereço IP quando envia a página. Dúvidas vão para as <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>."
+ },
+ "f07a6fefe158": {
+  "en": "Superb Hawk, a 2014 college game about a hungry young hawk, brought back to play in the browser: the original as it was (v1) and the full game its design asked for (v2).",
+  "t": "Superb Hawk, um jogo de faculdade de 2014 sobre um jovem falcão faminto, de volta para jogar no navegador: o original como era (v1) e o jogo completo que o seu design pedia (v2)."
+ },
+ "fc99a03494d3": {
+  "en": "Behind The Scenes",
+  "t": "Behind The Scenes (Bastidores)"
  }
 }

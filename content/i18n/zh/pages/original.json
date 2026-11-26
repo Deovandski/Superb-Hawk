@@ -1,0 +1,130 @@
+{
+ "02137ea87166": {
+  "en": "Flying through the forest in v0.9, with the score, stamina bar and debug text",
+  "t": "在 v0.9 里飞过森林，带有分数、体力条和调试文字"
+ },
+ "08a02daca1a6": {
+  "en": "The first Superb Hawk logo: a photo of a hawk soaring, with the game's name",
+  "t": "第一版 Superb Hawk 标志：一张翱翔的鹰的照片，配上游戏名称"
+ },
+ "0dd3da3ab901": {
+  "en": "In the repository",
+  "t": "仓库里有什么"
+ },
+ "1370ce442da7": {
+  "en": "The CSCI 313 Game Project banner from the first status report",
+  "t": "第一份进度报告里的 CSCI 313 Game Project 横幅"
+ },
+ "1803cea9c27b": {
+  "en": "The 2014 original",
+  "t": "2014 年原版"
+ },
+ "2f941305b66f": {
+  "en": "v0.9 in pictures",
+  "t": "图看 v0.9"
+ },
+ "35e59166082e": {
+  "en": "<a href=\"/Superb-Hawk/\" data-astro-cid-umcrrkwt=\"\">Home</a> › The 2014 original",
+  "t": "<a href=\"/Superb-Hawk/\" data-astro-cid-umcrrkwt=\"\">首页</a> › 2014 年原版"
+ },
+ "42236ba4759d": {
+  "en": "The 2014 tutorial screen: Movement, Goal, Collect and Obstacles",
+  "t": "2014 年的教程画面：移动、目标、收集和障碍"
+ },
+ "563478d6c53d": {
+  "en": "The design document's pitch: \"Superb Hawk is an infinite running platform where the player controls the height of the main character Hawk while it flies around eating birds and avoiding obstacles.\" Its catch phrase: \"Hawk! Hawk! Superb Hawk.\" It named Flappy Bird and Jetpack Joyride as inspirations.",
+  "t": "设计文档的一句话介绍：“Superb Hawk 是一款无限奔跑的平台游戏，玩家控制主角霍克的高度，让它一边飞一边吃鸟、躲避障碍。”宣传语是“Hawk! Hawk! Superb Hawk.”。文档提到的灵感来源是 Flappy Bird 和 Jetpack Joyride。"
+ },
+ "6bde4e7596de": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.1 to v0.3:</strong> prototypes, including \"Superb Owl\" with a scrolling background.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.1 到 v0.3：</strong>原型，包括带滚动背景的“Superb Owl”。"
+ },
+ "6d06164eb909": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.4:</strong> the first alpha, built from the prototypes.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.4：</strong>根据原型做出的第一个 alpha 版。"
+ },
+ "71be7db4b0bd": {
+  "en": "The city in v0.9, with its street lamps",
+  "t": "v0.9 的城市，有一排路灯"
+ },
+ "75c062523f98": {
+  "en": "Four iterations, from 19 February to 2 May 2014. The change log in the final report, in short:",
+  "t": "四个迭代，从 2014 年 2 月 19 日到 5 月 2 日。期末报告里的更新记录，简单来说："
+ },
+ "80ccc65640ea": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.7:</strong> several backgrounds, obstacle type numbers, the stamina bar, collision detection, a new score system.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.7：</strong>多个背景、障碍物类型编号、体力条、碰撞检测、新的计分系统。"
+ },
+ "8e8f754d0dc6": {
+  "en": "The <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\" data-astro-cid-umcrrkwt=\"\">legacy folder</a> keeps v0.9 as it was handed in: both Visual Studio solutions, the C# source, every sprite and background, the poster and a summary of the design document. Left out: the team members' names (at the owner's request), the licensed music (its license doesn't allow sharing the files), build output, older zipped versions and videos. Details are in its <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/legacy/README.md\" data-astro-cid-umcrrkwt=\"\">README</a>.",
+  "t": "<a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\" data-astro-cid-umcrrkwt=\"\">legacy 文件夹</a> 按提交时的样子保存了 v0.9：两个 Visual Studio 解决方案、C# 源代码、所有精灵和背景、海报，以及设计文档的摘要。没有放进来的：团队成员的名字（应所有者要求）、有授权的音乐（许可证不允许分享文件）、编译输出、旧的压缩包版本和视频。详情见它的 <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/legacy/README.md\" data-astro-cid-umcrrkwt=\"\">README</a>。"
+ },
+ "9fbfe165f969": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.5:</strong> resources organised, an input counter, in-game debug text, the first background manager.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.5：</strong>整理资源、输入计数器、游戏内调试文字、第一个背景管理器。"
+ },
+ "b1797dfc9d30": {
+  "en": "The in-game tutorial, April 2014.",
+  "t": "游戏内教程，2014 年 4 月。"
+ },
+ "c367f96a3991": {
+  "en": "v0.9 crossing from the forest into the desert",
+  "t": "v0.9 从森林进入沙漠"
+ },
+ "c7463ac52562": {
+  "en": "The screenshots from the final report, May 2014. Press one to see it bigger.",
+  "t": "期末报告里的截图，2014 年 5 月。点一下可以放大。"
+ },
+ "d08f551fce09": {
+  "en": "The code has a manager for each job: sprites (spawning, moving and collisions), backgrounds (Deovandski's \"multiple background\" algorithm, where a scenario repeats 2, 4 or 6 times before another follows), and the HUD (score and stamina). The plan after the class was a version 1.0 for the Windows Phone Store in July 2014, with more backgrounds, obstacles, power-ups and challenges. <a href=\"/Superb-Hawk/v2/\" data-astro-cid-umcrrkwt=\"\">v2</a> is that plan, finished.",
+  "t": "代码按职责分成几个管理器：精灵（生成、移动和碰撞）、背景（Deovandski 的“多背景”算法，一个场景重复 2、4 或 6 次后才换下一个），以及 HUD（分数和体力）。课程结束后的计划是在 2014 年 7 月把 1.0 版上架 Windows Phone Store，加入更多背景、障碍、道具和挑战。<a href=\"/Superb-Hawk/v2/\" data-astro-cid-umcrrkwt=\"\">v2</a> 就是那个计划的完成版。"
+ },
+ "d2193bd3cb8d": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.9:</strong> the finished Game Over screen, the Back button everywhere, the difficulty factor, all three small birds.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.9：</strong>完成的游戏结束画面、到处可用的返回键、难度系数、全部三种小鸟。"
+ },
+ "d2893b4c1d97": {
+  "en": "The first logo, February 2014.",
+  "t": "第一版标志，2014 年 2 月。"
+ },
+ "d76fbc691225": {
+  "en": "Superb Hawk began in spring 2014 as a group project for CSCI 313 at North Dakota State University. A team of four students called \"The C Team\" built it in C# with XNA Game Studio 4.0 for Windows Phone 7, plus a Windows version for teammates who couldn't run the phone tools. Deovandski led the team, merged everyone's work into each version and kept the Windows version going; when the class ended, he took full ownership of the game.",
+  "t": "Superb Hawk 始于 2014 年春天，是 North Dakota State University CSCI 313 课程的小组项目。一支名叫“The C Team”的四人学生团队用 C# 和 XNA Game Studio 4.0 为 Windows Phone 7 开发了它，还为无法运行手机开发工具的队友做了一个 Windows 版本。Deovandski 带领团队，在每个版本中合并所有人的工作，并一直维护 Windows 版本；课程结束后，他接手了这款游戏的全部所有权。"
+ },
+ "de30e6828d71": {
+  "en": "Superb Hawk v0.9: the 2014 CSCI 313 group project at North Dakota State University, made with XNA for Windows Phone, kept as it was.",
+  "t": "Superb Hawk v0.9：2014 年 North Dakota State University CSCI 313 的小组项目，用 XNA 为 Windows Phone 开发，按原样保存。"
+ },
+ "e1f2ae5c996f": {
+  "en": "The v0.9 tutorial screen: movement, goal, food to collect and obstacles to avoid",
+  "t": "v0.9 教程画面：移动、目标、要收集的食物和要躲避的障碍"
+ },
+ "e8827d43ec34": {
+  "en": "The v0.9 main menu: Credits, Challenges, Play, Tutorial and the speaker button",
+  "t": "v0.9 主菜单：Credits、Challenges、Play、Tutorial 和喇叭按钮"
+ },
+ "ea67a6b77ae6": {
+  "en": "Play v0.9 again (v1)",
+  "t": "再玩一次 v0.9（v1）"
+ },
+ "f613207ee778": {
+  "en": "The v0.9 Game Over screen with the score and a Play button",
+  "t": "v0.9 的游戏结束画面，显示分数和 Play 按钮"
+ },
+ "f61c4c17ebe0": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.8:</strong> the game over state, obstacles by scenario, better background picking.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.8：</strong>游戏结束状态、按场景出现的障碍物、更好的背景选择。"
+ },
+ "fcbc55dc44b7": {
+  "en": "How it was built",
+  "t": "它是怎么做出来的"
+ },
+ "fdade7855343": {
+  "en": "The 2014 original · Superb Hawk",
+  "t": "2014 年原版 · Superb Hawk"
+ },
+ "fe2acea1e723": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.6:</strong> the menu with pictures and buttons, random enemies, the score counter, new backgrounds.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.6：</strong>带图片和按钮的菜单、随机敌人、计分器、新背景。"
+ }
+}

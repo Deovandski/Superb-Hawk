@@ -1,0 +1,170 @@
+{
+ "06eae8309422": {
+  "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v2\" data-astro-cid-2vwsk6e5=\"\">game/v2</a>. Want the original instead? <a href=\"/Superb-Hawk/v1/\" data-astro-cid-2vwsk6e5=\"\">Play v1</a>.",
+  "t": "Le code est dans <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v2\" data-astro-cid-2vwsk6e5=\"\">game/v2</a>. Vous préférez l’original ? <a href=\"/Superb-Hawk/v1/\" data-astro-cid-2vwsk6e5=\"\">Jouez à la v1</a>."
+ },
+ "0e0b9eb80854": {
+  "en": "Hawk Market",
+  "t": "Hawk Market"
+ },
+ "0f05563d9ae7": {
+  "en": "Helmet: one free hit",
+  "t": "Casque : un choc gratuit"
+ },
+ "12d20a682a7b": {
+  "en": "Play Superb Hawk v2: the endless flight the 2014 design planned, with food, hunters, power-ups, the Hawk Market, challenges and a boss.",
+  "t": "Jouez à Superb Hawk v2 : le vol sans fin prévu par le design de 2014, avec de la nourriture, des chasseurs, des bonus, le Hawk Market, des défis et un boss."
+ },
+ "1a3faf30823d": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Sound:</strong> new music for the menu, each scenario and the boss, and every sound effect on the 2014 list, all made in code.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Son :</strong> une nouvelle musique pour le menu, chaque décor et le boss, et tous les effets sonores de la liste de 2014, le tout fait en code."
+ },
+ "1c8896b49e01": {
+  "en": "v2 in the desert: Hawk wearing a helmet while the RC helicopter boss flies in",
+  "t": "La v2 dans le désert : Hawk casqué pendant que le boss hélicoptère télécommandé arrive"
+ },
+ "275855b30ece": {
+  "en": "In 2014 the design document described much more than the class had time to build. v2 builds that list: the same Hawk, backgrounds and bigger birds, now with hunger, hunters, power grids, wind, power-ups, a market, challenges and a boss.",
+  "t": "En 2014, le document de conception décrivait bien plus que ce que le cours a eu le temps de construire. La v2 réalise cette liste : le même Hawk, les mêmes fonds et gros oiseaux, avec maintenant la faim, des chasseurs, des lignes électriques, du vent, des bonus, une boutique, des défis et un boss."
+ },
+ "29b634243f1a": {
+  "en": "v2: the game it was meant to be · Superb Hawk",
+  "t": "v2 : le jeu qu’il devait être · Superb Hawk"
+ },
+ "29d5cc679376": {
+  "en": "Eat a number of birds",
+  "t": "Manger un certain nombre d’oiseaux"
+ },
+ "2f4fa13d397d": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">No ads:</strong> the 2014 plan had ads in the menu and at game over. v2 has none.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Pas de pub :</strong> le plan de 2014 prévoyait des publicités dans le menu et à la fin de partie. La v2 n’en a aucune."
+ },
+ "355e9795d108": {
+  "en": "Power-ups",
+  "t": "Bonus"
+ },
+ "358600a42a25": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Dodge:</strong> bigger birds, telephone poles, windmills, buildings, fences, drones, RC helicopters, hunters and kids with slingshots each cost stamina. Power grids and the pro hunters' red shots end the flight at once. Wind currents push Hawk up or down.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Esquiver :</strong> les gros oiseaux, les poteaux, les éoliennes, les immeubles, les clôtures, les drones, les hélicoptères télécommandés, les chasseurs et les enfants avec des lance-pierres coûtent de l’endurance. Les lignes électriques et les tirs rouges des chasseurs professionnels terminent le vol sur le coup. Les courants d’air poussent Hawk vers le haut ou vers le bas."
+ },
+ "3f69ca2624b2": {
+  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses.",
+  "t": "Maintenez (souris, doigt, Espace ou flèche haut) pour monter, relâchez pour planer. Échap ou P met en pause."
+ },
+ "45d4f0352caf": {
+  "en": "What's new in v2",
+  "t": "Les nouveautés de la v2"
+ },
+ "4d9ea94bf19b": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Art:</strong> the 2014 sprites and backgrounds are used as they were, including the two death animations that were drawn but never used. Their flat sky is made see-through so clouds and far hills can drift behind. The fence, drone, hunters, kids, wind and power-up badges never got 2014 art, so they're drawn in code in a matching flat style.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Graphismes :</strong> les sprites et fonds de 2014 sont utilisés tels quels, y compris les deux animations de mort dessinées mais jamais utilisées. Leur ciel uni devient transparent pour que les nuages et les collines lointaines défilent derrière. La clôture, le drone, les chasseurs, les enfants, le vent et les badges de bonus n’ont jamais eu de dessin en 2014, donc ils sont dessinés en code dans un style plat assorti."
+ },
+ "527c3d1fe746": {
+  "en": "Rocket: fly twice as fast",
+  "t": "Fusée : voler deux fois plus vite"
+ },
+ "66b45bca3a44": {
+  "en": "v2 in the forest: a pro hunter in a red shirt aims at Hawk while he catches a small bird",
+  "t": "La v2 dans la forêt : un chasseur professionnel en chemise rouge vise Hawk pendant qu’il attrape un petit oiseau"
+ },
+ "6a3664b38aa0": {
+  "en": "Increase Stamina",
+  "t": "Plus d’endurance"
+ },
+ "8352559fa9b4": {
+  "en": "Fly a distance in one flight",
+  "t": "Parcourir une distance en un seul vol"
+ },
+ "85ddc4ed5779": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Fly:</strong> hold to climb, let go to glide. The ground stops Hawk but never hurts him.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Voler :</strong> maintenez pour monter, relâchez pour planer. Le sol arrête Hawk mais ne lui fait jamais mal."
+ },
+ "89026c8ec3a4": {
+  "en": "Food is the money, as in Jetpack Joyride. Spend it on upgrades that last: a bigger stomach, slower hunger, longer power-ups, more power-ups, and a helmet at the start of every flight.",
+  "t": "La nourriture sert de monnaie, comme dans Jetpack Joyride. Dépensez-la en améliorations durables : un plus gros estomac, une faim plus lente, des bonus plus longs, plus de bonus et un casque au début de chaque vol."
+ },
+ "8bbcbca1726e": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Numbers:</strong> speeds, damage, costs and challenge targets are new; the 2014 document left them open.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Chiffres :</strong> les vitesses, les dégâts, les prix et les objectifs des défis sont nouveaux ; le document de 2014 les laissait ouverts."
+ },
+ "926cfa722bff": {
+  "en": "Eat every kind of small bird",
+  "t": "Manger chaque type de petit oiseau"
+ },
+ "935edbe91f7d": {
+  "en": "Pictures",
+  "t": "Images"
+ },
+ "9693a7c02041": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Score</strong> goes up with every metre, every bird eaten, every obstacle dodged and every challenge finished.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Le score</strong> monte à chaque mètre, chaque oiseau mangé, chaque obstacle évité et chaque défi réussi."
+ },
+ "a02e2557da97": {
+  "en": "Slow Time",
+  "t": "Ralenti"
+ },
+ "ad4800c326c8": {
+  "en": "Fly without eating for a while",
+  "t": "Voler un moment sans manger"
+ },
+ "b66e84210444": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Saving:</strong> progress stays in this browser only (see <a href=\"/Superb-Hawk/#privacy\" data-astro-cid-2vwsk6e5=\"\">Privacy</a>).",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Sauvegarde :</strong> la progression reste uniquement dans ce navigateur (voir <a href=\"/Superb-Hawk/#privacy\" data-astro-cid-2vwsk6e5=\"\">Confidentialité</a>)."
+ },
+ "ba21d4c79ca5": {
+  "en": "From the 2014 design",
+  "t": "Tiré du design de 2014"
+ },
+ "bfbcdd86e0fb": {
+  "en": "Hunt Mode: food counts double",
+  "t": "Mode chasse : la nourriture compte double"
+ },
+ "c4a728ca453f": {
+  "en": "Run out of stamina at a set distance",
+  "t": "Épuiser son endurance à une distance précise"
+ },
+ "cb338a4854be": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Boss:</strong> every 1,200 m an RC helicopter dives at Hawk's height three times, with a warning first. Survive and it leaves a reward.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Boss :</strong> tous les 1 200 m, un hélicoptère télécommandé fonce trois fois à la hauteur de Hawk, avec un avertissement avant. Survivez et il repart en laissant une récompense."
+ },
+ "d27656e1ec9e": {
+  "en": "Superb Hawk v2",
+  "t": "Superb Hawk v2"
+ },
+ "d4857193db8d": {
+  "en": "Fly into every kind of obstacle",
+  "t": "Percuter chaque type d’obstacle"
+ },
+ "d70bed8d773a": {
+  "en": "v2 in the desert: a power grid on the ground and a wind current in the sky",
+  "t": "La v2 dans le désert : une ligne électrique au sol et un courant d’air dans le ciel"
+ },
+ "dcdbb0e3909c": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Eat:</strong> Hawk gets hungry as he flies, and the stamina bar slowly empties. Small birds fill it up and go into your food bank.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Manger :</strong> Hawk a faim en volant, et la barre d’endurance se vide lentement. Les petits oiseaux la remplissent et vont dans votre réserve de nourriture."
+ },
+ "eb7fe5c0337b": {
+  "en": "The v2 main menu, keeping the 2014 picture and buttons, with the Hawk Market and sound switches",
+  "t": "Le menu principal de la v2, qui garde l’image et les boutons de 2014, avec le Hawk Market et les réglages de son"
+ },
+ "f0abc371850d": {
+  "en": "Invincibility: hits cost nothing",
+  "t": "Invincibilité : les chocs ne coûtent rien"
+ },
+ "f643e0e00d56": {
+  "en": "Play Superb Hawk v2",
+  "t": "Jouer à Superb Hawk v2"
+ },
+ "fd9738382f92": {
+  "en": "Strike Team: mini hawks catch the food",
+  "t": "Escouade : des mini-faucons attrapent la nourriture"
+ },
+ "ff38765fb13e": {
+  "en": "Challenges",
+  "t": "Défis"
+ },
+ "ff3b41931001": {
+  "en": "<a href=\"/Superb-Hawk/\" data-astro-cid-2vwsk6e5=\"\">Home</a> › v2",
+  "t": "<a href=\"/Superb-Hawk/\" data-astro-cid-2vwsk6e5=\"\">Accueil</a> › v2"
+ }
+}

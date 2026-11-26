@@ -1,0 +1,130 @@
+{
+ "06bec7698f6e": {
+  "en": "Kept on purpose",
+  "t": "故意保留的"
+ },
+ "0d6a87aaeec9": {
+  "en": "<strong>Fonts:</strong> free look-alikes of Arial and Segoe UI Mono.",
+  "t": "<strong>字体：</strong>外观接近 Arial 和 Segoe UI Mono 的免费字体。"
+ },
+ "13936eed9070": {
+  "en": "v1 is a museum piece, so these 2014 behaviours were kept rather than fixed. v2 is where they're fixed.",
+  "t": "v1 是一件博物馆展品，所以这些 2014 年的行为都保留了下来，没有修正。修正都在 v2 里。"
+ },
+ "2080c2d144a9": {
+  "en": "The debug text (next spawn and background lists) is on screen, as in every 2014 screenshot.",
+  "t": "调试文字（下一次生成和背景列表）显示在屏幕上，和 2014 年的每张截图一样。"
+ },
+ "216bca227fe3": {
+  "en": "Fly into the small birds (light blue, green, dark blue) for points. Bigger birds, telephone poles, windmills, buildings and helicopters cost 20 points and one block of the stamina bar.",
+  "t": "飞进小鸟（浅蓝、绿色、深蓝）就能得分。撞上大鸟、电线杆、风车、大楼和直升机会扣 20 分，并失去一格体力。"
+ },
+ "24d3b3b59118": {
+  "en": "<a href=\"/Superb-Hawk/\">Home</a> › v1",
+  "t": "<a href=\"/Superb-Hawk/\">首页</a> › v1"
+ },
+ "258e0023624e": {
+  "en": "Play Superb Hawk v1 (2014)",
+  "t": "玩 Superb Hawk v1（2014）"
+ },
+ "3305f94a572e": {
+  "en": "Hold the mouse or a finger to climb, let go to fall. Esc or the Back key leaves a screen. D hides the debug text.",
+  "t": "按住鼠标或手指向上飞，松开就下落。Esc 或 Back 键退出当前画面。按 D 隐藏调试文字。"
+ },
+ "332b2b619621": {
+  "en": "The music button waits 12 seconds before it can be pressed again.",
+  "t": "音乐按钮按一次后要等 12 秒才能再按。"
+ },
+ "361de14fd6eb": {
+  "en": "Superb Hawk v1 (2014)",
+  "t": "Superb Hawk v1（2014）"
+ },
+ "3f6a0a9254b0": {
+  "en": "<strong>Tutorial</strong> shows the 2014 help screen. The speaker in the corner turns the music off and on.",
+  "t": "<strong>Tutorial</strong> 显示 2014 年的帮助画面。角落里的喇叭可以开关音乐。"
+ },
+ "409edc1c6f7b": {
+  "en": "v1: the 2014 game, as it was · Superb Hawk",
+  "t": "v1：2014 年的游戏，原样呈现 · Superb Hawk"
+ },
+ "4ec00394908f": {
+  "en": "How to play",
+  "t": "怎么玩"
+ },
+ "5860b90cff99": {
+  "en": "Difficulty keeps climbing between games; it only resets when the page reloads.",
+  "t": "难度在多局之间一直上升；只有重新加载页面才会重置。"
+ },
+ "5d37af2a54c4": {
+  "en": "Loads the game (about 14 MB, once for both versions) when you press play",
+  "t": "按下播放后才加载游戏（约 14 MB，两个版本共用，只需下载一次）"
+ },
+ "5efada0e1f1b": {
+  "en": "<strong>Music:</strong> the 2014 songs were licensed tracks whose license doesn't allow sharing the files, so v1 plays two new tunes in their place.",
+  "t": "<strong>音乐：</strong>2014 年的歌曲是有授权的曲目，许可证不允许分享文件，所以 v1 用两首新曲子代替。"
+ },
+ "5f05fdccd529": {
+  "en": "<strong>Play</strong> starts the flight. Hold to climb; the longer you hold, the faster Hawk rises. Let go and he falls faster and faster.",
+  "t": "<strong>Play</strong> 开始飞行。按住向上飞，按得越久升得越快。松开后会越落越快。"
+ },
+ "5fd3b61b463a": {
+  "en": "What's different",
+  "t": "不同之处"
+ },
+ "651393bc3cef": {
+  "en": "The red bigger bird was added to the game twice, so it flies twice as fast.",
+  "t": "红色大鸟被加进游戏两次，所以它飞得快一倍。"
+ },
+ "7c9f77ee7abf": {
+  "en": "Every obstacle that leaves the screen is worth 10 points; every small bird that gets away costs 20.",
+  "t": "每个离开屏幕的障碍物加 10 分；每只逃走的小鸟扣 20 分。"
+ },
+ "7eaffb39317a": {
+  "en": "Credits and Challenges were never wired up in v0.9, so they do nothing.",
+  "t": "v0.9 里 Credits 和 Challenges 从来没有接上功能，所以点了没反应。"
+ },
+ "912fbbbc64a6": {
+  "en": "<strong>A Back key:</strong> phones had a hardware Back button. On screen it's the small \"Back\" box in the top-right corner (or Esc).",
+  "t": "<strong>返回键：</strong>手机有实体 Back 键。屏幕上是右上角的小“Back”框（或 Esc）。"
+ },
+ "9dd656c5d0b4": {
+  "en": "After any hit or meal, nothing else counts for about 3.6 seconds, not even food.",
+  "t": "每次撞到东西或吃到东西后，大约 3.6 秒内什么都不算，连食物也不算。"
+ },
+ "bf817349b777": {
+  "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a>, next to the 2014 original in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a>. More about the original: <a href=\"/Superb-Hawk/original/\">the 2014 original</a>.",
+  "t": "代码在 <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a>，旁边就是 <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a> 里的 2014 年原版。了解更多原版信息：<a href=\"/Superb-Hawk/original/\">2014 年原版</a>。"
+ },
+ "c387454c57b1": {
+  "en": "The game ticks 16 times a second (every 60 ms), as the original did.",
+  "t": "游戏每秒运行 16 次（每 60 毫秒一次），和原版一样。"
+ },
+ "c4cf06fef341": {
+  "en": "Play Superb Hawk v0.9, the 2014 XNA college game, ported to Godot with the same numbers and the same quirks.",
+  "t": "来玩 Superb Hawk v0.9：2014 年的 XNA 大学游戏，移植到 Godot，数值和怪癖都和当年一样。"
+ },
+ "d15f886d60b1": {
+  "en": "Full screen",
+  "t": "全屏"
+ },
+ "d5604fa7ee49": {
+  "en": "Open the game on its own",
+  "t": "单独打开游戏"
+ },
+ "e75165b9a7a0": {
+  "en": "Stamina only goes down: eating doesn't refill it yet.",
+  "t": "体力只会减少：吃东西还不能回复。"
+ },
+ "e798d86df066": {
+  "en": "When the stamina bar is empty, it's game over. Press Play to fly again.",
+  "t": "体力条空了就游戏结束。按 Play 再飞一次。"
+ },
+ "ed8cab2b14b3": {
+  "en": "This is Superb Hawk version 0.9, the build handed in at the end of the class in May 2014, running again. Its C# code was ported line by line from XNA to Godot, keeping every number and the order of every step, so it plays the way it did on a Windows Phone.",
+  "t": "这是 Superb Hawk 0.9 版，也就是 2014 年 5 月课程结束时提交的版本，现在又能运行了。它的 C# 代码从 XNA 一行一行移植到 Godot，保留了每个数值和每一步的顺序，所以玩起来和当年在 Windows Phone 上一样。"
+ },
+ "f5cd793e3392": {
+  "en": "<strong>Smoother picture:</strong> things glide between ticks instead of jumping 16 times a second. The game itself still ticks at the old speed.",
+  "t": "<strong>画面更流畅：</strong>物体在两次运行之间平滑移动，而不是每秒跳 16 下。游戏本身仍按原来的速度运行。"
+ }
+}

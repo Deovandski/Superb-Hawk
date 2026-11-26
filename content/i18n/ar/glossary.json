@@ -8,7 +8,18 @@
   "Deovandski Skibinski Junior",
   "A.G.",
   "GitHub",
-  "MIT"
+  "MIT",
+  "Superb Hawk",
+  "Hawk Market",
+  "The C Team",
+  "Superb Owl",
+  "North Dakota State University",
+  "CSCI 313",
+  "XNA",
+  "Godot",
+  "Windows Phone",
+  "Flappy Bird",
+  "Jetpack Joyride"
  ],
  "names": {
   "Vraki": "فراكي",
@@ -16,7 +27,8 @@
   "Ganyrami": "غانيرامي",
   "Paulin": "باولين",
   "Harry": "هاري",
-  "The Prosperity Treaty": "معاهدة الرخاء"
+  "The Prosperity Treaty": "معاهدة الرخاء",
+  "Hawk": "هوك"
  },
  "terms": {
   "Vraki typeface": "خط فراكي الطباعي",
@@ -25,5 +37,8 @@
   "Settings": "الإعدادات",
   "Text size": "حجم النص",
   "Language": "اللغة"
+ },
+ "notes": {
+  "Superb Hawk": "The game's name, and the in-game labels it shows (Play, Tutorial, Credits, Challenges, Back, Hawk Market), stay in English: the game itself isn't translated. Hawk, the character, is written by sound."
  }
 }

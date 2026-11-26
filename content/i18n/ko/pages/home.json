@@ -7,12 +7,64 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "언어와 글자 크기 선택은 다음에도 기억할 수 있도록 이 브라우저에만 저장됩니다. 여러분의 기기 밖으로 나가지 않습니다."
  },
- "c60f2f817f12": {
-  "en": "Source on GitHub",
-  "t": "GitHub 소스"
+ "2874748eeb75": {
+  "en": "v2 saves your progress in this browser only: best score and distance, the food you've collected, Hawk Market upgrades, challenges done, the kinds of obstacles you've flown into, and your music and sound switches. v1 saves nothing. Sharing a score from v2 opens your device's own share sheet (or copies the text); the game itself sends nothing anywhere. v2's Credits screen has a button that erases its saved progress.",
+  "t": "v2는 진행 상황을 이 브라우저에만 저장합니다: 최고 점수와 최장 거리, 모은 먹이, Hawk Market 업그레이드, 완료한 도전 과제, 부딪혀 본 장애물 종류, 그리고 음악과 효과음 스위치. v1은 아무것도 저장하지 않습니다. v2에서 점수를 공유하면 기기 자체의 공유 메뉴가 열립니다(또는 텍스트를 복사합니다). 게임 자체는 어디에도 아무것도 보내지 않습니다. v2의 크레딧 화면에는 저장된 진행 상황을 지우는 버튼이 있습니다."
  },
- "c6814a9127c0": {
-  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\">GitHub issues</a>.",
-  "t": "이 웹사이트에는 쿠키도, 분석도, 광고도 없습니다. GitHub Pages에서 호스팅하므로 페이지를 보낼 때 <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a>가 여러분의 IP 주소를 보게 됩니다. 질문은 <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\">GitHub 이슈</a>로 남겨 주세요."
+ "37c4cbd170f8": {
+  "en": "From 2014, back in 2026",
+  "t": "2014년에서, 2026년에 다시"
+ },
+ "3a9ad9e582b8": {
+  "en": "Version 0.9, the build handed in at the end of the class, ported from XNA to Godot with the same numbers and the same quirks.",
+  "t": "수업이 끝날 때 제출한 버전 0.9를 XNA에서 Godot로 옮겼습니다. 숫자도 특이한 점도 그대로입니다."
+ },
+ "41da77f14299": {
+  "en": "Two ways to play",
+  "t": "두 가지 방법으로 플레이"
+ },
+ "4df02cc740c3": {
+  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
+  "t": "인터넷 연결 없이도 열 수 있도록, 이 사이트는 방문한 페이지의 사본을 스타일, 스크립트와 함께 브라우저 저장소에 보관합니다. 이미지는 절대 저장하지 않습니다. 사본은 여러분의 기기에 남고 어디에도 전송되지 않으며, 사이트 데이터를 지우면 삭제됩니다."
+ },
+ "502f253ee02d": {
+  "en": "Hawk is a young bird who has to leave the nest and eat or starve. Hold to fly up, let go to glide, catch the small birds and dodge everything else. Superb Hawk was a college game made in 2014; here it is again, playable in your browser.",
+  "t": "호크는 둥지를 떠나야 하는 어린 새입니다. 먹지 않으면 굶어 죽어요. 누르고 있으면 위로 날고, 떼면 활공합니다. 작은 새를 잡고 나머지는 모두 피하세요. Superb Hawk는 2014년에 만든 대학 게임이고, 이제 다시 브라우저에서 할 수 있습니다."
+ },
+ "8d124782277c": {
+  "en": "v1: the 2014 game, as it was",
+  "t": "v1: 2014년 게임 그대로"
+ },
+ "9b5f6fb13303": {
+  "en": "The 2014 original →",
+  "t": "2014년 원작 →"
+ },
+ "b279b1e6c3a8": {
+  "en": "v2: the game it was meant to be",
+  "t": "v2: 원래 되었어야 할 게임"
+ },
+ "c7623f13f758": {
+  "en": "Everything the 2014 design document planned: food that keeps Hawk alive, hunters, power grids, wind, seven power-ups, the Hawk Market, challenges and an RC helicopter boss.",
+  "t": "2014년 설계 문서가 계획한 모든 것: 호크를 살리는 먹이, 사냥꾼, 송전선, 바람, 일곱 가지 파워업, Hawk Market, 도전 과제, 그리고 RC 헬리콥터 보스."
+ },
+ "e2670601b453": {
+  "en": "Superb Hawk",
+  "t": "Superb Hawk"
+ },
+ "e70473fb2f22": {
+  "en": "Superb Hawk began in spring 2014 as a group project for CSCI 313 at North Dakota State University, made with XNA for Windows Phone. See the original: its screenshots, poster, logo, how it was built, and what's kept in the repository.",
+  "t": "Superb Hawk는 2014년 봄 North Dakota State University의 CSCI 313 수업 그룹 프로젝트로 시작했으며, XNA로 Windows Phone용으로 만들어졌습니다. 원작을 살펴보세요: 스크린샷, 포스터, 로고, 만든 과정, 그리고 저장소에 남아 있는 것들."
+ },
+ "e98e8b1ba5b9": {
+  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>.",
+  "t": "이 웹사이트에는 쿠키도, 분석 도구도, 광고도 없습니다. GitHub Pages에서 호스팅되므로 페이지를 보낼 때 <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a>은 여러분의 IP 주소를 보게 됩니다. 질문은 <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>에 남겨 주세요."
+ },
+ "f07a6fefe158": {
+  "en": "Superb Hawk, a 2014 college game about a hungry young hawk, brought back to play in the browser: the original as it was (v1) and the full game its design asked for (v2).",
+  "t": "Superb Hawk는 배고픈 어린 매를 다룬 2014년 대학 게임으로, 이제 브라우저에서 다시 즐길 수 있습니다. 당시 그대로의 원작(v1)과, 설계가 원했던 완전판(v2)이 있습니다."
+ },
+ "fc99a03494d3": {
+  "en": "Behind The Scenes",
+  "t": "Behind The Scenes (비하인드)"
  }
 }

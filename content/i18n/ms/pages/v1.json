@@ -1,0 +1,130 @@
+{
+ "06bec7698f6e": {
+  "en": "Kept on purpose",
+  "t": "Dikekalkan dengan sengaja"
+ },
+ "0d6a87aaeec9": {
+  "en": "<strong>Fonts:</strong> free look-alikes of Arial and Segoe UI Mono.",
+  "t": "<strong>Fon:</strong> fon percuma yang mirip Arial dan Segoe UI Mono."
+ },
+ "13936eed9070": {
+  "en": "v1 is a museum piece, so these 2014 behaviours were kept rather than fixed. v2 is where they're fixed.",
+  "t": "v1 ialah bahan pameran muzium, jadi tingkah laku 2014 ini dikekalkan dan tidak dibaiki. Pembaikannya ada dalam v2."
+ },
+ "2080c2d144a9": {
+  "en": "The debug text (next spawn and background lists) is on screen, as in every 2014 screenshot.",
+  "t": "Teks nyahpepijat (kemunculan seterusnya dan senarai latar) dipaparkan di skrin, seperti dalam setiap tangkapan skrin 2014."
+ },
+ "216bca227fe3": {
+  "en": "Fly into the small birds (light blue, green, dark blue) for points. Bigger birds, telephone poles, windmills, buildings and helicopters cost 20 points and one block of the stamina bar.",
+  "t": "Terbang ke arah burung-burung kecil (biru muda, hijau, biru tua) untuk mata. Burung besar, tiang telefon, kincir angin, bangunan dan helikopter menolak 20 mata dan satu blok bar stamina."
+ },
+ "24d3b3b59118": {
+  "en": "<a href=\"/Superb-Hawk/\">Home</a> › v1",
+  "t": "<a href=\"/Superb-Hawk/\">Laman utama</a> › v1"
+ },
+ "258e0023624e": {
+  "en": "Play Superb Hawk v1 (2014)",
+  "t": "Main Superb Hawk v1 (2014)"
+ },
+ "3305f94a572e": {
+  "en": "Hold the mouse or a finger to climb, let go to fall. Esc or the Back key leaves a screen. D hides the debug text.",
+  "t": "Tahan tetikus atau jari untuk naik, lepaskan untuk jatuh. Esc atau kekunci Back keluar dari skrin. D menyembunyikan teks nyahpepijat."
+ },
+ "332b2b619621": {
+  "en": "The music button waits 12 seconds before it can be pressed again.",
+  "t": "Butang muzik perlu menunggu 12 saat sebelum boleh ditekan lagi."
+ },
+ "361de14fd6eb": {
+  "en": "Superb Hawk v1 (2014)",
+  "t": "Superb Hawk v1 (2014)"
+ },
+ "3f6a0a9254b0": {
+  "en": "<strong>Tutorial</strong> shows the 2014 help screen. The speaker in the corner turns the music off and on.",
+  "t": "<strong>Tutorial</strong> memaparkan skrin bantuan 2014. Pembesar suara di sudut mematikan dan menghidupkan muzik."
+ },
+ "409edc1c6f7b": {
+  "en": "v1: the 2014 game, as it was · Superb Hawk",
+  "t": "v1: permainan 2014, seperti dahulu · Superb Hawk"
+ },
+ "4ec00394908f": {
+  "en": "How to play",
+  "t": "Cara bermain"
+ },
+ "5860b90cff99": {
+  "en": "Difficulty keeps climbing between games; it only resets when the page reloads.",
+  "t": "Kesukaran terus meningkat antara permainan; ia hanya ditetapkan semula apabila halaman dimuat semula."
+ },
+ "5d37af2a54c4": {
+  "en": "Loads the game (about 14 MB, once for both versions) when you press play",
+  "t": "Memuatkan permainan (kira-kira 14 MB, sekali sahaja untuk kedua-dua versi) apabila anda tekan main"
+ },
+ "5efada0e1f1b": {
+  "en": "<strong>Music:</strong> the 2014 songs were licensed tracks whose license doesn't allow sharing the files, so v1 plays two new tunes in their place.",
+  "t": "<strong>Muzik:</strong> lagu-lagu 2014 ialah trek berlesen yang lesennya tidak membenarkan fail dikongsi, jadi v1 memainkan dua lagu baharu sebagai ganti."
+ },
+ "5f05fdccd529": {
+  "en": "<strong>Play</strong> starts the flight. Hold to climb; the longer you hold, the faster Hawk rises. Let go and he falls faster and faster.",
+  "t": "<strong>Play</strong> memulakan penerbangan. Tahan untuk naik; makin lama ditahan, makin laju Hawk naik. Lepaskan dan ia jatuh makin lama makin laju."
+ },
+ "5fd3b61b463a": {
+  "en": "What's different",
+  "t": "Apa yang berbeza"
+ },
+ "651393bc3cef": {
+  "en": "The red bigger bird was added to the game twice, so it flies twice as fast.",
+  "t": "Burung besar merah dimasukkan ke dalam permainan dua kali, jadi ia terbang dua kali lebih laju."
+ },
+ "7c9f77ee7abf": {
+  "en": "Every obstacle that leaves the screen is worth 10 points; every small bird that gets away costs 20.",
+  "t": "Setiap halangan yang keluar dari skrin bernilai 10 mata; setiap burung kecil yang terlepas menolak 20."
+ },
+ "7eaffb39317a": {
+  "en": "Credits and Challenges were never wired up in v0.9, so they do nothing.",
+  "t": "Credits dan Challenges tidak pernah disambungkan dalam v0.9, jadi ia tidak berbuat apa-apa."
+ },
+ "912fbbbc64a6": {
+  "en": "<strong>A Back key:</strong> phones had a hardware Back button. On screen it's the small \"Back\" box in the top-right corner (or Esc).",
+  "t": "<strong>Kekunci Kembali:</strong> telefon dahulu ada butang Back fizikal. Di skrin, ia ialah kotak kecil \"Back\" di sudut kanan atas (atau Esc)."
+ },
+ "9dd656c5d0b4": {
+  "en": "After any hit or meal, nothing else counts for about 3.6 seconds, not even food.",
+  "t": "Selepas setiap perlanggaran atau makan, tiada apa yang dikira selama kira-kira 3.6 saat, termasuk makanan."
+ },
+ "bf817349b777": {
+  "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a>, next to the 2014 original in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a>. More about the original: <a href=\"/Superb-Hawk/original/\">the 2014 original</a>.",
+  "t": "Kodnya ada dalam <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a>, di sebelah versi asal 2014 dalam <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a>. Lagi tentang versi asal: <a href=\"/Superb-Hawk/original/\">versi asal 2014</a>."
+ },
+ "c387454c57b1": {
+  "en": "The game ticks 16 times a second (every 60 ms), as the original did.",
+  "t": "Permainan dikemas kini 16 kali sesaat (setiap 60 ms), seperti asalnya."
+ },
+ "c4cf06fef341": {
+  "en": "Play Superb Hawk v0.9, the 2014 XNA college game, ported to Godot with the same numbers and the same quirks.",
+  "t": "Mainkan Superb Hawk v0.9, permainan universiti XNA tahun 2014, dipindahkan ke Godot dengan nombor yang sama dan keanehan yang sama."
+ },
+ "d15f886d60b1": {
+  "en": "Full screen",
+  "t": "Skrin penuh"
+ },
+ "d5604fa7ee49": {
+  "en": "Open the game on its own",
+  "t": "Buka permainan secara berasingan"
+ },
+ "e75165b9a7a0": {
+  "en": "Stamina only goes down: eating doesn't refill it yet.",
+  "t": "Stamina hanya berkurang: makan belum mengisinya semula."
+ },
+ "e798d86df066": {
+  "en": "When the stamina bar is empty, it's game over. Press Play to fly again.",
+  "t": "Apabila bar stamina kosong, permainan tamat. Tekan Play untuk terbang semula."
+ },
+ "ed8cab2b14b3": {
+  "en": "This is Superb Hawk version 0.9, the build handed in at the end of the class in May 2014, running again. Its C# code was ported line by line from XNA to Godot, keeping every number and the order of every step, so it plays the way it did on a Windows Phone.",
+  "t": "Inilah Superb Hawk versi 0.9, binaan yang dihantar pada akhir kursus pada Mei 2014, kini berjalan semula. Kod C#nya dipindahkan baris demi baris daripada XNA ke Godot, mengekalkan setiap nombor dan susunan setiap langkah, jadi ia dimainkan sama seperti di Windows Phone."
+ },
+ "f5cd793e3392": {
+  "en": "<strong>Smoother picture:</strong> things glide between ticks instead of jumping 16 times a second. The game itself still ticks at the old speed.",
+  "t": "<strong>Gambar lebih lancar:</strong> semuanya meluncur antara kemas kini dan tidak melompat 16 kali sesaat. Permainan itu sendiri masih berjalan pada kelajuan lama."
+ }
+}

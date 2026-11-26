@@ -1,0 +1,170 @@
+{
+ "06eae8309422": {
+  "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v2\" data-astro-cid-2vwsk6e5=\"\">game/v2</a>. Want the original instead? <a href=\"/Superb-Hawk/v1/\" data-astro-cid-2vwsk6e5=\"\">Play v1</a>.",
+  "t": "Mã nằm trong <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v2\" data-astro-cid-2vwsk6e5=\"\">game/v2</a>. Thích bản gốc hơn? <a href=\"/Superb-Hawk/v1/\" data-astro-cid-2vwsk6e5=\"\">Chơi v1</a>."
+ },
+ "0e0b9eb80854": {
+  "en": "Hawk Market",
+  "t": "Hawk Market"
+ },
+ "0f05563d9ae7": {
+  "en": "Helmet: one free hit",
+  "t": "Mũ bảo hiểm: một lần va chạm miễn phí"
+ },
+ "12d20a682a7b": {
+  "en": "Play Superb Hawk v2: the endless flight the 2014 design planned, with food, hunters, power-ups, the Hawk Market, challenges and a boss.",
+  "t": "Chơi Superb Hawk v2: chuyến bay bất tận mà bản thiết kế năm 2014 đã lên kế hoạch, với thức ăn, thợ săn, vật phẩm, Hawk Market, thử thách và một trùm."
+ },
+ "1a3faf30823d": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Sound:</strong> new music for the menu, each scenario and the boss, and every sound effect on the 2014 list, all made in code.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Âm thanh:</strong> nhạc mới cho menu, từng cảnh và trùm, cùng mọi hiệu ứng âm thanh trong danh sách năm 2014, tất cả làm bằng mã."
+ },
+ "1c8896b49e01": {
+  "en": "v2 in the desert: Hawk wearing a helmet while the RC helicopter boss flies in",
+  "t": "v2 ở sa mạc: Hawk đội mũ bảo hiểm trong lúc trùm trực thăng điều khiển bay tới"
+ },
+ "275855b30ece": {
+  "en": "In 2014 the design document described much more than the class had time to build. v2 builds that list: the same Hawk, backgrounds and bigger birds, now with hunger, hunters, power grids, wind, power-ups, a market, challenges and a boss.",
+  "t": "Năm 2014, tài liệu thiết kế mô tả nhiều hơn hẳn những gì môn học có thời gian làm. v2 dựng nên danh sách đó: vẫn Hawk, vẫn nền và chim lớn, giờ có thêm cơn đói, thợ săn, lưới điện, gió, vật phẩm, cửa hàng, thử thách và một trùm."
+ },
+ "29b634243f1a": {
+  "en": "v2: the game it was meant to be · Superb Hawk",
+  "t": "v2: trò chơi đúng như lẽ ra phải có · Superb Hawk"
+ },
+ "29d5cc679376": {
+  "en": "Eat a number of birds",
+  "t": "Ăn một số lượng chim"
+ },
+ "2f4fa13d397d": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">No ads:</strong> the 2014 plan had ads in the menu and at game over. v2 has none.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Không quảng cáo:</strong> kế hoạch năm 2014 có quảng cáo ở menu và khi kết thúc. v2 không có cái nào."
+ },
+ "355e9795d108": {
+  "en": "Power-ups",
+  "t": "Vật phẩm tăng sức mạnh"
+ },
+ "358600a42a25": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Dodge:</strong> bigger birds, telephone poles, windmills, buildings, fences, drones, RC helicopters, hunters and kids with slingshots each cost stamina. Power grids and the pro hunters' red shots end the flight at once. Wind currents push Hawk up or down.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Né:</strong> chim lớn, cột điện thoại, cối xay gió, tòa nhà, hàng rào, máy bay không người lái, trực thăng điều khiển, thợ săn và trẻ em cầm ná đều làm mất thể lực. Lưới điện và đạn đỏ của thợ săn chuyên nghiệp kết thúc chuyến bay ngay lập tức. Luồng gió đẩy Hawk lên hoặc xuống."
+ },
+ "3f69ca2624b2": {
+  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses.",
+  "t": "Giữ (chuột, ngón tay, Space hoặc phím mũi tên lên) để bay lên, thả ra để lượn. Esc hoặc P để tạm dừng."
+ },
+ "45d4f0352caf": {
+  "en": "What's new in v2",
+  "t": "Điểm mới trong v2"
+ },
+ "4d9ea94bf19b": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Art:</strong> the 2014 sprites and backgrounds are used as they were, including the two death animations that were drawn but never used. Their flat sky is made see-through so clouds and far hills can drift behind. The fence, drone, hunters, kids, wind and power-up badges never got 2014 art, so they're drawn in code in a matching flat style.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Hình ảnh:</strong> sprite và nền năm 2014 được dùng nguyên như cũ, kể cả hai đoạn hoạt hình chết đã vẽ nhưng chưa từng dùng. Bầu trời phẳng của chúng được làm trong suốt để mây và đồi xa trôi phía sau. Hàng rào, máy bay không người lái, thợ săn, trẻ em, gió và huy hiệu vật phẩm chưa bao giờ có hình năm 2014, nên được vẽ bằng mã theo phong cách phẳng tương tự."
+ },
+ "527c3d1fe746": {
+  "en": "Rocket: fly twice as fast",
+  "t": "Tên lửa: bay nhanh gấp đôi"
+ },
+ "66b45bca3a44": {
+  "en": "v2 in the forest: a pro hunter in a red shirt aims at Hawk while he catches a small bird",
+  "t": "v2 trong rừng: một thợ săn chuyên nghiệp áo đỏ nhắm vào Hawk khi nó bắt một con chim nhỏ"
+ },
+ "6a3664b38aa0": {
+  "en": "Increase Stamina",
+  "t": "Tăng thể lực"
+ },
+ "8352559fa9b4": {
+  "en": "Fly a distance in one flight",
+  "t": "Bay một quãng đường trong một chuyến"
+ },
+ "85ddc4ed5779": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Fly:</strong> hold to climb, let go to glide. The ground stops Hawk but never hurts him.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Bay:</strong> giữ để bay lên, thả ra để lượn. Mặt đất chặn Hawk lại nhưng không bao giờ làm nó đau."
+ },
+ "89026c8ec3a4": {
+  "en": "Food is the money, as in Jetpack Joyride. Spend it on upgrades that last: a bigger stomach, slower hunger, longer power-ups, more power-ups, and a helmet at the start of every flight.",
+  "t": "Thức ăn là tiền, giống như trong Jetpack Joyride. Dùng nó cho những nâng cấp lâu dài: dạ dày to hơn, đói chậm hơn, vật phẩm kéo dài hơn, nhiều vật phẩm hơn và một chiếc mũ bảo hiểm khi bắt đầu mỗi chuyến bay."
+ },
+ "8bbcbca1726e": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Numbers:</strong> speeds, damage, costs and challenge targets are new; the 2014 document left them open.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Con số:</strong> tốc độ, sát thương, giá và mục tiêu thử thách là mới; tài liệu năm 2014 để ngỏ những điều này."
+ },
+ "926cfa722bff": {
+  "en": "Eat every kind of small bird",
+  "t": "Ăn mọi loại chim nhỏ"
+ },
+ "935edbe91f7d": {
+  "en": "Pictures",
+  "t": "Hình ảnh"
+ },
+ "9693a7c02041": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Score</strong> goes up with every metre, every bird eaten, every obstacle dodged and every challenge finished.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Điểm số</strong> tăng theo từng mét, từng con chim bị ăn, từng chướng ngại vật được né và từng thử thách hoàn thành."
+ },
+ "a02e2557da97": {
+  "en": "Slow Time",
+  "t": "Làm chậm thời gian"
+ },
+ "ad4800c326c8": {
+  "en": "Fly without eating for a while",
+  "t": "Bay một lúc mà không ăn"
+ },
+ "b66e84210444": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Saving:</strong> progress stays in this browser only (see <a href=\"/Superb-Hawk/#privacy\" data-astro-cid-2vwsk6e5=\"\">Privacy</a>).",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Lưu:</strong> tiến trình chỉ nằm trong trình duyệt này (xem <a href=\"/Superb-Hawk/#privacy\" data-astro-cid-2vwsk6e5=\"\">Quyền riêng tư</a>)."
+ },
+ "ba21d4c79ca5": {
+  "en": "From the 2014 design",
+  "t": "Từ bản thiết kế năm 2014"
+ },
+ "bfbcdd86e0fb": {
+  "en": "Hunt Mode: food counts double",
+  "t": "Chế độ săn: thức ăn tính gấp đôi"
+ },
+ "c4a728ca453f": {
+  "en": "Run out of stamina at a set distance",
+  "t": "Cạn thể lực ở một quãng đường định sẵn"
+ },
+ "cb338a4854be": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Boss:</strong> every 1,200 m an RC helicopter dives at Hawk's height three times, with a warning first. Survive and it leaves a reward.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Trùm:</strong> cứ mỗi 1.200 m, một chiếc trực thăng điều khiển lao vào độ cao của Hawk ba lần, có cảnh báo trước. Sống sót thì nó bỏ đi và để lại phần thưởng."
+ },
+ "d27656e1ec9e": {
+  "en": "Superb Hawk v2",
+  "t": "Superb Hawk v2"
+ },
+ "d4857193db8d": {
+  "en": "Fly into every kind of obstacle",
+  "t": "Đâm vào mọi loại chướng ngại vật"
+ },
+ "d70bed8d773a": {
+  "en": "v2 in the desert: a power grid on the ground and a wind current in the sky",
+  "t": "v2 ở sa mạc: một lưới điện trên mặt đất và một luồng gió trên trời"
+ },
+ "dcdbb0e3909c": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Eat:</strong> Hawk gets hungry as he flies, and the stamina bar slowly empties. Small birds fill it up and go into your food bank.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Ăn:</strong> Hawk đói dần khi bay, và thanh thể lực từ từ cạn. Chim nhỏ làm đầy lại thanh này và được cất vào kho thức ăn của bạn."
+ },
+ "eb7fe5c0337b": {
+  "en": "The v2 main menu, keeping the 2014 picture and buttons, with the Hawk Market and sound switches",
+  "t": "Menu chính của v2, giữ hình và các nút năm 2014, thêm Hawk Market và công tắc âm thanh"
+ },
+ "f0abc371850d": {
+  "en": "Invincibility: hits cost nothing",
+  "t": "Bất tử: va chạm không mất gì"
+ },
+ "f643e0e00d56": {
+  "en": "Play Superb Hawk v2",
+  "t": "Chơi Superb Hawk v2"
+ },
+ "fd9738382f92": {
+  "en": "Strike Team: mini hawks catch the food",
+  "t": "Đội đột kích: diều hâu tí hon bắt thức ăn"
+ },
+ "ff38765fb13e": {
+  "en": "Challenges",
+  "t": "Thử thách"
+ },
+ "ff3b41931001": {
+  "en": "<a href=\"/Superb-Hawk/\" data-astro-cid-2vwsk6e5=\"\">Home</a> › v2",
+  "t": "<a href=\"/Superb-Hawk/\" data-astro-cid-2vwsk6e5=\"\">Trang chủ</a> › v2"
+ }
+}

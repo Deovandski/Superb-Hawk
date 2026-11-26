@@ -1,0 +1,170 @@
+{
+ "06eae8309422": {
+  "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v2\" data-astro-cid-2vwsk6e5=\"\">game/v2</a>. Want the original instead? <a href=\"/Superb-Hawk/v1/\" data-astro-cid-2vwsk6e5=\"\">Play v1</a>.",
+  "t": "โค้ดอยู่ใน <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v2\" data-astro-cid-2vwsk6e5=\"\">game/v2</a> ชอบต้นฉบับมากกว่าไหม? <a href=\"/Superb-Hawk/v1/\" data-astro-cid-2vwsk6e5=\"\">เล่น v1</a>"
+ },
+ "0e0b9eb80854": {
+  "en": "Hawk Market",
+  "t": "Hawk Market"
+ },
+ "0f05563d9ae7": {
+  "en": "Helmet: one free hit",
+  "t": "หมวกกันน็อก: ชนฟรีหนึ่งครั้ง"
+ },
+ "12d20a682a7b": {
+  "en": "Play Superb Hawk v2: the endless flight the 2014 design planned, with food, hunters, power-ups, the Hawk Market, challenges and a boss.",
+  "t": "เล่น Superb Hawk v2: การบินไม่รู้จบตามที่การออกแบบปี 2014 วางไว้ พร้อมอาหาร นักล่า พาวเวอร์อัป Hawk Market ภารกิจท้าทาย และบอส"
+ },
+ "1a3faf30823d": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Sound:</strong> new music for the menu, each scenario and the boss, and every sound effect on the 2014 list, all made in code.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">เสียง:</strong> เพลงใหม่สำหรับเมนู แต่ละฉาก และบอส และเสียงประกอบทุกเสียงในรายการปี 2014 ทั้งหมดสร้างด้วยโค้ด"
+ },
+ "1c8896b49e01": {
+  "en": "v2 in the desert: Hawk wearing a helmet while the RC helicopter boss flies in",
+  "t": "v2 ในทะเลทราย: ฮอว์กสวมหมวกกันน็อก ขณะที่บอสเฮลิคอปเตอร์บังคับวิทยุบินเข้ามา"
+ },
+ "275855b30ece": {
+  "en": "In 2014 the design document described much more than the class had time to build. v2 builds that list: the same Hawk, backgrounds and bigger birds, now with hunger, hunters, power grids, wind, power-ups, a market, challenges and a boss.",
+  "t": "ในปี 2014 เอกสารออกแบบเขียนไว้มากกว่าที่วิชาจะมีเวลาสร้าง v2 สร้างรายการนั้นขึ้นมา: ฮอว์กตัวเดิม พื้นหลังและนกตัวใหญ่แบบเดิม ตอนนี้มีความหิว นักล่า สายไฟฟ้า ลม พาวเวอร์อัป ร้านค้า ภารกิจท้าทาย และบอส"
+ },
+ "29b634243f1a": {
+  "en": "v2: the game it was meant to be · Superb Hawk",
+  "t": "v2: เกมในแบบที่ควรจะเป็น · Superb Hawk"
+ },
+ "29d5cc679376": {
+  "en": "Eat a number of birds",
+  "t": "กินนกให้ได้จำนวนหนึ่ง"
+ },
+ "2f4fa13d397d": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">No ads:</strong> the 2014 plan had ads in the menu and at game over. v2 has none.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">ไม่มีโฆษณา:</strong> แผนปี 2014 มีโฆษณาในเมนูและตอน Game Over แต่ v2 ไม่มีเลย"
+ },
+ "355e9795d108": {
+  "en": "Power-ups",
+  "t": "พาวเวอร์อัป"
+ },
+ "358600a42a25": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Dodge:</strong> bigger birds, telephone poles, windmills, buildings, fences, drones, RC helicopters, hunters and kids with slingshots each cost stamina. Power grids and the pro hunters' red shots end the flight at once. Wind currents push Hawk up or down.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">หลบ:</strong> นกตัวใหญ่ เสาโทรศัพท์ กังหันลม อาคาร รั้ว โดรน เฮลิคอปเตอร์บังคับวิทยุ นักล่า และเด็กถือหนังสติ๊ก ล้วนทำให้เสียพลัง สายไฟฟ้าและกระสุนสีแดงของนักล่ามืออาชีพทำให้การบินจบทันที กระแสลมจะดันฮอว์กขึ้นหรือลง"
+ },
+ "3f69ca2624b2": {
+  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses.",
+  "t": "กดค้าง (เมาส์ นิ้ว Space หรือลูกศรขึ้น) เพื่อบินขึ้น ปล่อยเพื่อร่อน Esc หรือ P เพื่อหยุดชั่วคราว"
+ },
+ "45d4f0352caf": {
+  "en": "What's new in v2",
+  "t": "สิ่งใหม่ใน v2"
+ },
+ "4d9ea94bf19b": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Art:</strong> the 2014 sprites and backgrounds are used as they were, including the two death animations that were drawn but never used. Their flat sky is made see-through so clouds and far hills can drift behind. The fence, drone, hunters, kids, wind and power-up badges never got 2014 art, so they're drawn in code in a matching flat style.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">ภาพ:</strong> ใช้สไปรต์และพื้นหลังของปี 2014 ตามเดิม รวมถึงแอนิเมชันตายสองแบบที่วาดไว้แต่ไม่เคยใช้ ท้องฟ้าแบน ๆ ถูกทำให้โปร่งใสเพื่อให้เมฆและเนินเขาไกล ๆ ลอยผ่านด้านหลัง รั้ว โดรน นักล่า เด็ก ลม และเหรียญพาวเวอร์อัปไม่เคยมีภาพในปี 2014 จึงวาดด้วยโค้ดในสไตล์แบนที่เข้ากัน"
+ },
+ "527c3d1fe746": {
+  "en": "Rocket: fly twice as fast",
+  "t": "จรวด: บินเร็วเป็นสองเท่า"
+ },
+ "66b45bca3a44": {
+  "en": "v2 in the forest: a pro hunter in a red shirt aims at Hawk while he catches a small bird",
+  "t": "v2 ในป่า: นักล่ามืออาชีพในเสื้อแดงเล็งไปที่ฮอว์กขณะที่เขาจับนกตัวเล็ก"
+ },
+ "6a3664b38aa0": {
+  "en": "Increase Stamina",
+  "t": "เพิ่มพลัง"
+ },
+ "8352559fa9b4": {
+  "en": "Fly a distance in one flight",
+  "t": "บินให้ได้ระยะทางหนึ่งในการบินครั้งเดียว"
+ },
+ "85ddc4ed5779": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Fly:</strong> hold to climb, let go to glide. The ground stops Hawk but never hurts him.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">บิน:</strong> กดค้างเพื่อบินขึ้น ปล่อยเพื่อร่อน พื้นดินหยุดฮอว์กไว้แต่ไม่เคยทำให้เขาเจ็บ"
+ },
+ "89026c8ec3a4": {
+  "en": "Food is the money, as in Jetpack Joyride. Spend it on upgrades that last: a bigger stomach, slower hunger, longer power-ups, more power-ups, and a helmet at the start of every flight.",
+  "t": "อาหารคือเงิน เหมือนใน Jetpack Joyride ใช้มันซื้ออัปเกรดถาวร: กระเพาะที่ใหญ่ขึ้น หิวช้าลง พาวเวอร์อัปที่อยู่นานขึ้น พาวเวอร์อัปที่มาบ่อยขึ้น และหมวกกันน็อกตอนเริ่มบินทุกครั้ง"
+ },
+ "8bbcbca1726e": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Numbers:</strong> speeds, damage, costs and challenge targets are new; the 2014 document left them open.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">ตัวเลข:</strong> ความเร็ว ความเสียหาย ราคา และเป้าหมายภารกิจเป็นของใหม่ เอกสารปี 2014 ไม่ได้กำหนดไว้"
+ },
+ "926cfa722bff": {
+  "en": "Eat every kind of small bird",
+  "t": "กินนกตัวเล็กให้ครบทุกประเภท"
+ },
+ "935edbe91f7d": {
+  "en": "Pictures",
+  "t": "รูปภาพ"
+ },
+ "9693a7c02041": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Score</strong> goes up with every metre, every bird eaten, every obstacle dodged and every challenge finished.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">คะแนน</strong>เพิ่มขึ้นทุกเมตร ทุกครั้งที่กินนก หลบสิ่งกีดขวาง และทำภารกิจสำเร็จ"
+ },
+ "a02e2557da97": {
+  "en": "Slow Time",
+  "t": "เวลาช้าลง"
+ },
+ "ad4800c326c8": {
+  "en": "Fly without eating for a while",
+  "t": "บินโดยไม่กินอะไรสักพัก"
+ },
+ "b66e84210444": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Saving:</strong> progress stays in this browser only (see <a href=\"/Superb-Hawk/#privacy\" data-astro-cid-2vwsk6e5=\"\">Privacy</a>).",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">การบันทึก:</strong> ความคืบหน้าอยู่ในเบราว์เซอร์นี้เท่านั้น (ดู <a href=\"/Superb-Hawk/#privacy\" data-astro-cid-2vwsk6e5=\"\">ความเป็นส่วนตัว</a>)"
+ },
+ "ba21d4c79ca5": {
+  "en": "From the 2014 design",
+  "t": "จากการออกแบบปี 2014"
+ },
+ "bfbcdd86e0fb": {
+  "en": "Hunt Mode: food counts double",
+  "t": "โหมดล่า: อาหารได้ผลเป็นสองเท่า"
+ },
+ "c4a728ca453f": {
+  "en": "Run out of stamina at a set distance",
+  "t": "ใช้พลังจนหมดที่ระยะทางที่กำหนด"
+ },
+ "cb338a4854be": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Boss:</strong> every 1,200 m an RC helicopter dives at Hawk's height three times, with a warning first. Survive and it leaves a reward.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">บอส:</strong> ทุก 1,200 m เฮลิคอปเตอร์บังคับวิทยุจะพุ่งเข้าใส่ระดับความสูงของฮอว์กสามครั้ง โดยเตือนก่อน รอดได้แล้วมันจะจากไปพร้อมทิ้งรางวัลไว้"
+ },
+ "d27656e1ec9e": {
+  "en": "Superb Hawk v2",
+  "t": "Superb Hawk v2"
+ },
+ "d4857193db8d": {
+  "en": "Fly into every kind of obstacle",
+  "t": "ชนสิ่งกีดขวางให้ครบทุกประเภท"
+ },
+ "d70bed8d773a": {
+  "en": "v2 in the desert: a power grid on the ground and a wind current in the sky",
+  "t": "v2 ในทะเลทราย: สายไฟฟ้าบนพื้นและกระแสลมบนท้องฟ้า"
+ },
+ "dcdbb0e3909c": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Eat:</strong> Hawk gets hungry as he flies, and the stamina bar slowly empties. Small birds fill it up and go into your food bank.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">กิน:</strong> ฮอว์กจะหิวระหว่างบิน และแถบพลังจะค่อย ๆ ลดลง นกตัวเล็กช่วยเติมแถบนี้และเข้าไปอยู่ในคลังอาหารของคุณ"
+ },
+ "eb7fe5c0337b": {
+  "en": "The v2 main menu, keeping the 2014 picture and buttons, with the Hawk Market and sound switches",
+  "t": "เมนูหลักของ v2 ที่ใช้ภาพและปุ่มของปี 2014 พร้อม Hawk Market และสวิตช์เสียง"
+ },
+ "f0abc371850d": {
+  "en": "Invincibility: hits cost nothing",
+  "t": "อมตะ: ชนแล้วไม่เสียอะไร"
+ },
+ "f643e0e00d56": {
+  "en": "Play Superb Hawk v2",
+  "t": "เล่น Superb Hawk v2"
+ },
+ "fd9738382f92": {
+  "en": "Strike Team: mini hawks catch the food",
+  "t": "ทีมจู่โจม: เหยี่ยวจิ๋วช่วยจับอาหาร"
+ },
+ "ff38765fb13e": {
+  "en": "Challenges",
+  "t": "ภารกิจท้าทาย"
+ },
+ "ff3b41931001": {
+  "en": "<a href=\"/Superb-Hawk/\" data-astro-cid-2vwsk6e5=\"\">Home</a> › v2",
+  "t": "<a href=\"/Superb-Hawk/\" data-astro-cid-2vwsk6e5=\"\">หน้าแรก</a> › v2"
+ }
+}

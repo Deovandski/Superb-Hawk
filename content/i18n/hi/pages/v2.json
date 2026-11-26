@@ -1,0 +1,170 @@
+{
+ "06eae8309422": {
+  "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v2\" data-astro-cid-2vwsk6e5=\"\">game/v2</a>. Want the original instead? <a href=\"/Superb-Hawk/v1/\" data-astro-cid-2vwsk6e5=\"\">Play v1</a>.",
+  "t": "कोड <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v2\" data-astro-cid-2vwsk6e5=\"\">game/v2</a> में है। मूल गेम पसंद है? <a href=\"/Superb-Hawk/v1/\" data-astro-cid-2vwsk6e5=\"\">v1 खेलें</a>।"
+ },
+ "0e0b9eb80854": {
+  "en": "Hawk Market",
+  "t": "Hawk Market"
+ },
+ "0f05563d9ae7": {
+  "en": "Helmet: one free hit",
+  "t": "हेलमेट: एक टक्कर मुफ़्त"
+ },
+ "12d20a682a7b": {
+  "en": "Play Superb Hawk v2: the endless flight the 2014 design planned, with food, hunters, power-ups, the Hawk Market, challenges and a boss.",
+  "t": "Superb Hawk v2 खेलें: 2014 के डिज़ाइन में सोची गई अंतहीन उड़ान, खाना, शिकारी, पावर-अप, Hawk Market, चुनौतियाँ और एक बॉस के साथ।"
+ },
+ "1a3faf30823d": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Sound:</strong> new music for the menu, each scenario and the boss, and every sound effect on the 2014 list, all made in code.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">आवाज़:</strong> मेनू, हर दृश्य और बॉस के लिए नया संगीत, और 2014 की सूची का हर साउंड इफ़ेक्ट, सब कोड से बना।"
+ },
+ "1c8896b49e01": {
+  "en": "v2 in the desert: Hawk wearing a helmet while the RC helicopter boss flies in",
+  "t": "रेगिस्तान में v2: हेलमेट पहने हॉक, जबकि रिमोट-कंट्रोल हेलीकॉप्टर बॉस उड़कर आ रहा है"
+ },
+ "275855b30ece": {
+  "en": "In 2014 the design document described much more than the class had time to build. v2 builds that list: the same Hawk, backgrounds and bigger birds, now with hunger, hunters, power grids, wind, power-ups, a market, challenges and a boss.",
+  "t": "2014 में डिज़ाइन दस्तावेज़ ने उससे कहीं ज़्यादा बताया था जितना कोर्स के समय में बन सका। v2 वह सूची बनाता है: वही हॉक, वही पृष्ठभूमियाँ और बड़े पक्षी, अब भूख, शिकारी, बिजली के तार, हवा, पावर-अप, एक दुकान, चुनौतियों और एक बॉस के साथ।"
+ },
+ "29b634243f1a": {
+  "en": "v2: the game it was meant to be · Superb Hawk",
+  "t": "v2: वह गेम जो इसे होना था · Superb Hawk"
+ },
+ "29d5cc679376": {
+  "en": "Eat a number of birds",
+  "t": "तय संख्या में पक्षी खाएँ"
+ },
+ "2f4fa13d397d": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">No ads:</strong> the 2014 plan had ads in the menu and at game over. v2 has none.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">कोई विज्ञापन नहीं:</strong> 2014 की योजना में मेनू और गेम ओवर पर विज्ञापन थे। v2 में एक भी नहीं है।"
+ },
+ "355e9795d108": {
+  "en": "Power-ups",
+  "t": "पावर-अप"
+ },
+ "358600a42a25": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Dodge:</strong> bigger birds, telephone poles, windmills, buildings, fences, drones, RC helicopters, hunters and kids with slingshots each cost stamina. Power grids and the pro hunters' red shots end the flight at once. Wind currents push Hawk up or down.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">बचें:</strong> बड़े पक्षी, टेलीफ़ोन के खंभे, पवनचक्कियाँ, इमारतें, बाड़, ड्रोन, रिमोट-कंट्रोल हेलीकॉप्टर, शिकारी और गुलेल वाले बच्चे, सब स्टैमिना घटाते हैं। बिजली के तार और पेशेवर शिकारियों की लाल गोलियाँ उड़ान तुरंत खत्म कर देती हैं। हवा की धाराएँ हॉक को ऊपर या नीचे धकेलती हैं।"
+ },
+ "3f69ca2624b2": {
+  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses.",
+  "t": "ऊपर जाने के लिए दबाए रखें (माउस, उँगली, Space या ऊपर वाला तीर), ग्लाइड करने के लिए छोड़ दें। Esc या P से रोकें।"
+ },
+ "45d4f0352caf": {
+  "en": "What's new in v2",
+  "t": "v2 में नया क्या है"
+ },
+ "4d9ea94bf19b": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Art:</strong> the 2014 sprites and backgrounds are used as they were, including the two death animations that were drawn but never used. Their flat sky is made see-through so clouds and far hills can drift behind. The fence, drone, hunters, kids, wind and power-up badges never got 2014 art, so they're drawn in code in a matching flat style.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">चित्र:</strong> 2014 के स्प्राइट और पृष्ठभूमियाँ वैसे ही इस्तेमाल हुए हैं, उन दो मौत वाले एनिमेशन के साथ भी जो बने तो थे पर कभी इस्तेमाल नहीं हुए। उनका सपाट आसमान पारदर्शी किया गया है ताकि बादल और दूर की पहाड़ियाँ पीछे से गुज़र सकें। बाड़, ड्रोन, शिकारी, बच्चे, हवा और पावर-अप के बैज की 2014 में कोई तस्वीर नहीं बनी थी, इसलिए उन्हें कोड से मिलती-जुलती सपाट शैली में बनाया गया है।"
+ },
+ "527c3d1fe746": {
+  "en": "Rocket: fly twice as fast",
+  "t": "रॉकेट: दोगुनी रफ़्तार से उड़ें"
+ },
+ "66b45bca3a44": {
+  "en": "v2 in the forest: a pro hunter in a red shirt aims at Hawk while he catches a small bird",
+  "t": "जंगल में v2: लाल शर्ट वाला पेशेवर शिकारी हॉक पर निशाना साधता है, जब वह एक छोटा पक्षी पकड़ता है"
+ },
+ "6a3664b38aa0": {
+  "en": "Increase Stamina",
+  "t": "स्टैमिना बढ़ाएँ"
+ },
+ "8352559fa9b4": {
+  "en": "Fly a distance in one flight",
+  "t": "एक उड़ान में तय दूरी पूरी करें"
+ },
+ "85ddc4ed5779": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Fly:</strong> hold to climb, let go to glide. The ground stops Hawk but never hurts him.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">उड़ें:</strong> ऊपर जाने के लिए दबाए रखें, ग्लाइड करने के लिए छोड़ दें। ज़मीन हॉक को रोकती है पर कभी चोट नहीं पहुँचाती।"
+ },
+ "89026c8ec3a4": {
+  "en": "Food is the money, as in Jetpack Joyride. Spend it on upgrades that last: a bigger stomach, slower hunger, longer power-ups, more power-ups, and a helmet at the start of every flight.",
+  "t": "Jetpack Joyride की तरह खाना ही पैसा है। इसे स्थायी अपग्रेड पर खर्च करें: बड़ा पेट, धीमी भूख, ज़्यादा देर चलने वाले पावर-अप, ज़्यादा पावर-अप, और हर उड़ान की शुरुआत में एक हेलमेट।"
+ },
+ "8bbcbca1726e": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Numbers:</strong> speeds, damage, costs and challenge targets are new; the 2014 document left them open.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">नंबर:</strong> रफ़्तार, नुकसान, कीमतें और चुनौतियों के लक्ष्य नए हैं; 2014 के दस्तावेज़ ने इन्हें खुला छोड़ा था।"
+ },
+ "926cfa722bff": {
+  "en": "Eat every kind of small bird",
+  "t": "हर तरह का छोटा पक्षी खाएँ"
+ },
+ "935edbe91f7d": {
+  "en": "Pictures",
+  "t": "तस्वीरें"
+ },
+ "9693a7c02041": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Score</strong> goes up with every metre, every bird eaten, every obstacle dodged and every challenge finished.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">स्कोर</strong> हर मीटर, हर खाए पक्षी, हर बची बाधा और हर पूरी चुनौती के साथ बढ़ता है।"
+ },
+ "a02e2557da97": {
+  "en": "Slow Time",
+  "t": "धीमा समय"
+ },
+ "ad4800c326c8": {
+  "en": "Fly without eating for a while",
+  "t": "कुछ देर बिना खाए उड़ें"
+ },
+ "b66e84210444": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Saving:</strong> progress stays in this browser only (see <a href=\"/Superb-Hawk/#privacy\" data-astro-cid-2vwsk6e5=\"\">Privacy</a>).",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">सेव:</strong> प्रगति सिर्फ़ इसी ब्राउज़र में रहती है (देखें <a href=\"/Superb-Hawk/#privacy\" data-astro-cid-2vwsk6e5=\"\">गोपनीयता</a>)।"
+ },
+ "ba21d4c79ca5": {
+  "en": "From the 2014 design",
+  "t": "2014 के डिज़ाइन से"
+ },
+ "bfbcdd86e0fb": {
+  "en": "Hunt Mode: food counts double",
+  "t": "हंट मोड: खाने का असर दोगुना"
+ },
+ "c4a728ca453f": {
+  "en": "Run out of stamina at a set distance",
+  "t": "तय दूरी पर स्टैमिना खत्म करें"
+ },
+ "cb338a4854be": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Boss:</strong> every 1,200 m an RC helicopter dives at Hawk's height three times, with a warning first. Survive and it leaves a reward.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">बॉस:</strong> हर 1,200 m पर एक रिमोट-कंट्रोल हेलीकॉप्टर पहले चेतावनी देकर हॉक की ऊँचाई पर तीन बार झपटता है। बच गए तो वह इनाम छोड़कर चला जाता है।"
+ },
+ "d27656e1ec9e": {
+  "en": "Superb Hawk v2",
+  "t": "Superb Hawk v2"
+ },
+ "d4857193db8d": {
+  "en": "Fly into every kind of obstacle",
+  "t": "हर तरह की बाधा से टकराएँ"
+ },
+ "d70bed8d773a": {
+  "en": "v2 in the desert: a power grid on the ground and a wind current in the sky",
+  "t": "रेगिस्तान में v2: ज़मीन पर बिजली के तार और आसमान में हवा की धारा"
+ },
+ "dcdbb0e3909c": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Eat:</strong> Hawk gets hungry as he flies, and the stamina bar slowly empties. Small birds fill it up and go into your food bank.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">खाएँ:</strong> उड़ते-उड़ते हॉक को भूख लगती है और स्टैमिना बार धीरे-धीरे खाली होता है। छोटे पक्षी इसे भरते हैं और आपके खाने के भंडार में जाते हैं।"
+ },
+ "eb7fe5c0337b": {
+  "en": "The v2 main menu, keeping the 2014 picture and buttons, with the Hawk Market and sound switches",
+  "t": "v2 का मुख्य मेनू, 2014 की तस्वीर और बटनों के साथ, Hawk Market और आवाज़ के स्विच जोड़कर"
+ },
+ "f0abc371850d": {
+  "en": "Invincibility: hits cost nothing",
+  "t": "अजेय: टक्कर का कोई नुकसान नहीं"
+ },
+ "f643e0e00d56": {
+  "en": "Play Superb Hawk v2",
+  "t": "Superb Hawk v2 खेलें"
+ },
+ "fd9738382f92": {
+  "en": "Strike Team: mini hawks catch the food",
+  "t": "स्ट्राइक टीम: नन्हे बाज़ खाना पकड़ते हैं"
+ },
+ "ff38765fb13e": {
+  "en": "Challenges",
+  "t": "चुनौतियाँ"
+ },
+ "ff3b41931001": {
+  "en": "<a href=\"/Superb-Hawk/\" data-astro-cid-2vwsk6e5=\"\">Home</a> › v2",
+  "t": "<a href=\"/Superb-Hawk/\" data-astro-cid-2vwsk6e5=\"\">होम</a> › v2"
+ }
+}

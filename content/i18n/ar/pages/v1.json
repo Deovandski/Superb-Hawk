@@ -1,0 +1,130 @@
+{
+ "06bec7698f6e": {
+  "en": "Kept on purpose",
+  "t": "أُبقي عمدًا"
+ },
+ "0d6a87aaeec9": {
+  "en": "<strong>Fonts:</strong> free look-alikes of Arial and Segoe UI Mono.",
+  "t": "<strong>الخطوط:</strong> بدائل مجانية تشبه Arial وSegoe UI Mono."
+ },
+ "13936eed9070": {
+  "en": "v1 is a museum piece, so these 2014 behaviours were kept rather than fixed. v2 is where they're fixed.",
+  "t": "v1 قطعة متحفية، لذلك أُبقيت سلوكيات 2014 هذه بدل إصلاحها. والإصلاحات موجودة في v2."
+ },
+ "2080c2d144a9": {
+  "en": "The debug text (next spawn and background lists) is on screen, as in every 2014 screenshot.",
+  "t": "نص التصحيح (الظهور التالي وقوائم الخلفيات) يظهر على الشاشة، كما في كل لقطة شاشة من 2014."
+ },
+ "216bca227fe3": {
+  "en": "Fly into the small birds (light blue, green, dark blue) for points. Bigger birds, telephone poles, windmills, buildings and helicopters cost 20 points and one block of the stamina bar.",
+  "t": "اندفع نحو الطيور الصغيرة (الزرقاء الفاتحة والخضراء والزرقاء الداكنة) لتكسب نقاطًا. الطيور الكبيرة وأعمدة الهاتف وطواحين الهواء والمباني والمروحيات تكلّفك 20 نقطة وخانة من شريط القدرة على التحمل."
+ },
+ "24d3b3b59118": {
+  "en": "<a href=\"/Superb-Hawk/\">Home</a> › v1",
+  "t": "<a href=\"/Superb-Hawk/\">الرئيسية</a> › v1"
+ },
+ "258e0023624e": {
+  "en": "Play Superb Hawk v1 (2014)",
+  "t": "العب Superb Hawk v1 (2014)"
+ },
+ "3305f94a572e": {
+  "en": "Hold the mouse or a finger to climb, let go to fall. Esc or the Back key leaves a screen. D hides the debug text.",
+  "t": "اضغط باستمرار بالفأرة أو بإصبعك لتصعد، وارفع لتسقط. Esc أو زر Back يُخرجك من الشاشة. وD يُخفي نص التصحيح."
+ },
+ "332b2b619621": {
+  "en": "The music button waits 12 seconds before it can be pressed again.",
+  "t": "ينتظر زر الموسيقى 12 ثانية قبل أن يمكن الضغط عليه مجددًا."
+ },
+ "361de14fd6eb": {
+  "en": "Superb Hawk v1 (2014)",
+  "t": "Superb Hawk v1 (2014)"
+ },
+ "3f6a0a9254b0": {
+  "en": "<strong>Tutorial</strong> shows the 2014 help screen. The speaker in the corner turns the music off and on.",
+  "t": "<strong>Tutorial</strong> تعرض شاشة المساعدة من 2014. ومكبّر الصوت في الزاوية يُطفئ الموسيقى ويُشغّلها."
+ },
+ "409edc1c6f7b": {
+  "en": "v1: the 2014 game, as it was · Superb Hawk",
+  "t": "v1: لعبة 2014 كما كانت · Superb Hawk"
+ },
+ "4ec00394908f": {
+  "en": "How to play",
+  "t": "طريقة اللعب"
+ },
+ "5860b90cff99": {
+  "en": "Difficulty keeps climbing between games; it only resets when the page reloads.",
+  "t": "تواصل الصعوبة الارتفاع بين الجولات، ولا تعود إلى البداية إلا عند إعادة تحميل الصفحة."
+ },
+ "5d37af2a54c4": {
+  "en": "Loads the game (about 14 MB, once for both versions) when you press play",
+  "t": "تُحمَّل اللعبة (نحو 14 ميغابايت، مرة واحدة للنسختين) عندما تضغط تشغيل"
+ },
+ "5efada0e1f1b": {
+  "en": "<strong>Music:</strong> the 2014 songs were licensed tracks whose license doesn't allow sharing the files, so v1 plays two new tunes in their place.",
+  "t": "<strong>الموسيقى:</strong> كانت أغاني 2014 مقطوعات مرخّصة لا يسمح ترخيصها بمشاركة الملفات، لذلك تعزف v1 لحنين جديدين مكانها."
+ },
+ "5f05fdccd529": {
+  "en": "<strong>Play</strong> starts the flight. Hold to climb; the longer you hold, the faster Hawk rises. Let go and he falls faster and faster.",
+  "t": "<strong>Play</strong> تبدأ الطيران. اضغط باستمرار لتصعد؛ كلما طال الضغط صعد هوك أسرع. ارفع إصبعك فيسقط أسرع فأسرع."
+ },
+ "5fd3b61b463a": {
+  "en": "What's different",
+  "t": "ما الذي تغيّر"
+ },
+ "651393bc3cef": {
+  "en": "The red bigger bird was added to the game twice, so it flies twice as fast.",
+  "t": "أُضيف الطائر الأحمر الكبير إلى اللعبة مرتين، لذلك يطير بضعف السرعة."
+ },
+ "7c9f77ee7abf": {
+  "en": "Every obstacle that leaves the screen is worth 10 points; every small bird that gets away costs 20.",
+  "t": "كل عقبة تخرج من الشاشة تمنحك 10 نقاط، وكل طائر صغير يفلت يكلّفك 20."
+ },
+ "7eaffb39317a": {
+  "en": "Credits and Challenges were never wired up in v0.9, so they do nothing.",
+  "t": "لم يُربط زرّا Credits وChallenges قط في v0.9، لذلك لا يفعلان شيئًا."
+ },
+ "912fbbbc64a6": {
+  "en": "<strong>A Back key:</strong> phones had a hardware Back button. On screen it's the small \"Back\" box in the top-right corner (or Esc).",
+  "t": "<strong>زر رجوع:</strong> كان للهواتف زر Back حقيقي. وعلى الشاشة هو مربع «Back» الصغير في الزاوية العلوية اليمنى (أو Esc)."
+ },
+ "9dd656c5d0b4": {
+  "en": "After any hit or meal, nothing else counts for about 3.6 seconds, not even food.",
+  "t": "بعد أي اصطدام أو وجبة، لا يُحتسب شيء لنحو 3.6 ثانية، ولا حتى الطعام."
+ },
+ "bf817349b777": {
+  "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a>, next to the 2014 original in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a>. More about the original: <a href=\"/Superb-Hawk/original/\">the 2014 original</a>.",
+  "t": "الشيفرة في <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a>، بجانب النسخة الأصلية من 2014 في <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a>. المزيد عن الأصل: <a href=\"/Superb-Hawk/original/\">النسخة الأصلية من 2014</a>."
+ },
+ "c387454c57b1": {
+  "en": "The game ticks 16 times a second (every 60 ms), as the original did.",
+  "t": "تتحدّث اللعبة 16 مرة في الثانية (كل 60 ملّي ثانية)، كما في الأصل."
+ },
+ "c4cf06fef341": {
+  "en": "Play Superb Hawk v0.9, the 2014 XNA college game, ported to Godot with the same numbers and the same quirks.",
+  "t": "العب Superb Hawk v0.9، لعبة XNA الجامعية من 2014، منقولة إلى Godot بالأرقام نفسها وبالغرائب نفسها."
+ },
+ "d15f886d60b1": {
+  "en": "Full screen",
+  "t": "ملء الشاشة"
+ },
+ "d5604fa7ee49": {
+  "en": "Open the game on its own",
+  "t": "افتح اللعبة وحدها"
+ },
+ "e75165b9a7a0": {
+  "en": "Stamina only goes down: eating doesn't refill it yet.",
+  "t": "القدرة على التحمل تنقص فقط: الأكل لا يعيد ملأها بعد."
+ },
+ "e798d86df066": {
+  "en": "When the stamina bar is empty, it's game over. Press Play to fly again.",
+  "t": "عندما يفرغ شريط القدرة على التحمل تنتهي اللعبة. اضغط Play لتطير من جديد."
+ },
+ "ed8cab2b14b3": {
+  "en": "This is Superb Hawk version 0.9, the build handed in at the end of the class in May 2014, running again. Its C# code was ported line by line from XNA to Godot, keeping every number and the order of every step, so it plays the way it did on a Windows Phone.",
+  "t": "هذه Superb Hawk الإصدار 0.9، النسخة التي سُلّمت في نهاية المقرر في مايو 2014، تعمل من جديد. نُقلت شيفرتها المكتوبة بلغة C# سطرًا سطرًا من XNA إلى Godot مع الحفاظ على كل رقم وترتيب كل خطوة، فتُلعب كما كانت على هاتف Windows Phone."
+ },
+ "f5cd793e3392": {
+  "en": "<strong>Smoother picture:</strong> things glide between ticks instead of jumping 16 times a second. The game itself still ticks at the old speed.",
+  "t": "<strong>صورة أنعم:</strong> تنساب الأشياء بين التحديثات بدل أن تقفز 16 مرة في الثانية. واللعبة نفسها ما زالت تعمل بالسرعة القديمة."
+ }
+}

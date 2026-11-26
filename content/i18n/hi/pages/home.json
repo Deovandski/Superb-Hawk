@@ -7,12 +7,64 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "आपकी भाषा और टेक्स्ट के आकार की पसंद सिर्फ़ इसी ब्राउज़र में सेव होती है, ताकि साइट अगली बार उसे याद रखे। यह कभी आपके डिवाइस से बाहर नहीं जाती।"
  },
- "c60f2f817f12": {
-  "en": "Source on GitHub",
-  "t": "GitHub पर सोर्स"
+ "2874748eeb75": {
+  "en": "v2 saves your progress in this browser only: best score and distance, the food you've collected, Hawk Market upgrades, challenges done, the kinds of obstacles you've flown into, and your music and sound switches. v1 saves nothing. Sharing a score from v2 opens your device's own share sheet (or copies the text); the game itself sends nothing anywhere. v2's Credits screen has a button that erases its saved progress.",
+  "t": "v2 आपकी प्रगति सिर्फ़ इसी ब्राउज़र में सहेजता है: सबसे अच्छा स्कोर और सबसे लंबी दूरी, आपका जमा किया खाना, Hawk Market के अपग्रेड, पूरी की गई चुनौतियाँ, जिन तरह की बाधाओं से आप टकरा चुके हैं, और आपके संगीत व आवाज़ के स्विच। v1 कुछ भी नहीं सहेजता। v2 में स्कोर शेयर करने पर आपके डिवाइस का अपना शेयर मेनू खुलता है (या टेक्स्ट कॉपी होता है); गेम खुद कहीं कुछ नहीं भेजता। v2 की क्रेडिट स्क्रीन पर एक बटन है जो सहेजी गई प्रगति मिटा देता है।"
  },
- "c6814a9127c0": {
-  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\">GitHub issues</a>.",
-  "t": "इस वेबसाइट पर न कुकीज़ हैं, न एनालिटिक्स, न विज्ञापन। यह GitHub Pages पर होस्ट है, इसलिए पेज भेजते समय <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> आपका IP पता देखता है। सवाल <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\">GitHub इश्यू</a> में पूछें।"
+ "37c4cbd170f8": {
+  "en": "From 2014, back in 2026",
+  "t": "2014 से, 2026 में वापसी"
+ },
+ "3a9ad9e582b8": {
+  "en": "Version 0.9, the build handed in at the end of the class, ported from XNA to Godot with the same numbers and the same quirks.",
+  "t": "संस्करण 0.9, जो कोर्स के अंत में जमा किया गया था, XNA से Godot में लाया गया, वही नंबर और वही अजीब आदतें।"
+ },
+ "41da77f14299": {
+  "en": "Two ways to play",
+  "t": "खेलने के दो तरीके"
+ },
+ "4df02cc740c3": {
+  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
+  "t": "बिना इंटरनेट के खुलने के लिए, साइट आपके देखे गए पेजों की कॉपी, उनकी स्टाइल और स्क्रिप्ट के साथ, आपके ब्राउज़र के स्टोरेज में रखती है। तस्वीरें कभी नहीं सहेजी जातीं। कॉपी आपके डिवाइस पर रहती हैं और कहीं नहीं भेजी जातीं; साइट का डेटा मिटाने से वे हट जाती हैं।"
+ },
+ "502f253ee02d": {
+  "en": "Hawk is a young bird who has to leave the nest and eat or starve. Hold to fly up, let go to glide, catch the small birds and dodge everything else. Superb Hawk was a college game made in 2014; here it is again, playable in your browser.",
+  "t": "हॉक एक नन्हा पक्षी है जिसे घोंसला छोड़कर खाना ढूँढना है, वरना वह भूखा मर जाएगा। ऊपर उड़ने के लिए दबाए रखें, ग्लाइड करने के लिए छोड़ दें, छोटे पक्षियों को पकड़ें और बाकी सब से बचें। Superb Hawk 2014 में बना एक कॉलेज गेम था; अब यह फिर से आपके ब्राउज़र में खेलने के लिए है।"
+ },
+ "8d124782277c": {
+  "en": "v1: the 2014 game, as it was",
+  "t": "v1: 2014 का गेम, जैसा था"
+ },
+ "9b5f6fb13303": {
+  "en": "The 2014 original →",
+  "t": "2014 का मूल गेम →"
+ },
+ "b279b1e6c3a8": {
+  "en": "v2: the game it was meant to be",
+  "t": "v2: वह गेम जो इसे होना था"
+ },
+ "c7623f13f758": {
+  "en": "Everything the 2014 design document planned: food that keeps Hawk alive, hunters, power grids, wind, seven power-ups, the Hawk Market, challenges and an RC helicopter boss.",
+  "t": "2014 के डिज़ाइन दस्तावेज़ में जो कुछ योजना बनी थी, सब: हॉक को ज़िंदा रखने वाला खाना, शिकारी, बिजली के तार, हवा, सात पावर-अप, Hawk Market, चुनौतियाँ और एक रिमोट-कंट्रोल हेलीकॉप्टर बॉस।"
+ },
+ "e2670601b453": {
+  "en": "Superb Hawk",
+  "t": "Superb Hawk"
+ },
+ "e70473fb2f22": {
+  "en": "Superb Hawk began in spring 2014 as a group project for CSCI 313 at North Dakota State University, made with XNA for Windows Phone. See the original: its screenshots, poster, logo, how it was built, and what's kept in the repository.",
+  "t": "Superb Hawk की शुरुआत 2014 के वसंत में North Dakota State University के CSCI 313 कोर्स के एक ग्रुप प्रोजेक्ट के रूप में हुई, जिसे XNA से Windows Phone के लिए बनाया गया। मूल गेम देखें: स्क्रीनशॉट, पोस्टर, लोगो, यह कैसे बना, और रिपॉज़िटरी में क्या रखा गया है।"
+ },
+ "e98e8b1ba5b9": {
+  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>.",
+  "t": "इस वेबसाइट पर न कुकी हैं, न एनालिटिक्स, न विज्ञापन। यह GitHub Pages पर होस्ट है, इसलिए पेज भेजते समय <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> आपका IP पता देखता है। सवाल <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a> पर पूछें।"
+ },
+ "f07a6fefe158": {
+  "en": "Superb Hawk, a 2014 college game about a hungry young hawk, brought back to play in the browser: the original as it was (v1) and the full game its design asked for (v2).",
+  "t": "Superb Hawk, एक भूखे नन्हे बाज़ पर बना 2014 का कॉलेज गेम, अब फिर से ब्राउज़र में खेलने के लिए: मूल गेम जैसा था (v1), और वह पूरा गेम जो उसका डिज़ाइन चाहता था (v2)।"
+ },
+ "fc99a03494d3": {
+  "en": "Behind The Scenes",
+  "t": "Behind The Scenes (पर्दे के पीछे)"
  }
 }

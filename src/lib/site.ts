@@ -26,9 +26,6 @@ export function url(path = ''): string {
 /** The repository on GitHub, for "source" and "issues" links. */
 export const REPO_URL = 'https://github.com/Deovandski/Superb-Hawk';
 
-/** Header links. Add a page by adding a file under src/pages/ and, if it belongs in the menu, a line here. */
-export const NAV: { href: string; label: string }[] = [
-  { href: url('v2/'), label: 'Play' },
-  { href: url('v1/'), label: 'v1 (2014)' },
-  { href: url('original/'), label: 'The original' },
-];
+/** Header links. Add a page by adding a file under src/pages/ and, if it belongs in the menu, a line here.
+ *  Superb Hawk keeps the header to the name and the Settings gear (Deo's choice); pages link to each other instead. */
+export const NAV: { href: string; label: string }[] = [];  // empty on purpose: the header shows only the name and Settings

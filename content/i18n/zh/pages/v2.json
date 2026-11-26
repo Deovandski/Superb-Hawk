@@ -1,0 +1,170 @@
+{
+ "06eae8309422": {
+  "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v2\" data-astro-cid-2vwsk6e5=\"\">game/v2</a>. Want the original instead? <a href=\"/Superb-Hawk/v1/\" data-astro-cid-2vwsk6e5=\"\">Play v1</a>.",
+  "t": "代码在 <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v2\" data-astro-cid-2vwsk6e5=\"\">game/v2</a>。更想玩原版？<a href=\"/Superb-Hawk/v1/\" data-astro-cid-2vwsk6e5=\"\">玩 v1</a>。"
+ },
+ "0e0b9eb80854": {
+  "en": "Hawk Market",
+  "t": "Hawk Market"
+ },
+ "0f05563d9ae7": {
+  "en": "Helmet: one free hit",
+  "t": "头盔：免费挨一次撞"
+ },
+ "12d20a682a7b": {
+  "en": "Play Superb Hawk v2: the endless flight the 2014 design planned, with food, hunters, power-ups, the Hawk Market, challenges and a boss.",
+  "t": "来玩 Superb Hawk v2：2014 年设计中的无尽飞行，有食物、猎人、道具、Hawk Market、挑战和首领。"
+ },
+ "1a3faf30823d": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Sound:</strong> new music for the menu, each scenario and the boss, and every sound effect on the 2014 list, all made in code.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">声音：</strong>菜单、每个场景和首领的新音乐，以及 2014 年清单上的每一个音效，全部用代码制作。"
+ },
+ "1c8896b49e01": {
+  "en": "v2 in the desert: Hawk wearing a helmet while the RC helicopter boss flies in",
+  "t": "沙漠里的 v2：戴着头盔的霍克，遥控直升机首领正飞过来"
+ },
+ "275855b30ece": {
+  "en": "In 2014 the design document described much more than the class had time to build. v2 builds that list: the same Hawk, backgrounds and bigger birds, now with hunger, hunters, power grids, wind, power-ups, a market, challenges and a boss.",
+  "t": "2014 年的设计文档写了很多课程时间内来不及做的东西。v2 把那张清单做了出来：同样的霍克、背景和大鸟，现在加上了饥饿、猎人、电网、风、道具、商店、挑战和首领。"
+ },
+ "29b634243f1a": {
+  "en": "v2: the game it was meant to be · Superb Hawk",
+  "t": "v2：它本该成为的游戏 · Superb Hawk"
+ },
+ "29d5cc679376": {
+  "en": "Eat a number of birds",
+  "t": "吃掉一定数量的鸟"
+ },
+ "2f4fa13d397d": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">No ads:</strong> the 2014 plan had ads in the menu and at game over. v2 has none.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">没有广告：</strong>2014 年的计划要在菜单和游戏结束画面放广告。v2 一个都没有。"
+ },
+ "355e9795d108": {
+  "en": "Power-ups",
+  "t": "道具"
+ },
+ "358600a42a25": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Dodge:</strong> bigger birds, telephone poles, windmills, buildings, fences, drones, RC helicopters, hunters and kids with slingshots each cost stamina. Power grids and the pro hunters' red shots end the flight at once. Wind currents push Hawk up or down.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">躲：</strong>大鸟、电线杆、风车、大楼、栅栏、无人机、遥控直升机、猎人和拿弹弓的小孩都会消耗体力。电网和职业猎人的红色子弹会立刻结束飞行。气流会把霍克往上或往下推。"
+ },
+ "3f69ca2624b2": {
+  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses.",
+  "t": "按住（鼠标、手指、空格或上键）向上飞，松开就滑翔。Esc 或 P 暂停。"
+ },
+ "45d4f0352caf": {
+  "en": "What's new in v2",
+  "t": "v2 的新内容"
+ },
+ "4d9ea94bf19b": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Art:</strong> the 2014 sprites and backgrounds are used as they were, including the two death animations that were drawn but never used. Their flat sky is made see-through so clouds and far hills can drift behind. The fence, drone, hunters, kids, wind and power-up badges never got 2014 art, so they're drawn in code in a matching flat style.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">美术：</strong>2014 年的精灵和背景原样使用，包括两段画好却从未用过的死亡动画。它们平涂的天空被做成透明，让云和远山可以在后面飘过。栅栏、无人机、猎人、小孩、风和道具徽章在 2014 年都没有图，所以用代码以相近的平面风格绘制。"
+ },
+ "527c3d1fe746": {
+  "en": "Rocket: fly twice as fast",
+  "t": "火箭：飞得快一倍"
+ },
+ "66b45bca3a44": {
+  "en": "v2 in the forest: a pro hunter in a red shirt aims at Hawk while he catches a small bird",
+  "t": "森林里的 v2：霍克抓住一只小鸟时，穿红衬衫的职业猎人正瞄准他"
+ },
+ "6a3664b38aa0": {
+  "en": "Increase Stamina",
+  "t": "增加体力"
+ },
+ "8352559fa9b4": {
+  "en": "Fly a distance in one flight",
+  "t": "一次飞行飞完一段距离"
+ },
+ "85ddc4ed5779": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Fly:</strong> hold to climb, let go to glide. The ground stops Hawk but never hurts him.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">飞：</strong>按住向上飞，松开就滑翔。地面会挡住霍克，但从不伤害他。"
+ },
+ "89026c8ec3a4": {
+  "en": "Food is the money, as in Jetpack Joyride. Spend it on upgrades that last: a bigger stomach, slower hunger, longer power-ups, more power-ups, and a helmet at the start of every flight.",
+  "t": "像 Jetpack Joyride 一样，食物就是货币。用它购买永久升级：更大的胃、更慢的饥饿、更持久的道具、更常出现的道具，以及每次飞行开始时戴上的头盔。"
+ },
+ "8bbcbca1726e": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Numbers:</strong> speeds, damage, costs and challenge targets are new; the 2014 document left them open.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">数值：</strong>速度、伤害、价格和挑战目标都是新定的；2014 年的文档没有确定它们。"
+ },
+ "926cfa722bff": {
+  "en": "Eat every kind of small bird",
+  "t": "吃遍每一种小鸟"
+ },
+ "935edbe91f7d": {
+  "en": "Pictures",
+  "t": "图片"
+ },
+ "9693a7c02041": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Score</strong> goes up with every metre, every bird eaten, every obstacle dodged and every challenge finished.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">分数</strong>随着每一米、每只吃掉的鸟、每个躲开的障碍和每个完成的挑战而增加。"
+ },
+ "a02e2557da97": {
+  "en": "Slow Time",
+  "t": "时间变慢"
+ },
+ "ad4800c326c8": {
+  "en": "Fly without eating for a while",
+  "t": "一段时间不吃东西也要飞"
+ },
+ "b66e84210444": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Saving:</strong> progress stays in this browser only (see <a href=\"/Superb-Hawk/#privacy\" data-astro-cid-2vwsk6e5=\"\">Privacy</a>).",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">保存：</strong>进度只留在这个浏览器里（见<a href=\"/Superb-Hawk/#privacy\" data-astro-cid-2vwsk6e5=\"\">隐私</a>）。"
+ },
+ "ba21d4c79ca5": {
+  "en": "From the 2014 design",
+  "t": "来自 2014 年的设计"
+ },
+ "bfbcdd86e0fb": {
+  "en": "Hunt Mode: food counts double",
+  "t": "狩猎模式：食物效果加倍"
+ },
+ "c4a728ca453f": {
+  "en": "Run out of stamina at a set distance",
+  "t": "在指定距离耗尽体力"
+ },
+ "cb338a4854be": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Boss:</strong> every 1,200 m an RC helicopter dives at Hawk's height three times, with a warning first. Survive and it leaves a reward.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">首领：</strong>每飞 1,200 m，就有一架遥控直升机朝霍克的高度俯冲三次，冲之前会先警告。活下来它就会留下奖励离开。"
+ },
+ "d27656e1ec9e": {
+  "en": "Superb Hawk v2",
+  "t": "Superb Hawk v2"
+ },
+ "d4857193db8d": {
+  "en": "Fly into every kind of obstacle",
+  "t": "撞遍每一种障碍物"
+ },
+ "d70bed8d773a": {
+  "en": "v2 in the desert: a power grid on the ground and a wind current in the sky",
+  "t": "沙漠里的 v2：地上的电网和空中的气流"
+ },
+ "dcdbb0e3909c": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Eat:</strong> Hawk gets hungry as he flies, and the stamina bar slowly empties. Small birds fill it up and go into your food bank.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">吃：</strong>霍克飞着飞着就会饿，体力条慢慢变空。小鸟能把它补满，还会存进你的食物库。"
+ },
+ "eb7fe5c0337b": {
+  "en": "The v2 main menu, keeping the 2014 picture and buttons, with the Hawk Market and sound switches",
+  "t": "v2 主菜单，保留了 2014 年的图片和按钮，加上 Hawk Market 和声音开关"
+ },
+ "f0abc371850d": {
+  "en": "Invincibility: hits cost nothing",
+  "t": "无敌：撞到也没事"
+ },
+ "f643e0e00d56": {
+  "en": "Play Superb Hawk v2",
+  "t": "玩 Superb Hawk v2"
+ },
+ "fd9738382f92": {
+  "en": "Strike Team: mini hawks catch the food",
+  "t": "突击队：迷你鹰帮你抓食物"
+ },
+ "ff38765fb13e": {
+  "en": "Challenges",
+  "t": "挑战"
+ },
+ "ff3b41931001": {
+  "en": "<a href=\"/Superb-Hawk/\" data-astro-cid-2vwsk6e5=\"\">Home</a> › v2",
+  "t": "<a href=\"/Superb-Hawk/\" data-astro-cid-2vwsk6e5=\"\">首页</a> › v2"
+ }
+}

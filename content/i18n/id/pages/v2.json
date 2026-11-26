@@ -1,0 +1,170 @@
+{
+ "06eae8309422": {
+  "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v2\" data-astro-cid-2vwsk6e5=\"\">game/v2</a>. Want the original instead? <a href=\"/Superb-Hawk/v1/\" data-astro-cid-2vwsk6e5=\"\">Play v1</a>.",
+  "t": "Kodenya ada di <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v2\" data-astro-cid-2vwsk6e5=\"\">game/v2</a>. Lebih suka versi asli? <a href=\"/Superb-Hawk/v1/\" data-astro-cid-2vwsk6e5=\"\">Main v1</a>."
+ },
+ "0e0b9eb80854": {
+  "en": "Hawk Market",
+  "t": "Hawk Market"
+ },
+ "0f05563d9ae7": {
+  "en": "Helmet: one free hit",
+  "t": "Helm: satu tabrakan gratis"
+ },
+ "12d20a682a7b": {
+  "en": "Play Superb Hawk v2: the endless flight the 2014 design planned, with food, hunters, power-ups, the Hawk Market, challenges and a boss.",
+  "t": "Mainkan Superb Hawk v2: penerbangan tanpa akhir yang direncanakan desain 2014, dengan makanan, pemburu, power-up, Hawk Market, tantangan, dan bos."
+ },
+ "1a3faf30823d": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Sound:</strong> new music for the menu, each scenario and the boss, and every sound effect on the 2014 list, all made in code.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Suara:</strong> musik baru untuk menu, setiap skenario, dan bos, serta setiap efek suara dalam daftar 2014, semuanya dibuat dengan kode."
+ },
+ "1c8896b49e01": {
+  "en": "v2 in the desert: Hawk wearing a helmet while the RC helicopter boss flies in",
+  "t": "v2 di gurun: Hawk memakai helm sementara bos helikopter kendali jarak jauh datang"
+ },
+ "275855b30ece": {
+  "en": "In 2014 the design document described much more than the class had time to build. v2 builds that list: the same Hawk, backgrounds and bigger birds, now with hunger, hunters, power grids, wind, power-ups, a market, challenges and a boss.",
+  "t": "Pada 2014, dokumen desain menggambarkan jauh lebih banyak hal daripada yang sempat dibuat selama mata kuliah. v2 mewujudkan daftar itu: Hawk yang sama, latar dan burung besar yang sama, kini dengan rasa lapar, pemburu, jaringan listrik, angin, power-up, toko, tantangan, dan bos."
+ },
+ "29b634243f1a": {
+  "en": "v2: the game it was meant to be · Superb Hawk",
+  "t": "v2: gim yang seharusnya · Superb Hawk"
+ },
+ "29d5cc679376": {
+  "en": "Eat a number of birds",
+  "t": "Makan sejumlah burung"
+ },
+ "2f4fa13d397d": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">No ads:</strong> the 2014 plan had ads in the menu and at game over. v2 has none.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Tanpa iklan:</strong> rencana 2014 menaruh iklan di menu dan saat game over. v2 tidak punya satu pun."
+ },
+ "355e9795d108": {
+  "en": "Power-ups",
+  "t": "Power-up"
+ },
+ "358600a42a25": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Dodge:</strong> bigger birds, telephone poles, windmills, buildings, fences, drones, RC helicopters, hunters and kids with slingshots each cost stamina. Power grids and the pro hunters' red shots end the flight at once. Wind currents push Hawk up or down.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Menghindar:</strong> burung besar, tiang telepon, kincir angin, gedung, pagar, drone, helikopter kendali jarak jauh, pemburu, dan anak-anak dengan ketapel menguras stamina. Jaringan listrik dan tembakan merah para pemburu profesional langsung mengakhiri penerbangan. Arus angin mendorong Hawk ke atas atau ke bawah."
+ },
+ "3f69ca2624b2": {
+  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses.",
+  "t": "Tahan (tetikus, jari, Spasi, atau panah atas) untuk naik, lepaskan untuk melayang. Esc atau P untuk jeda."
+ },
+ "45d4f0352caf": {
+  "en": "What's new in v2",
+  "t": "Yang baru di v2"
+ },
+ "4d9ea94bf19b": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Art:</strong> the 2014 sprites and backgrounds are used as they were, including the two death animations that were drawn but never used. Their flat sky is made see-through so clouds and far hills can drift behind. The fence, drone, hunters, kids, wind and power-up badges never got 2014 art, so they're drawn in code in a matching flat style.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Gambar:</strong> sprite dan latar 2014 dipakai apa adanya, termasuk dua animasi kematian yang sudah digambar tetapi tidak pernah dipakai. Langit datarnya dibuat tembus pandang agar awan dan bukit di kejauhan bisa melintas di belakangnya. Pagar, drone, pemburu, anak-anak, angin, dan lencana power-up tidak pernah punya gambar di 2014, jadi semuanya digambar dengan kode dalam gaya datar yang serasi."
+ },
+ "527c3d1fe746": {
+  "en": "Rocket: fly twice as fast",
+  "t": "Roket: terbang dua kali lebih cepat"
+ },
+ "66b45bca3a44": {
+  "en": "v2 in the forest: a pro hunter in a red shirt aims at Hawk while he catches a small bird",
+  "t": "v2 di hutan: pemburu profesional berkemeja merah membidik Hawk saat ia menangkap burung kecil"
+ },
+ "6a3664b38aa0": {
+  "en": "Increase Stamina",
+  "t": "Tambah Stamina"
+ },
+ "8352559fa9b4": {
+  "en": "Fly a distance in one flight",
+  "t": "Terbang sejauh jarak tertentu dalam satu penerbangan"
+ },
+ "85ddc4ed5779": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Fly:</strong> hold to climb, let go to glide. The ground stops Hawk but never hurts him.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Terbang:</strong> tahan untuk naik, lepaskan untuk melayang. Tanah menghentikan Hawk tetapi tidak pernah melukainya."
+ },
+ "89026c8ec3a4": {
+  "en": "Food is the money, as in Jetpack Joyride. Spend it on upgrades that last: a bigger stomach, slower hunger, longer power-ups, more power-ups, and a helmet at the start of every flight.",
+  "t": "Makanan adalah uangnya, seperti di Jetpack Joyride. Belanjakan untuk peningkatan yang permanen: perut lebih besar, lapar lebih lambat, power-up lebih lama, power-up lebih sering, dan helm di awal setiap penerbangan."
+ },
+ "8bbcbca1726e": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Numbers:</strong> speeds, damage, costs and challenge targets are new; the 2014 document left them open.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Angka:</strong> kecepatan, kerusakan, harga, dan target tantangan adalah hal baru; dokumen 2014 membiarkannya terbuka."
+ },
+ "926cfa722bff": {
+  "en": "Eat every kind of small bird",
+  "t": "Makan setiap jenis burung kecil"
+ },
+ "935edbe91f7d": {
+  "en": "Pictures",
+  "t": "Gambar"
+ },
+ "9693a7c02041": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Score</strong> goes up with every metre, every bird eaten, every obstacle dodged and every challenge finished.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Skor</strong> naik setiap meter, setiap burung yang dimakan, setiap rintangan yang dihindari, dan setiap tantangan yang selesai."
+ },
+ "a02e2557da97": {
+  "en": "Slow Time",
+  "t": "Waktu Lambat"
+ },
+ "ad4800c326c8": {
+  "en": "Fly without eating for a while",
+  "t": "Terbang beberapa saat tanpa makan"
+ },
+ "b66e84210444": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Saving:</strong> progress stays in this browser only (see <a href=\"/Superb-Hawk/#privacy\" data-astro-cid-2vwsk6e5=\"\">Privacy</a>).",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Penyimpanan:</strong> kemajuan hanya tersimpan di peramban ini (lihat <a href=\"/Superb-Hawk/#privacy\" data-astro-cid-2vwsk6e5=\"\">Privasi</a>)."
+ },
+ "ba21d4c79ca5": {
+  "en": "From the 2014 design",
+  "t": "Dari desain 2014"
+ },
+ "bfbcdd86e0fb": {
+  "en": "Hunt Mode: food counts double",
+  "t": "Mode Berburu: makanan dihitung dua kali"
+ },
+ "c4a728ca453f": {
+  "en": "Run out of stamina at a set distance",
+  "t": "Kehabisan stamina pada jarak tertentu"
+ },
+ "cb338a4854be": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Boss:</strong> every 1,200 m an RC helicopter dives at Hawk's height three times, with a warning first. Survive and it leaves a reward.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Bos:</strong> setiap 1.200 m sebuah helikopter kendali jarak jauh menukik tiga kali ke ketinggian Hawk, dengan peringatan lebih dulu. Bertahanlah dan ia pergi sambil meninggalkan hadiah."
+ },
+ "d27656e1ec9e": {
+  "en": "Superb Hawk v2",
+  "t": "Superb Hawk v2"
+ },
+ "d4857193db8d": {
+  "en": "Fly into every kind of obstacle",
+  "t": "Menabrak setiap jenis rintangan"
+ },
+ "d70bed8d773a": {
+  "en": "v2 in the desert: a power grid on the ground and a wind current in the sky",
+  "t": "v2 di gurun: jaringan listrik di tanah dan arus angin di langit"
+ },
+ "dcdbb0e3909c": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Eat:</strong> Hawk gets hungry as he flies, and the stamina bar slowly empties. Small birds fill it up and go into your food bank.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Makan:</strong> Hawk jadi lapar saat terbang, dan bilah stamina perlahan kosong. Burung kecil mengisinya kembali dan masuk ke cadangan makanan Anda."
+ },
+ "eb7fe5c0337b": {
+  "en": "The v2 main menu, keeping the 2014 picture and buttons, with the Hawk Market and sound switches",
+  "t": "Menu utama v2, mempertahankan gambar dan tombol 2014, dengan Hawk Market dan sakelar suara"
+ },
+ "f0abc371850d": {
+  "en": "Invincibility: hits cost nothing",
+  "t": "Kebal: tabrakan tidak merugikan"
+ },
+ "f643e0e00d56": {
+  "en": "Play Superb Hawk v2",
+  "t": "Main Superb Hawk v2"
+ },
+ "fd9738382f92": {
+  "en": "Strike Team: mini hawks catch the food",
+  "t": "Tim Serbu: elang mini menangkap makanan"
+ },
+ "ff38765fb13e": {
+  "en": "Challenges",
+  "t": "Tantangan"
+ },
+ "ff3b41931001": {
+  "en": "<a href=\"/Superb-Hawk/\" data-astro-cid-2vwsk6e5=\"\">Home</a> › v2",
+  "t": "<a href=\"/Superb-Hawk/\" data-astro-cid-2vwsk6e5=\"\">Beranda</a> › v2"
+ }
+}

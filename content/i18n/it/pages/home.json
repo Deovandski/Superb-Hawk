@@ -7,12 +7,64 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "Le tue scelte di Lingua e Dimensione del testo sono salvate solo in questo browser, così il sito le ricorda la prossima volta. Non lasciano mai il tuo dispositivo."
  },
- "c60f2f817f12": {
-  "en": "Source on GitHub",
-  "t": "Codice su GitHub"
+ "2874748eeb75": {
+  "en": "v2 saves your progress in this browser only: best score and distance, the food you've collected, Hawk Market upgrades, challenges done, the kinds of obstacles you've flown into, and your music and sound switches. v1 saves nothing. Sharing a score from v2 opens your device's own share sheet (or copies the text); the game itself sends nothing anywhere. v2's Credits screen has a button that erases its saved progress.",
+  "t": "La v2 salva i tuoi progressi solo in questo browser: punteggio e distanza migliori, il cibo raccolto, i potenziamenti dell’Hawk Market, le sfide completate, i tipi di ostacolo contro cui hai sbattuto e i tuoi interruttori di musica e suoni. La v1 non salva niente. Condividere un punteggio dalla v2 apre il menu di condivisione del tuo dispositivo (o copia il testo); il gioco di per sé non invia niente da nessuna parte. La schermata dei crediti della v2 ha un pulsante che cancella i progressi salvati."
  },
- "c6814a9127c0": {
-  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\">GitHub issues</a>.",
-  "t": "Questo sito non ha cookie, statistiche né pubblicità. È ospitato su GitHub Pages, quindi <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> vede il tuo indirizzo IP quando ti invia la pagina. Per domande, le <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\">issue su GitHub</a>."
+ "37c4cbd170f8": {
+  "en": "From 2014, back in 2026",
+  "t": "Dal 2014, di nuovo nel 2026"
+ },
+ "3a9ad9e582b8": {
+  "en": "Version 0.9, the build handed in at the end of the class, ported from XNA to Godot with the same numbers and the same quirks.",
+  "t": "La versione 0.9, quella consegnata alla fine del corso, portata da XNA a Godot con gli stessi numeri e le stesse stranezze."
+ },
+ "41da77f14299": {
+  "en": "Two ways to play",
+  "t": "Due modi di giocare"
+ },
+ "4df02cc740c3": {
+  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
+  "t": "Per aprirsi senza connessione, il sito salva copie delle pagine che visiti, con i loro stili e script, nella memoria del tuo browser. Le immagini non vengono mai salvate. Le copie restano sul tuo dispositivo e non vengono mai inviate; cancellare i dati del sito le elimina."
+ },
+ "502f253ee02d": {
+  "en": "Hawk is a young bird who has to leave the nest and eat or starve. Hold to fly up, let go to glide, catch the small birds and dodge everything else. Superb Hawk was a college game made in 2014; here it is again, playable in your browser.",
+  "t": "Hawk è un giovane uccello che deve lasciare il nido e mangiare, altrimenti muore di fame. Tieni premuto per salire, lascia per planare, acchiappa gli uccellini ed evita tutto il resto. Superb Hawk era un gioco universitario fatto nel 2014; eccolo di nuovo, da giocare nel tuo browser."
+ },
+ "8d124782277c": {
+  "en": "v1: the 2014 game, as it was",
+  "t": "v1: il gioco del 2014, com’era"
+ },
+ "9b5f6fb13303": {
+  "en": "The 2014 original →",
+  "t": "L’originale del 2014 →"
+ },
+ "b279b1e6c3a8": {
+  "en": "v2: the game it was meant to be",
+  "t": "v2: il gioco che doveva essere"
+ },
+ "c7623f13f758": {
+  "en": "Everything the 2014 design document planned: food that keeps Hawk alive, hunters, power grids, wind, seven power-ups, the Hawk Market, challenges and an RC helicopter boss.",
+  "t": "Tutto quello che il documento di design del 2014 aveva previsto: cibo che tiene in vita Hawk, cacciatori, linee elettriche, vento, sette potenziamenti, l’Hawk Market, sfide e un boss elicottero radiocomandato."
+ },
+ "e2670601b453": {
+  "en": "Superb Hawk",
+  "t": "Superb Hawk"
+ },
+ "e70473fb2f22": {
+  "en": "Superb Hawk began in spring 2014 as a group project for CSCI 313 at North Dakota State University, made with XNA for Windows Phone. See the original: its screenshots, poster, logo, how it was built, and what's kept in the repository.",
+  "t": "Superb Hawk è nato nella primavera del 2014 come progetto di gruppo del corso CSCI 313 alla North Dakota State University, fatto con XNA per Windows Phone. Guarda l’originale: screenshot, poster, logo, come è stato fatto e cosa è conservato nel repository."
+ },
+ "e98e8b1ba5b9": {
+  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>.",
+  "t": "Questo sito non ha cookie, né analisi, né pubblicità. È ospitato su GitHub Pages, quindi <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> vede il tuo indirizzo IP quando ti invia la pagina. Le domande vanno su <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>."
+ },
+ "f07a6fefe158": {
+  "en": "Superb Hawk, a 2014 college game about a hungry young hawk, brought back to play in the browser: the original as it was (v1) and the full game its design asked for (v2).",
+  "t": "Superb Hawk, un gioco universitario del 2014 su un giovane falco affamato, di nuovo giocabile nel browser: l’originale com’era (v1) e il gioco completo che il suo design chiedeva (v2)."
+ },
+ "fc99a03494d3": {
+  "en": "Behind The Scenes",
+  "t": "Behind The Scenes (Dietro le quinte)"
  }
 }

@@ -1,0 +1,130 @@
+{
+ "02137ea87166": {
+  "en": "Flying through the forest in v0.9, with the score, stamina bar and debug text",
+  "t": "Volando por el bosque en la v0.9, con la puntuación, la barra de energía y el texto de depuración"
+ },
+ "08a02daca1a6": {
+  "en": "The first Superb Hawk logo: a photo of a hawk soaring, with the game's name",
+  "t": "El primer logotipo de Superb Hawk: una foto de un halcón planeando, con el nombre del juego"
+ },
+ "0dd3da3ab901": {
+  "en": "In the repository",
+  "t": "En el repositorio"
+ },
+ "1370ce442da7": {
+  "en": "The CSCI 313 Game Project banner from the first status report",
+  "t": "El banner del CSCI 313 Game Project del primer informe de estado"
+ },
+ "1803cea9c27b": {
+  "en": "The 2014 original",
+  "t": "El original de 2014"
+ },
+ "2f941305b66f": {
+  "en": "v0.9 in pictures",
+  "t": "La v0.9 en imágenes"
+ },
+ "35e59166082e": {
+  "en": "<a href=\"/Superb-Hawk/\" data-astro-cid-umcrrkwt=\"\">Home</a> › The 2014 original",
+  "t": "<a href=\"/Superb-Hawk/\" data-astro-cid-umcrrkwt=\"\">Inicio</a> › El original de 2014"
+ },
+ "42236ba4759d": {
+  "en": "The 2014 tutorial screen: Movement, Goal, Collect and Obstacles",
+  "t": "La pantalla de tutorial de 2014: Movimiento, Objetivo, Recoger y Obstáculos"
+ },
+ "563478d6c53d": {
+  "en": "The design document's pitch: \"Superb Hawk is an infinite running platform where the player controls the height of the main character Hawk while it flies around eating birds and avoiding obstacles.\" Its catch phrase: \"Hawk! Hawk! Superb Hawk.\" It named Flappy Bird and Jetpack Joyride as inspirations.",
+  "t": "La presentación del documento de diseño: «Superb Hawk es un juego de plataformas de carrera infinita en el que el jugador controla la altura del protagonista, Hawk, mientras vuela comiendo pájaros y esquivando obstáculos». Su lema: «Hawk! Hawk! Superb Hawk.». Cita Flappy Bird y Jetpack Joyride como inspiración."
+ },
+ "6bde4e7596de": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.1 to v0.3:</strong> prototypes, including \"Superb Owl\" with a scrolling background.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.1 a v0.3:</strong> prototipos, entre ellos «Superb Owl» con un fondo en movimiento."
+ },
+ "6d06164eb909": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.4:</strong> the first alpha, built from the prototypes.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.4:</strong> la primera alfa, hecha a partir de los prototipos."
+ },
+ "71be7db4b0bd": {
+  "en": "The city in v0.9, with its street lamps",
+  "t": "La ciudad en la v0.9, con sus farolas"
+ },
+ "75c062523f98": {
+  "en": "Four iterations, from 19 February to 2 May 2014. The change log in the final report, in short:",
+  "t": "Cuatro iteraciones, del 19 de febrero al 2 de mayo de 2014. El registro de cambios del informe final, en resumen:"
+ },
+ "80ccc65640ea": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.7:</strong> several backgrounds, obstacle type numbers, the stamina bar, collision detection, a new score system.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.7:</strong> varios fondos, números para los tipos de obstáculo, la barra de energía, detección de colisiones, un nuevo sistema de puntos."
+ },
+ "8e8f754d0dc6": {
+  "en": "The <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\" data-astro-cid-umcrrkwt=\"\">legacy folder</a> keeps v0.9 as it was handed in: both Visual Studio solutions, the C# source, every sprite and background, the poster and a summary of the design document. Left out: the team members' names (at the owner's request), the licensed music (its license doesn't allow sharing the files), build output, older zipped versions and videos. Details are in its <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/legacy/README.md\" data-astro-cid-umcrrkwt=\"\">README</a>.",
+  "t": "La <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\" data-astro-cid-umcrrkwt=\"\">carpeta legacy</a> guarda la v0.9 tal como se entregó: las dos soluciones de Visual Studio, el código fuente en C#, todos los sprites y fondos, el póster y un resumen del documento de diseño. Se dejó fuera: los nombres de los miembros del equipo (a petición del propietario), la música con licencia (su licencia no permite compartir los archivos), los archivos de compilación, las versiones antiguas en zip y los vídeos. Los detalles están en su <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/legacy/README.md\" data-astro-cid-umcrrkwt=\"\">README</a>."
+ },
+ "9fbfe165f969": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.5:</strong> resources organised, an input counter, in-game debug text, the first background manager.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.5:</strong> recursos organizados, un contador de pulsaciones, texto de depuración en el juego, el primer gestor de fondos."
+ },
+ "b1797dfc9d30": {
+  "en": "The in-game tutorial, April 2014.",
+  "t": "El tutorial dentro del juego, abril de 2014."
+ },
+ "c367f96a3991": {
+  "en": "v0.9 crossing from the forest into the desert",
+  "t": "La v0.9 pasando del bosque al desierto"
+ },
+ "c7463ac52562": {
+  "en": "The screenshots from the final report, May 2014. Press one to see it bigger.",
+  "t": "Las capturas del informe final, mayo de 2014. Pulsa una para verla más grande."
+ },
+ "d08f551fce09": {
+  "en": "The code has a manager for each job: sprites (spawning, moving and collisions), backgrounds (Deovandski's \"multiple background\" algorithm, where a scenario repeats 2, 4 or 6 times before another follows), and the HUD (score and stamina). The plan after the class was a version 1.0 for the Windows Phone Store in July 2014, with more backgrounds, obstacles, power-ups and challenges. <a href=\"/Superb-Hawk/v2/\" data-astro-cid-umcrrkwt=\"\">v2</a> is that plan, finished.",
+  "t": "El código tiene un gestor para cada tarea: los sprites (aparecer, moverse y chocar), los fondos (el algoritmo de «varios fondos» de Deovandski, en el que un escenario se repite 2, 4 o 6 veces antes del siguiente) y el HUD (puntuación y energía). El plan tras la asignatura era sacar una versión 1.0 en la Windows Phone Store en julio de 2014, con más fondos, obstáculos, potenciadores y desafíos. La <a href=\"/Superb-Hawk/v2/\" data-astro-cid-umcrrkwt=\"\">v2</a> es ese plan, terminado."
+ },
+ "d2193bd3cb8d": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.9:</strong> the finished Game Over screen, the Back button everywhere, the difficulty factor, all three small birds.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.9:</strong> la pantalla de Game Over terminada, el botón Atrás en todas partes, el factor de dificultad, los tres pajaritos."
+ },
+ "d2893b4c1d97": {
+  "en": "The first logo, February 2014.",
+  "t": "El primer logotipo, febrero de 2014."
+ },
+ "d76fbc691225": {
+  "en": "Superb Hawk began in spring 2014 as a group project for CSCI 313 at North Dakota State University. A team of four students called \"The C Team\" built it in C# with XNA Game Studio 4.0 for Windows Phone 7, plus a Windows version for teammates who couldn't run the phone tools. Deovandski led the team, merged everyone's work into each version and kept the Windows version going; when the class ended, he took full ownership of the game.",
+  "t": "Superb Hawk empezó en la primavera de 2014 como un proyecto en grupo de la CSCI 313 en North Dakota State University. Un equipo de cuatro estudiantes llamado «The C Team» lo hizo en C# con XNA Game Studio 4.0 para Windows Phone 7, además de una versión para Windows para los compañeros que no podían usar las herramientas del móvil. Deovandski dirigió el equipo, unió el trabajo de todos en cada versión y mantuvo la versión para Windows; cuando acabó la asignatura, se quedó con la propiedad total del juego."
+ },
+ "de30e6828d71": {
+  "en": "Superb Hawk v0.9: the 2014 CSCI 313 group project at North Dakota State University, made with XNA for Windows Phone, kept as it was.",
+  "t": "Superb Hawk v0.9: el proyecto en grupo de 2014 de la CSCI 313 en North Dakota State University, hecho con XNA para Windows Phone, guardado tal como era."
+ },
+ "e1f2ae5c996f": {
+  "en": "The v0.9 tutorial screen: movement, goal, food to collect and obstacles to avoid",
+  "t": "La pantalla de tutorial de la v0.9: movimiento, objetivo, comida que recoger y obstáculos que evitar"
+ },
+ "e8827d43ec34": {
+  "en": "The v0.9 main menu: Credits, Challenges, Play, Tutorial and the speaker button",
+  "t": "El menú principal de la v0.9: Credits, Challenges, Play, Tutorial y el botón del altavoz"
+ },
+ "ea67a6b77ae6": {
+  "en": "Play v0.9 again (v1)",
+  "t": "Jugar otra vez a la v0.9 (v1)"
+ },
+ "f613207ee778": {
+  "en": "The v0.9 Game Over screen with the score and a Play button",
+  "t": "La pantalla de Game Over de la v0.9 con la puntuación y un botón Play"
+ },
+ "f61c4c17ebe0": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.8:</strong> the game over state, obstacles by scenario, better background picking.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.8:</strong> el estado de fin de partida, obstáculos por escenario, mejor elección de fondos."
+ },
+ "fcbc55dc44b7": {
+  "en": "How it was built",
+  "t": "Cómo se hizo"
+ },
+ "fdade7855343": {
+  "en": "The 2014 original · Superb Hawk",
+  "t": "El original de 2014 · Superb Hawk"
+ },
+ "fe2acea1e723": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.6:</strong> the menu with pictures and buttons, random enemies, the score counter, new backgrounds.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.6:</strong> el menú con imágenes y botones, enemigos al azar, el contador de puntos, fondos nuevos."
+ }
+}
