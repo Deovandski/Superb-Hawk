@@ -9,6 +9,9 @@ on:
 permissions:
   contents: read
 
+env:
+  GODOT_VERSION: "4.7.2"  # the Godot the game in game/ is made with (also in .github/workflows/pages.yml: change both)
+
 jobs:
   site:
     name: Site checks and builds
@@ -24,6 +27,53 @@ jobs:
         run: npm run check
       - name: Build the site in every language
         run: npm run build
+
+  game:
+    name: Game tests and web export
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Cache Godot and its web export templates
+        id: godot-cache
+        uses: actions/cache@v6
+        with:
+          path: |
+            ~/godot
+            ~/.local/share/godot/export_templates/${{ env.GODOT_VERSION }}.stable
+          key: godot-${{ env.GODOT_VERSION }}-web-v1
+
+      - name: Download Godot and its web export templates
+        if: steps.godot-cache.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          mkdir -p ~/godot ~/.local/share/godot/export_templates/${GODOT_VERSION}.stable
+          base="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable"
+          curl -sSL -o /tmp/godot.zip "$base/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
+          unzip -q /tmp/godot.zip -d ~/godot
+          mv ~/godot/Godot_v${GODOT_VERSION}-stable_linux.x86_64 ~/godot/godot
+          curl -sSL -o /tmp/templates.tpz "$base/Godot_v${GODOT_VERSION}-stable_export_templates.tpz"
+          unzip -q /tmp/templates.tpz 'templates/web_*' 'templates/version.txt' -d /tmp/t
+          mv /tmp/t/templates/* ~/.local/share/godot/export_templates/${GODOT_VERSION}.stable/
+          rm -f /tmp/godot.zip /tmp/templates.tpz
+
+      - name: Import the game project
+        run: ~/godot/godot --headless --path game --import
+
+      - name: Game tests (v1 rules, v2 flights)
+        run: |
+          ~/godot/godot --headless --path game -s res://tests/test_v1.gd
+          ~/godot/godot --headless --path game res://tests/test_v2.tscn
+
+      - name: Export the game for the web (both versions, into public/play/)
+        run: |
+          set -euo pipefail
+          mkdir -p public/play
+          ~/godot/godot --headless --path game --export-release "Web" ../public/play/game.html
+          for f in game.html game.js game.wasm game.pck; do
+            test -s "public/play/$f" || { echo "::error::the game export is missing public/play/$f"; exit 1; }
+          done
+          du -h public/play/game.wasm public/play/game.pck
 
   translations:
     name: Translations (reports only, never blocks)

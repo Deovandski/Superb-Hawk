@@ -6,28 +6,29 @@ export const site = config;
 // One source for what the site says about itself. Pages, the layout and the app manifest read these; don't type them
 // again anywhere (see "One source" in CLAUDE.md). `npm run init -- <repo> --name "…"` fills in SITE_NAME.
 /** The site's name: header, home page, browser tab and installed app. */
-export const SITE_NAME = 'Project name';
+export const SITE_NAME = 'Superb Hawk';
 /** One or two sentences: the home page's description for search engines and link previews, and the app's. */
-export const SITE_DESCRIPTION = 'One or two sentences about the project, for search engines and link previews.';
+export const SITE_DESCRIPTION = 'Superb Hawk, a 2014 college game about a hungry young hawk, brought back to play in the browser: the original as it was (v1) and the full game its design asked for (v2).';
 /** Browser bar and app colour: the icon's background. CSS can't import this, so --night in site.css repeats it. */
-export const THEME_COLOR = '#07090a';
+export const THEME_COLOR = '#0e131c';
 /** localStorage key for Settings. Base.astro puts it on <html data-store>, where its inline script and
  *  src/scripts/settings.ts both read it. */
-export const STORAGE_KEY = 'REPO-NAME-site';
+export const STORAGE_KEY = 'Superb-Hawk-site';
 
-/** The base path without a trailing slash: "/REPO-NAME", or "" at a domain root. */
+/** The base path without a trailing slash: "/Superb-Hawk", or "" at a domain root. */
 export const BASE = (config.base || '').replace(/\/$/, '');
 
-/** A link inside the site: url('notes/') -> "/REPO-NAME/notes/". tools/i18n.ts moves these into each language. */
+/** A link inside the site: url('v2/') -> "/Superb-Hawk/v2/". tools/i18n.ts moves these into each language. */
 export function url(path = ''): string {
   return `${BASE}/${path.replace(/^\//, '')}`;
 }
 
 /** The repository on GitHub, for "source" and "issues" links. */
-export const REPO_URL = 'https://github.com/Deovandski/REPO-NAME';
+export const REPO_URL = 'https://github.com/Deovandski/Superb-Hawk';
 
 /** Header links. Add a page by adding a file under src/pages/ and, if it belongs in the menu, a line here. */
 export const NAV: { href: string; label: string }[] = [
-  { href: url('notes/'), label: 'Notes' },
-  { href: url('#privacy'), label: 'Privacy' },
+  { href: url('v2/'), label: 'Play' },
+  { href: url('v1/'), label: 'v1 (2014)' },
+  { href: url('original/'), label: 'The original' },
 ];

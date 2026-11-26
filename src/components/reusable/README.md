@@ -6,6 +6,7 @@ Copy one into another repo as is.
 
 | Component | What it is | Used on |
 |---|---|---|
+| [GodotGame.astro](GodotGame.astro) | A browser game (a Godot web export or any game page) behind a press-to-play cover: nothing loads until play is pressed, then it opens in a frame with a Full screen button and a link to the game on its own. Adapted from Deovandski/Deovandski's `YouTube.astro`. | v1 and v2 pages |
 | [PhotoViewer.astro](PhotoViewer.astro) | The one photo viewer (lightbox) for a page: every content picture, gallery button and link to an image file opens in it, with its caption and date; ‹ › between pictures. From Deovandski/Deovandski, with translatable words and dates in the page's language. | Every page (in `Base.astro`) |
 
 ## PhotoViewer
@@ -36,3 +37,27 @@ the largest srcset size. Its button labels and the "Enlarge" word sit in its mar
 them. Theme with `--photo-viewer-accent`, `--photo-viewer-bg`, `--photo-viewer-text`, `--photo-viewer-muted`
 and `--photo-viewer-backdrop` (set in `src/styles/site.css`). Keyboard: Tab to a picture, then Enter or
 Space; ← → move between pictures; Esc closes and returns focus.
+
+## GodotGame
+
+```astro
+---
+import GodotGame from './reusable/GodotGame.astro';
+---
+<GodotGame src={url('play/game.html?v=2')} title="Superb Hawk v2" poster={cover.src} hint="Hold to climb, let go to glide." />
+```
+
+| Prop | Default | |
+|---|---|---|
+| `src` | (required) | The game's page. A Godot web export without threads works on GitHub Pages as is. |
+| `title` | (required) | On the play button, and the frame's title for screen readers. |
+| `poster` | none | A picture URL for the cover. |
+| `ratio` | `"5:3"` | The game's shape, `w:h`. |
+| `play` | `"Play {title}"` | The play button's name for screen readers. |
+| `note` | `"Loads when you press play"` | The small line under the title. |
+| `fullscreen` | `"Full screen"` | The Full screen button (hidden where the browser can't do it). |
+| `open` | `"Open the game on its own"` | The link to the game's page (empty: no link). |
+| `hint` | none | A line under the frame, for controls. |
+
+Theme with `--game-accent`, `--game-on-accent`, `--game-text`, `--game-muted`, `--game-width` and `--game-radius`.
+After it loads, the game gets the keyboard focus. Every word is a prop, so translated pages translate it.

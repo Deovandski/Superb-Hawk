@@ -1,0 +1,100 @@
+---
+import { Image, getImage } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import GodotGame from '../components/reusable/GodotGame.astro';
+import { REPO_URL, SITE_NAME, url } from '../lib/site';
+import cover from '../assets/screens/v2-desert-boss.png';
+import menu from '../assets/screens/v2-menu.png';
+import hunters from '../assets/screens/v2-forest-hunters.png';
+import grid from '../assets/screens/v2-power-grid.png';
+
+const poster = await getImage({ src: cover, width: 960, format: 'webp' });
+const shots = [
+  { src: menu, alt: 'The v2 main menu, keeping the 2014 picture and buttons, with the Hawk Market and sound switches' },
+  { src: cover, alt: 'v2 in the desert: Hawk wearing a helmet while the RC helicopter boss flies in' },
+  { src: hunters, alt: 'v2 in the forest: a pro hunter in a red shirt aims at Hawk while he catches a small bird' },
+  { src: grid, alt: 'v2 in the desert: a power grid on the ground and a wind current in the sky' },
+];
+---
+<Base title="v2: the game it was meant to be" section={SITE_NAME} description="Play Superb Hawk v2: the endless flight the 2014 design planned, with food, hunters, power-ups, the Hawk Market, challenges and a boss.">
+  <section class="page">
+    <p class="crumbs"><a href={url()}>Home</a> › v2</p>
+    <h1>v2: the game it was meant to be</h1>
+    <p class="lede">In 2014 the design document described much more than the class had time to build. v2 builds that list: the same Hawk, backgrounds and bigger birds, now with hunger, hunters, power grids, wind, power-ups, a market, challenges and a boss.</p>
+    <GodotGame src={url('play/game.html?v=2')} title="Superb Hawk v2" poster={poster.src}
+      note="Loads the game (about 14 MB, once for both versions) when you press play"
+      hint="Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses." />
+  </section>
+
+  <section>
+    <h2>How to play</h2>
+    <ul class="prose">
+      <li><strong>Fly:</strong> hold to climb, let go to glide. The ground stops Hawk but never hurts him.</li>
+      <li><strong>Eat:</strong> Hawk gets hungry as he flies, and the stamina bar slowly empties. Small birds fill it up and go into your food bank.</li>
+      <li><strong>Dodge:</strong> bigger birds, telephone poles, windmills, buildings, fences, drones, RC helicopters, hunters and kids with slingshots each cost stamina. Power grids and the pro hunters' red shots end the flight at once. Wind currents push Hawk up or down.</li>
+      <li><strong>Boss:</strong> every 1,200 m an RC helicopter dives at Hawk's height three times, with a warning first. Survive and it leaves a reward.</li>
+      <li><strong>Score</strong> goes up with every metre, every bird eaten, every obstacle dodged and every challenge finished.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>From the 2014 design</h2>
+    <div class="cols prose">
+      <div>
+        <h3>Power-ups</h3>
+        <ul>
+          <li>Helmet: one free hit</li>
+          <li>Rocket: fly twice as fast</li>
+          <li>Invincibility: hits cost nothing</li>
+          <li>Slow Time</li>
+          <li>Increase Stamina</li>
+          <li>Strike Team: mini hawks catch the food</li>
+          <li>Hunt Mode: food counts double</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Challenges</h3>
+        <ul>
+          <li>Fly a distance in one flight</li>
+          <li>Eat a number of birds</li>
+          <li>Fly without eating for a while</li>
+          <li>Run out of stamina at a set distance</li>
+          <li>Fly into every kind of obstacle</li>
+          <li>Eat every kind of small bird</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Hawk Market</h3>
+        <p>Food is the money, as in Jetpack Joyride. Spend it on upgrades that last: a bigger stomach, slower hunger, longer power-ups, more power-ups, and a helmet at the start of every flight.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Pictures</h2>
+    <div class="shots">
+      {shots.map((s) => <Image src={s.src} alt={s.alt} widths={[400, 800]} sizes="(max-width: 760px) 100vw, 400px" />)}
+    </div>
+  </section>
+
+  <section>
+    <h2>What's new in v2</h2>
+    <ul class="prose">
+      <li><strong>Art:</strong> the 2014 sprites and backgrounds are used as they were, including the two death animations that were drawn but never used. Their flat sky is made see-through so clouds and far hills can drift behind. The fence, drone, hunters, kids, wind and power-up badges never got 2014 art, so they're drawn in code in a matching flat style.</li>
+      <li><strong>Sound:</strong> new music for the menu, each scenario and the boss, and every sound effect on the 2014 list, all made in code.</li>
+      <li><strong>Numbers:</strong> speeds, damage, costs and challenge targets are new; the 2014 document left them open.</li>
+      <li><strong>No ads:</strong> the 2014 plan had ads in the menu and at game over. v2 has none.</li>
+      <li><strong>Saving:</strong> progress stays in this browser only (see <a href={url('#privacy')}>Privacy</a>).</li>
+    </ul>
+    <p class="lede">The code is in <a href={`${REPO_URL}/tree/main/game/v2`}>game/v2</a>. Want the original instead? <a href={url('v1/')}>Play v1</a>.</p>
+  </section>
+</Base>
+
+<style>
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 8px 28px; max-width: 60rem; }
+  .cols h3 { margin: 0 0 6px; font-size: calc(19px * var(--scale)); }
+  .cols ul { margin: 0; padding-inline-start: 1.2em; }
+  .cols p { margin: 0; }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 14px; max-width: 60rem; }
+  .shots img { width: 100%; height: auto; border-radius: 10px; }
+</style>

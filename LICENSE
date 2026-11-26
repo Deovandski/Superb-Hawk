@@ -12,17 +12,16 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 Not covered by this license
 
-The MIT license covers this repository's code only. If the repository includes any of the following, they keep their own terms (list each file and remove what doesn't apply):
+The MIT license covers this repository's code: the website, the Godot ports in game/ (including the art drawn in
+code and the music and sounds made by tools/game/make_audio.py) and the tools. These keep their own terms:
 
-- The Vraki typeface © 2024 Deovandski Skibinski Junior, included unaltered under its own license
-  (copy fonts/LICENSE.md from Deovandski/HusbandOutWorld "Logo and Font"): free for non-commercial use with
-  attribution; commercial use needs approval and a fee (kept small for artists and creators); no alterations
-  without permission.
-- The #HusbandOutWorld series (the A Husband Out of This World light novels and webcomic, their story and
-  characters, and the world of Vraki with its lore) and its artwork, illustrated by Mitsukiven and Feiourm,
-  © Deovandski Skibinski Junior.
-- Trademarks: A Husband Out of This World and #HusbandOutWorld are trademarks of Deovandski Skibinski Junior.
-  This license grants no trademark rights.
+- The 2014 Superb Hawk game in legacy/ (its sprites, backgrounds, menu pictures, poster, logo and design), and the
+  copies of its pictures in game/original/ and in the website: © 2014 Deovandski Skibinski Junior. Shown here for
+  history and for playing; ask before using them elsewhere.
+- The fonts in game/fonts/: Liberation Sans, Archivo Black and Fira Sans under the SIL Open Font License 1.1, and
+  DejaVu Sans Mono under its own free license. Their license files are next to them.
+- The 2014 music ("The Rest is Silence" and "Bumpandrun", © MMX Derek R. Audette) is not in this repository; its
+  license doesn't allow sharing the files.
 
 Commercial use beyond this license: reach out on LinkedIn (https://www.linkedin.com/in/deovandski/) or email
 Deovandski@outlook.com. Official site: https://husbandoutworld.com/

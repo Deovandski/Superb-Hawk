@@ -1,0 +1,56 @@
+---
+import { getImage } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import GodotGame from '../components/reusable/GodotGame.astro';
+import { REPO_URL, SITE_NAME, url } from '../lib/site';
+import cover from '../assets/screens/v1-forest.png';
+
+const poster = await getImage({ src: cover, width: 960, format: 'webp' });
+---
+<Base title="v1: the 2014 game, as it was" section={SITE_NAME} description="Play Superb Hawk v0.9, the 2014 XNA college game, ported to Godot with the same numbers and the same quirks.">
+  <section class="page">
+    <p class="crumbs"><a href={url()}>Home</a> › v1</p>
+    <h1>v1: the 2014 game, as it was</h1>
+    <p class="lede">This is Superb Hawk version 0.9, the build handed in at the end of the class in May 2014, running again. Its C# code was ported line by line from XNA to Godot, keeping every number and the order of every step, so it plays the way it did on a Windows Phone.</p>
+    <GodotGame src={url('play/game.html?v=1')} title="Superb Hawk v1 (2014)" poster={poster.src}
+      note="Loads the game (about 14 MB, once for both versions) when you press play"
+      hint="Hold the mouse or a finger to climb, let go to fall. Esc or the Back key leaves a screen. D hides the debug text." />
+  </section>
+
+  <section>
+    <h2>How to play</h2>
+    <ul class="prose">
+      <li><strong>Play</strong> starts the flight. Hold to climb; the longer you hold, the faster Hawk rises. Let go and he falls faster and faster.</li>
+      <li>Fly into the small birds (light blue, green, dark blue) for points. Bigger birds, telephone poles, windmills, buildings and helicopters cost 20 points and one block of the stamina bar.</li>
+      <li>Every obstacle that leaves the screen is worth 10 points; every small bird that gets away costs 20.</li>
+      <li>When the stamina bar is empty, it's game over. Press Play to fly again.</li>
+      <li><strong>Tutorial</strong> shows the 2014 help screen. The speaker in the corner turns the music off and on.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Kept on purpose</h2>
+    <p class="lede">v1 is a museum piece, so these 2014 behaviours were kept rather than fixed. v2 is where they're fixed.</p>
+    <ul class="prose">
+      <li>The game ticks 16 times a second (every 60 ms), as the original did.</li>
+      <li>Credits and Challenges were never wired up in v0.9, so they do nothing.</li>
+      <li>Stamina only goes down: eating doesn't refill it yet.</li>
+      <li>After any hit or meal, nothing else counts for about 3.6 seconds, not even food.</li>
+      <li>The red bigger bird was added to the game twice, so it flies twice as fast.</li>
+      <li>The debug text (next spawn and background lists) is on screen, as in every 2014 screenshot.</li>
+      <li>Difficulty keeps climbing between games; it only resets when the page reloads.</li>
+      <li>The music button waits 12 seconds before it can be pressed again.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What's different</h2>
+    <ul class="prose">
+      <li><strong>Music:</strong> the 2014 songs were licensed tracks whose license doesn't allow sharing the files, so v1 plays two new tunes in their place.</li>
+      <li><strong>Fonts:</strong> free look-alikes of Arial and Segoe UI Mono.</li>
+      <li><strong>Smoother picture:</strong> things glide between ticks instead of jumping 16 times a second. The game itself still ticks at the old speed.</li>
+      <li><strong>A Back key:</strong> phones had a hardware Back button. On screen it's the small "Back" box in the top-right corner (or Esc).</li>
+    </ul>
+    <p class="lede">The code is in <a href={`${REPO_URL}/tree/main/game/v1`}>game/v1</a>, next to the 2014 original in <a href={`${REPO_URL}/tree/main/legacy`}>legacy</a>. More about the original: <a href={url('original/')}>the 2014 original</a>.</p>
+  </section>
+</Base>

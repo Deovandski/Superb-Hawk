@@ -1,4 +1,11 @@
-# REPO-NAME
+# Superb Hawk
+
+Superb Hawk is Deovandski's 2014 college game (CSCI 313, North Dakota State University, made with XNA for Windows Phone), brought back in Godot and played on the website. Three parts, each with its own rule:
+- **`legacy/`** is the 2014 v0.9 as handed in. Never change it. The one change ever made: the team members' names were removed from source headers, at the owner's request. Never add people's names (other than Deovandski) or documents about them anywhere in the repo. The two 2014 songs are licensed and must not be committed (the license forbids sharing the files).
+- **`game/v1/`** is v0.9 ported to Godot *as it was*: same numbers, same order of steps, quirks included (each is noted in a comment). Don't "fix" v1; improvements go in v2.
+- **`game/v2/`** is the full game the 2014 design document asked for ([legacy/docs/ORIGINAL-DESIGN.md](legacy/docs/ORIGINAL-DESIGN.md)). New features should trace back to that list.
+
+One Godot project (`game/`) holds both games and exports once for the web: `public/play/game.html?v=1` or `?v=2`. CI exports it before the website builds; `public/play/` is never committed. How to build, run and test: [game/README.md](game/README.md).
 
 <!-- One paragraph: what this repository is, and anything that must never change (originals, legacy code, store identities). -->
 
@@ -72,7 +79,7 @@ The website is also published at `/zh/`, `/ja/`, `/pt/`, `/es/`, `/ar/`, `/ko/`,
 - `npm run dev` shows English only, live. Translated pages exist only after `npm run build`.
 
 ## Website settings
-The gear (top right, `src/components/Gear.astro`) opens Settings (`src/components/SettingsDialog.astro`): Language, "Want a language added?" and Text size, as on husbandoutworld.com. `src/scripts/settings.ts` saves the choices in `localStorage` under `REPO-NAME-site` (`lang`, `size`); the inline script in `Base.astro` applies them before the page paints. Text size scales every font size through `--scale` (17px = 1). Add more settings (theme, a Vraki mode, …) to the same dialog and the same storage key, and list them in PRIVACY.md.
+The gear (top right, `src/components/Gear.astro`) opens Settings (`src/components/SettingsDialog.astro`): Language, "Want a language added?" and Text size, as on husbandoutworld.com. `src/scripts/settings.ts` saves the choices in `localStorage` under `Superb-Hawk-site` (`lang`, `size`); the inline script in `Base.astro` applies them before the page paints. Text size scales every font size through `--scale` (17px = 1). Add more settings (theme, a Vraki mode, …) to the same dialog and the same storage key, and list them in PRIVACY.md.
 
 ## Building and deploying
 `npm ci`, `npm run check`, `npm run build`. The Website workflow runs the build on every push to `main` and deploys `_site/` to GitHub Pages (Settings › Pages › Source = GitHub Actions). If `site.config.json` still has the `REPO-NAME` placeholder (the template repo itself, or a repo that skipped `npm run init`), the workflow runs `npm run init` with the real repo name in its build copy first, so the live site's CSS and links match where Pages serves it. **Site size:** GitHub Pages warns past 1 GB and may refuse the deploy. Astro copies the full-size original of every imported picture into `dist/_astro/`, even when pages only show resized copies, so `tools/prune-originals.ts` runs right after `astro build` (before `tools/i18n.ts` copies `dist/` into `_site/`) and deletes every picture there that no built file mentions. The originals in `src/` and `public/` are never touched. The Website workflow prints the deployed size on every run and warns past 800 MB; if a repo gets close, look for big files in `public/` (served as-is, never resized) and remember that every page is copied once per language. **Actions:** keep every workflow action on its current major release (all run on Node 24 now); GitHub retires old Node versions and warns first. Astro and TypeScript upgrades go in their own PR; run all three steps and look at the pages.

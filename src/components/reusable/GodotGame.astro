@@ -1,0 +1,147 @@
+---
+/**
+ * GodotGame: a browser game (a Godot web export, or any game page) behind a press-to-play cover. Nothing loads until
+ * the visitor presses play, so the page stays light; then the game opens in a frame in the page, with a Full screen
+ * button and a link to the game on its own. Adapted from the YouTube embed in Deovandski/Deovandski
+ * (src/components/reusable/YouTube.astro): the same "load on press" cover. Built for Superb Hawk's v1 and v2 pages.
+ *
+ *   <GodotGame src={url('play/game.html?v=2')} title="Superb Hawk v2" poster={cover.src} />
+ *   <GodotGame src="/play/index.html" title="My game" ratio="9:16" note="Made for phones" />
+ *
+ * Props:
+ *   src         the game's page. A Godot export without threads works on GitHub Pages as is.
+ *   title       the game's name: on the play button, and the frame's title for screen readers.
+ *   poster      a picture for the cover (a URL). Optional; without one the cover is a plain panel.
+ *   ratio       the game's shape, 'w:h'. Default '5:3' (800 x 480).
+ *   play        the play button's name for screen readers; {title} is filled in. Default "Play {title}".
+ *   note        the small line under the title. Default "Loads when you press play".
+ *   fullscreen  the Full screen button's text. Default "Full screen". Hidden where the browser can't do it.
+ *   open        the text of the link to the game on its own page (empty: no link). Default "Open the game on its own".
+ *   hint        a line under the frame, for controls. Optional.
+ *
+ * Theme with CSS custom properties: --game-accent (the play circle, #e8df4e), --game-on-accent (its triangle,
+ * #1b1a10), --game-text (#f1f5f9), --game-muted (#cbd5e1), --game-width (max width, 60rem), --game-radius (16px).
+ * Keyboard: the play button is a real button; after it loads, the game gets the focus so its keys work.
+ * Reduced motion: no hover grow. Reusable on purpose: no imports, safe to use several times on a page.
+ */
+interface Props {
+  src: string;
+  title: string;
+  poster?: string;
+  ratio?: string;
+  play?: string;
+  note?: string;
+  fullscreen?: string;
+  open?: string;
+  hint?: string;
+  class?: string;
+}
+const {
+  src, title, poster, ratio = '5:3', play = 'Play {title}', note = 'Loads when you press play',
+  fullscreen = 'Full screen', open = 'Open the game on its own', hint, class: className,
+} = Astro.props;
+const [rw, rh] = ratio.split(':').map(Number);
+---
+
+<div class:list={['godot-game', className]} style={`--_ratio: ${rw} / ${rh}`}>
+  <div class="godot-game__stage" data-godot-game={src} data-title={title}>
+    <button type="button" class="godot-game__play" aria-label={play.replace('{title}', title)}>
+      {poster && <img class="godot-game__poster" src={poster} alt="" loading="lazy" decoding="async" />}
+      <span class="godot-game__icon" aria-hidden="true">▶</span>
+      <span class="godot-game__label">{title}</span>
+      <span class="godot-game__note">{note}</span>
+    </button>
+  </div>
+  <div class="godot-game__bar">
+    {hint && <p class="godot-game__hint">{hint}</p>}
+    <span class="godot-game__tools">
+      <button type="button" class="godot-game__full" hidden>{fullscreen}</button>
+      {open && <a class="godot-game__open" href={src}>{open}</a>}
+    </span>
+  </div>
+</div>
+
+<style>
+  .godot-game { --_accent: var(--game-accent, #e8df4e); max-width: var(--game-width, 60rem); }
+  .godot-game__stage {
+    position: relative;
+    aspect-ratio: var(--_ratio);
+    border-radius: var(--game-radius, 16px);
+    overflow: hidden;
+    background: linear-gradient(180deg, #16243a, #0e131c);
+    border: 1px solid color-mix(in srgb, var(--_accent) 35%, transparent);
+  }
+  .godot-game__stage:fullscreen { border-radius: 0; border: 0; background: #000; }
+  .godot-game__play {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    gap: 0.45rem;
+    width: 100%;
+    padding: 1rem;
+    font: inherit;
+    color: var(--game-text, #f1f5f9);
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+  }
+  .godot-game__poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(0.55); }
+  .godot-game__icon, .godot-game__label, .godot-game__note { position: relative; }
+  .godot-game__play:focus-visible { outline: 3px solid #fff; outline-offset: -4px; }
+  .godot-game__icon {
+    display: grid;
+    place-items: center;
+    width: 4.5rem;
+    height: 4.5rem;
+    padding-left: 0.3rem;
+    border-radius: 50%;
+    font-size: 1.7rem;
+    color: var(--game-on-accent, #1b1a10);
+    background: var(--_accent);
+    box-shadow: 0 0 30px color-mix(in srgb, var(--_accent) 55%, transparent);
+    transition: transform 0.15s;
+  }
+  .godot-game__play:hover .godot-game__icon { transform: scale(1.08); }
+  .godot-game__label { font-weight: 800; font-size: 1.2rem; text-shadow: 0 2px 6px #000; }
+  .godot-game__note { font-size: 0.85rem; color: var(--game-muted, #cbd5e1); text-shadow: 0 1px 4px #000; }
+  /* :global because the iframe is added on press, after Astro scoped the styles. */
+  .godot-game__stage :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; }
+  .godot-game__bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; margin-top: 0.6rem; font-size: 0.9rem; }
+  .godot-game__hint { margin: 0; opacity: 0.85; }
+  .godot-game__tools { display: inline-flex; gap: 1rem; align-items: center; margin-inline-start: auto; }
+  .godot-game__full { font: inherit; font-weight: 700; padding: 0.35rem 0.9rem; border-radius: 8px; border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer; }
+  @media (prefers-reduced-motion: reduce) {
+    .godot-game__icon { transition: none; }
+    .godot-game__play:hover .godot-game__icon { transform: none; }
+  }
+</style>
+
+<script>
+  for (const stage of document.querySelectorAll<HTMLElement>('[data-godot-game]')) {
+    if (stage.dataset.ready) continue;
+    stage.dataset.ready = '1';
+    const root = stage.closest('.godot-game');
+    const full = root?.querySelector<HTMLButtonElement>('.godot-game__full');
+    const start = () => {
+      if (stage.querySelector('iframe')) return;
+      const iframe = document.createElement('iframe');
+      iframe.src = stage.dataset.godotGame ?? '';
+      iframe.title = stage.dataset.title ?? 'Game';
+      iframe.allow = 'autoplay; fullscreen; clipboard-write; web-share; gamepad';
+      iframe.allowFullscreen = true;
+      iframe.addEventListener('load', () => iframe.focus());
+      stage.replaceChildren(iframe);
+      iframe.focus();
+    };
+    stage.querySelector('.godot-game__play')?.addEventListener('click', start);
+    if (full && document.fullscreenEnabled) {
+      full.hidden = false;
+      full.addEventListener('click', () => {
+        start();
+        stage.requestFullscreen?.().then(() => stage.querySelector('iframe')?.focus()).catch(() => {});
+      });
+    }
+  }
+</script>

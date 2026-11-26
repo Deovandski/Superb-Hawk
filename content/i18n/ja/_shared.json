@@ -1,11 +1,11 @@
 {
- "26e57c67a024": {
-  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">MIT license</a>.",
-  "t": "制作：<a href=\"https://github.com/Deovandski\">Deovandski</a>。© 2026 Deovandski Skibinski Junior。コードは <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">MIT ライセンス</a>です。"
- },
  "3cc6e124a8e4": {
   "en": "Text size",
   "t": "文字サイズ"
+ },
+ "3fc982e01f1d": {
+  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">MIT license</a>.",
+  "t": "制作：<a href=\"https://github.com/Deovandski\">Deovandski</a>。© 2026 Deovandski Skibinski Junior。コードは <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">MIT ライセンス</a>です。"
  },
  "62bce9422ff2": {
   "en": "Main",
@@ -23,10 +23,6 @@
   "en": "Language",
   "t": "言語"
  },
- "a2c46c859bf4": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/REPO-NAME/#privacy\">Privacy</a>.",
-  "t": "作者のオリジナルをもとに AI の支援で作られています：<a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">AI に関する開示</a>。<a href=\"/REPO-NAME/#privacy\">プライバシー</a>。"
- },
  "c7f73bb54d92": {
   "en": "Settings",
   "t": "設定"
@@ -42,5 +38,9 @@
  "e9b450d14bc2": {
   "en": "Done",
   "t": "完了"
+ },
+ "f254171c8443": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/Superb-Hawk/#privacy\">Privacy</a>.",
+  "t": "作者のオリジナルをもとに AI の支援で作られています：<a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">AI に関する開示</a>。<a href=\"/Superb-Hawk/#privacy\">プライバシー</a>。"
  }
 }

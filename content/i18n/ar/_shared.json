@@ -1,11 +1,11 @@
 {
- "26e57c67a024": {
-  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">MIT license</a>.",
-  "t": "من صنع <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. الشيفرة بموجب <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">ترخيص MIT</a>."
- },
  "3cc6e124a8e4": {
   "en": "Text size",
   "t": "حجم النص"
+ },
+ "3fc982e01f1d": {
+  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">MIT license</a>.",
+  "t": "من صنع <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. الشيفرة بموجب <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">ترخيص MIT</a>."
  },
  "62bce9422ff2": {
   "en": "Main",
@@ -23,10 +23,6 @@
   "en": "Language",
   "t": "اللغة"
  },
- "a2c46c859bf4": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/REPO-NAME/#privacy\">Privacy</a>.",
-  "t": "صُنع بمساعدة الذكاء الاصطناعي انطلاقًا من أعمال المؤلف الأصلية: <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">الإفصاح عن الذكاء الاصطناعي</a>. <a href=\"/REPO-NAME/#privacy\">الخصوصية</a>."
- },
  "c7f73bb54d92": {
   "en": "Settings",
   "t": "الإعدادات"
@@ -42,5 +38,9 @@
  "e9b450d14bc2": {
   "en": "Done",
   "t": "تم"
+ },
+ "f254171c8443": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/Superb-Hawk/#privacy\">Privacy</a>.",
+  "t": "صُنع بمساعدة الذكاء الاصطناعي انطلاقًا من أعمال المؤلف الأصلية: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">الإفصاح عن الذكاء الاصطناعي</a>. <a href=\"/Superb-Hawk/#privacy\">الخصوصية</a>."
  }
 }

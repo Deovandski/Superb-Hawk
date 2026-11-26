@@ -1,11 +1,11 @@
 {
- "26e57c67a024": {
-  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">MIT license</a>.",
-  "t": "สร้างโดย <a href=\"https://github.com/Deovandski\">Deovandski</a> © 2026 Deovandski Skibinski Junior โค้ดอยู่ภายใต้<a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">สัญญาอนุญาต MIT</a>"
- },
  "3cc6e124a8e4": {
   "en": "Text size",
   "t": "ขนาดตัวอักษร"
+ },
+ "3fc982e01f1d": {
+  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">MIT license</a>.",
+  "t": "สร้างโดย <a href=\"https://github.com/Deovandski\">Deovandski</a> © 2026 Deovandski Skibinski Junior โค้ดอยู่ภายใต้<a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">สัญญาอนุญาต MIT</a>"
  },
  "62bce9422ff2": {
   "en": "Main",
@@ -23,10 +23,6 @@
   "en": "Language",
   "t": "ภาษา"
  },
- "a2c46c859bf4": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/REPO-NAME/#privacy\">Privacy</a>.",
-  "t": "สร้างขึ้นด้วยความช่วยเหลือของ AI จากผลงานต้นฉบับของผู้เขียน: <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">การเปิดเผยการใช้ AI</a> <a href=\"/REPO-NAME/#privacy\">ความเป็นส่วนตัว</a>"
- },
  "c7f73bb54d92": {
   "en": "Settings",
   "t": "การตั้งค่า"
@@ -42,5 +38,9 @@
  "e9b450d14bc2": {
   "en": "Done",
   "t": "เสร็จ"
+ },
+ "f254171c8443": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/Superb-Hawk/#privacy\">Privacy</a>.",
+  "t": "สร้างขึ้นด้วยความช่วยเหลือของ AI จากผลงานต้นฉบับของผู้เขียน: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">การเปิดเผยการใช้ AI</a> <a href=\"/Superb-Hawk/#privacy\">ความเป็นส่วนตัว</a>"
  }
 }

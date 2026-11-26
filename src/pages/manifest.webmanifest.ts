@@ -24,7 +24,10 @@ export const GET: APIRoute = () => {
     ],
     // Long-press the installed app's icon to see these. Example:
     // { name: 'Notes', short_name: 'Notes', url: url('notes/'), icons: [{ src: url('icons/icon-192.png'), sizes: '192x192', type: 'image/png' }] },
-    shortcuts: [],
+    shortcuts: [
+      { name: 'Play v2', short_name: 'v2', url: url('v2/'), icons: [{ src: url('icons/icon-192.png'), sizes: '192x192', type: 'image/png' }] },
+      { name: 'Play v1 (2014)', short_name: 'v1', url: url('v1/'), icons: [{ src: url('icons/icon-192.png'), sizes: '192x192', type: 'image/png' }] },
+    ],
   };
   return new Response(JSON.stringify(manifest, null, 2), { headers: { 'Content-Type': 'application/manifest+json' } });
 };

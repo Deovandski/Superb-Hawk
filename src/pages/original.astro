@@ -1,0 +1,92 @@
+---
+import { Image, getImage } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import Base from '../layouts/Base.astro';
+import { REPO_URL, SITE_NAME, url } from '../lib/site';
+import logo from '../../legacy/docs/2014-02-19 Game Logo version 1.0.jpg';
+import banner from '../../legacy/docs/2014-02-03 CSCI 313 Game idea - deovandski.jpg';
+import tutorial from '../../legacy/Superb Hawk_WGV - v0.9 (Windows game version)/Superb Hawk_Windows Game version/Superb Hawk_Windows Game versionContent/Menu Images/Tutorial.jpg';
+
+// The six v0.9 screenshots from the final report, in order (the file names start with their date and number).
+const files = import.meta.glob<{ default: ImageMetadata }>('../../legacy/docs/screenshots/*.png', { eager: true });
+const captions: Record<string, string> = {
+  '1': 'The v0.9 main menu: Credits, Challenges, Play, Tutorial and the speaker button',
+  '2': 'The v0.9 tutorial screen: movement, goal, food to collect and obstacles to avoid',
+  '3': 'Flying through the forest in v0.9, with the score, stamina bar and debug text',
+  '4': 'v0.9 crossing from the forest into the desert',
+  '5': 'The city in v0.9, with its street lamps',
+  '6': 'The v0.9 Game Over screen with the score and a Play button',
+};
+const shots = await Promise.all(Object.entries(files).sort(([a], [b]) => a.localeCompare(b)).map(async ([path, mod]) => {
+  const n = path.match(/v0\.9 (\d)/)?.[1] ?? '';
+  const full = await getImage({ src: mod.default, width: 730, format: 'webp' });
+  const thumb = await getImage({ src: mod.default, width: 360, format: 'webp' });
+  return { n, full: full.src, thumb: thumb.src, alt: captions[n] ?? 'A Superb Hawk v0.9 screenshot' };
+}));
+---
+<Base title="The 2014 original" section={SITE_NAME} description="Superb Hawk v0.9: the 2014 CSCI 313 group project at North Dakota State University, made with XNA for Windows Phone, kept as it was.">
+  <section class="page">
+    <p class="crumbs"><a href={url()}>Home</a> › The 2014 original</p>
+    <h1>The 2014 original</h1>
+    <p class="lede">Superb Hawk began in spring 2014 as a group project for CSCI 313 at North Dakota State University. A team of four students called "The C Team" built it in C# with XNA Game Studio 4.0 for Windows Phone 7, plus a Windows version for teammates who couldn't run the phone tools. Deovandski led the team, merged everyone's work into each version and kept the Windows version going; when the class ended, he took full ownership of the game.</p>
+    <p class="lede">The design document's pitch: "Superb Hawk is an infinite running platform where the player controls the height of the main character Hawk while it flies around eating birds and avoiding obstacles." Its catch phrase: "Hawk! Hawk! Superb Hawk." It named Flappy Bird and Jetpack Joyride as inspirations.</p>
+    <div class="art">
+      <figure>
+        <Image src={logo} alt="The first Superb Hawk logo: a photo of a hawk soaring, with the game's name" widths={[400, 880]} sizes="(max-width: 760px) 100vw, 420px" data-date="2014-02-19" />
+        <figcaption>The first logo, February 2014.</figcaption>
+      </figure>
+      <figure>
+        <Image src={tutorial} alt="The 2014 tutorial screen: Movement, Goal, Collect and Obstacles" widths={[400, 800]} sizes="(max-width: 760px) 100vw, 420px" data-date="2014-04-23" />
+        <figcaption>The in-game tutorial, April 2014.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>v0.9 in pictures</h2>
+    <p class="lede">The screenshots from the final report, May 2014. Press one to see it bigger.</p>
+    <div class="gallery">
+      {shots.map((s) => (
+        <button type="button" data-gallery="v09" data-full={s.full} data-alt={s.alt} data-date="2014-05-04" aria-label={s.alt}>
+          <img src={s.thumb} alt="" width="360" height="216" loading="lazy" decoding="async" />
+        </button>
+      ))}
+    </div>
+  </section>
+
+  <section>
+    <h2>How it was built</h2>
+    <p class="lede">Four iterations, from 19 February to 2 May 2014. The change log in the final report, in short:</p>
+    <ul class="prose">
+      <li><strong>v0.1 to v0.3:</strong> prototypes, including "Superb Owl" with a scrolling background.</li>
+      <li><strong>v0.4:</strong> the first alpha, built from the prototypes.</li>
+      <li><strong>v0.5:</strong> resources organised, an input counter, in-game debug text, the first background manager.</li>
+      <li><strong>v0.6:</strong> the menu with pictures and buttons, random enemies, the score counter, new backgrounds.</li>
+      <li><strong>v0.7:</strong> several backgrounds, obstacle type numbers, the stamina bar, collision detection, a new score system.</li>
+      <li><strong>v0.8:</strong> the game over state, obstacles by scenario, better background picking.</li>
+      <li><strong>v0.9:</strong> the finished Game Over screen, the Back button everywhere, the difficulty factor, all three small birds.</li>
+    </ul>
+    <p class="lede">The code has a manager for each job: sprites (spawning, moving and collisions), backgrounds (Deovandski's "multiple background" algorithm, where a scenario repeats 2, 4 or 6 times before another follows), and the HUD (score and stamina). The plan after the class was a version 1.0 for the Windows Phone Store in July 2014, with more backgrounds, obstacles, power-ups and challenges. <a href={url('v2/')}>v2</a> is that plan, finished.</p>
+  </section>
+
+  <section>
+    <h2>In the repository</h2>
+    <p class="lede">The <a href={`${REPO_URL}/tree/main/legacy`}>legacy folder</a> keeps v0.9 as it was handed in: both Visual Studio solutions, the C# source, every sprite and background, the poster and a summary of the design document. Left out: the team members' names (at the owner's request), the licensed music (its license doesn't allow sharing the files), build output, older zipped versions and videos. Details are in its <a href={`${REPO_URL}/blob/main/legacy/README.md`}>README</a>.</p>
+    <figure class="banner">
+      <Image src={banner} alt="The CSCI 313 Game Project banner from the first status report" widths={[480, 960]} sizes="(max-width: 760px) 100vw, 640px" data-date="2014-02-03" />
+    </figure>
+    <p class="lede"><a class="btn small" href={url('v1/')}>Play v0.9 again (v1)</a></p>
+  </section>
+</Base>
+
+<style>
+  .art { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 18px; max-width: 60rem; margin-top: 18px; }
+  .art figure, .banner { margin: 0; }
+  .art img, .banner img { width: 100%; height: auto; border-radius: 10px; }
+  figcaption { color: var(--ink-soft); font-size: calc(14px * var(--scale)); margin-top: 6px; }
+  .banner { max-width: 40rem; margin: 10px 0 18px; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 12px; max-width: 60rem; }
+  .gallery button { padding: 0; border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; background: none; cursor: zoom-in; }
+  .gallery button:hover { border-color: var(--accent); }
+  .gallery img { display: block; width: 100%; height: auto; }
+</style>

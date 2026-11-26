@@ -1,11 +1,11 @@
 {
- "26e57c67a024": {
-  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">MIT license</a>.",
-  "t": "<a href=\"https://github.com/Deovandski\">Deovandski</a> 제작. © 2026 Deovandski Skibinski Junior. 코드는 <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">MIT 라이선스</a>를 따릅니다."
- },
  "3cc6e124a8e4": {
   "en": "Text size",
   "t": "글자 크기"
+ },
+ "3fc982e01f1d": {
+  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">MIT license</a>.",
+  "t": "<a href=\"https://github.com/Deovandski\">Deovandski</a> 제작. © 2026 Deovandski Skibinski Junior. 코드는 <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">MIT 라이선스</a>를 따릅니다."
  },
  "62bce9422ff2": {
   "en": "Main",
@@ -23,10 +23,6 @@
   "en": "Language",
   "t": "언어"
  },
- "a2c46c859bf4": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/REPO-NAME/#privacy\">Privacy</a>.",
-  "t": "작가의 원작을 바탕으로 AI의 도움을 받아 만들었습니다: <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">AI 공개</a>. <a href=\"/REPO-NAME/#privacy\">개인정보</a>."
- },
  "c7f73bb54d92": {
   "en": "Settings",
   "t": "설정"
@@ -42,5 +38,9 @@
  "e9b450d14bc2": {
   "en": "Done",
   "t": "완료"
+ },
+ "f254171c8443": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/Superb-Hawk/#privacy\">Privacy</a>.",
+  "t": "작가의 원작을 바탕으로 AI의 도움을 받아 만들었습니다: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">AI 공개</a>. <a href=\"/Superb-Hawk/#privacy\">개인정보</a>."
  }
 }

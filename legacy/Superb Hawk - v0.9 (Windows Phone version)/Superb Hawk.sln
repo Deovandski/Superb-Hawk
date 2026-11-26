@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Superb Hawk", "Superb Hawk\Superb Hawk\Superb Hawk.csproj", "{98B9FCD8-7911-491F-A7F9-620586967070}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Superb HawkContent", "Superb Hawk\Superb HawkContent\Superb HawkContent.contentproj", "{8403AF7F-D9CD-4499-BB1F-717FEE7C20BE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|Mixed Platforms = Debug|Mixed Platforms
+		Debug|Windows Phone = Debug|Windows Phone
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|Mixed Platforms = Release|Mixed Platforms
+		Release|Windows Phone = Release|Windows Phone
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Debug|Any CPU.ActiveCfg = Debug|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Debug|Mixed Platforms.ActiveCfg = Debug|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Debug|Mixed Platforms.Build.0 = Debug|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Debug|Mixed Platforms.Deploy.0 = Debug|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Debug|Windows Phone.ActiveCfg = Debug|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Debug|Windows Phone.Build.0 = Debug|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Debug|Windows Phone.Deploy.0 = Debug|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Debug|x86.ActiveCfg = Debug|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Debug|x86.Build.0 = Debug|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Release|Any CPU.ActiveCfg = Release|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Release|Mixed Platforms.ActiveCfg = Release|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Release|Mixed Platforms.Build.0 = Release|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Release|Mixed Platforms.Deploy.0 = Release|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Release|Windows Phone.ActiveCfg = Release|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Release|Windows Phone.Build.0 = Release|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Release|Windows Phone.Deploy.0 = Release|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Release|x86.ActiveCfg = Release|Windows Phone
+		{98B9FCD8-7911-491F-A7F9-620586967070}.Release|x86.Build.0 = Release|Windows Phone
+		{8403AF7F-D9CD-4499-BB1F-717FEE7C20BE}.Debug|Any CPU.ActiveCfg = Debug|Windows Phone
+		{8403AF7F-D9CD-4499-BB1F-717FEE7C20BE}.Debug|Mixed Platforms.ActiveCfg = Debug|Windows Phone
+		{8403AF7F-D9CD-4499-BB1F-717FEE7C20BE}.Debug|Windows Phone.ActiveCfg = Debug|Windows Phone
+		{8403AF7F-D9CD-4499-BB1F-717FEE7C20BE}.Debug|x86.ActiveCfg = Debug|Windows Phone
+		{8403AF7F-D9CD-4499-BB1F-717FEE7C20BE}.Release|Any CPU.ActiveCfg = Release|Windows Phone
+		{8403AF7F-D9CD-4499-BB1F-717FEE7C20BE}.Release|Mixed Platforms.ActiveCfg = Release|Windows Phone
+		{8403AF7F-D9CD-4499-BB1F-717FEE7C20BE}.Release|Windows Phone.ActiveCfg = Release|Windows Phone
+		{8403AF7F-D9CD-4499-BB1F-717FEE7C20BE}.Release|x86.ActiveCfg = Release|Windows Phone
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

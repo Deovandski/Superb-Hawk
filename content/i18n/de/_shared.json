@@ -1,11 +1,11 @@
 {
- "26e57c67a024": {
-  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">MIT license</a>.",
-  "t": "Gemacht von <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code unter der <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">MIT-Lizenz</a>."
- },
  "3cc6e124a8e4": {
   "en": "Text size",
   "t": "Textgröße"
+ },
+ "3fc982e01f1d": {
+  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">MIT license</a>.",
+  "t": "Gemacht von <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code unter der <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">MIT-Lizenz</a>."
  },
  "62bce9422ff2": {
   "en": "Main",
@@ -23,10 +23,6 @@
   "en": "Language",
   "t": "Sprache"
  },
- "a2c46c859bf4": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/REPO-NAME/#privacy\">Privacy</a>.",
-  "t": "Mit KI-Unterstützung aus den Originalen des Autors erstellt: <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">KI-Offenlegung</a>. <a href=\"/REPO-NAME/#privacy\">Datenschutz</a>."
- },
  "c7f73bb54d92": {
   "en": "Settings",
   "t": "Einstellungen"
@@ -42,5 +38,9 @@
  "e9b450d14bc2": {
   "en": "Done",
   "t": "Fertig"
+ },
+ "f254171c8443": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/Superb-Hawk/#privacy\">Privacy</a>.",
+  "t": "Mit KI-Unterstützung aus den Originalen des Autors erstellt: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">KI-Offenlegung</a>. <a href=\"/Superb-Hawk/#privacy\">Datenschutz</a>."
  }
 }

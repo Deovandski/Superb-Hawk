@@ -22,7 +22,7 @@
 // v2: pages and unhashed files are fetched with no-cache; only hashed _astro/ files are saved first.
 const VERSION = 'v2';
 const SCOPE = new URL(self.registration.scope);
-const PREFIX = `site${SCOPE.pathname}`;         // "site/REPO-NAME/": one name per site on a shared origin
+const PREFIX = `site${SCOPE.pathname}`;         // "site/Superb-Hawk/": one name per site on a shared origin
 const CACHE = `${PREFIX}${VERSION}`;
 const HOME = SCOPE.href;
 const EXTRA = ['manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png',

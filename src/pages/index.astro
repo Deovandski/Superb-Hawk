@@ -1,41 +1,70 @@
 ---
+import { Image, getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import { REPO_URL, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
+import v2Shot from '../assets/screens/v2-desert-boss.png';
+import v1Shot from '../../legacy/docs/screenshots/2014-05-04 v0.9 3 - Forest.png';
+import poster from '../../legacy/docs/2014-05-06 Superb Hawk Poster.png';
+
+const posterFull = await getImage({ src: poster, width: 1600, format: 'webp' });
 ---
 <Base title={SITE_NAME} description={SITE_DESCRIPTION}>
   <div class="hero">
-    <span class="badge">A short label</span>
+    <span class="badge">From 2014, back in 2026</span>
     <h1><span translate="no">{SITE_NAME}</span>
-      <span class="sub">What it is, in one line</span>
+      <span class="sub" translate="no">Hawk! Hawk! Superb Hawk</span>
     </h1>
-    <p class="lead">A paragraph that tells a visitor what this is and why it exists.</p>
+    <p class="lead">Hawk is a young bird who has to leave the nest and eat or starve. Hold to fly up, let go to glide, catch the small birds and dodge everything else. Superb Hawk was a college game made in 2014; here it is again, playable in your browser.</p>
     <div class="actions">
-      <a class="btn" href={REPO_URL}>Source on GitHub</a>
-      <a class="btn ghost" href={url('notes/')}>Read the notes</a>
+      <a class="btn" href={url('v2/')}>Play v2: the full game</a>
+      <a class="btn ghost" href={url('v1/')}>Play v1: the 2014 game</a>
+      <a class="btn ghost" href={url('original/')}>The 2014 original</a>
     </div>
   </div>
 
-  <section id="about">
-    <h2>About</h2>
-    <p class="lede">Replace this with the project's own content. Every heading, paragraph, list item, button and alt text becomes a translation segment; mark anything that must stay as it is with <code>translate="no"</code>.</p>
-    <p><button class="btn small" id="demo" type="button">Press me</button> <span id="demo-out" aria-live="polite"></span></p>
+  <section id="versions">
+    <h2>Two ways to play</h2>
+    <div class="versions">
+      <a class="version" href={url('v2/')}>
+        <Image src={v2Shot} alt="" widths={[400, 800]} sizes="(max-width: 760px) 100vw, 540px" />
+        <strong>v2: the game it was meant to be</strong>
+        <span>Everything the 2014 design document planned: food that keeps Hawk alive, hunters, power grids, wind, seven power-ups, the Hawk Market, challenges and an RC helicopter boss.</span>
+      </a>
+      <a class="version" href={url('v1/')}>
+        <Image src={v1Shot} alt="" widths={[400, 730]} sizes="(max-width: 760px) 100vw, 540px" />
+        <strong>v1: the 2014 game, as it was</strong>
+        <span>Version 0.9, the build handed in at the end of the class, ported from XNA to Godot with the same numbers and the same quirks.</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="story">
+    <h2>The story</h2>
+    <p class="lede">Superb Hawk started in spring 2014 as a group project, by a team called "The C Team", for the CSCI 313 class at North Dakota State University. It was written in C# with XNA Game Studio 4.0 for Windows Phone, in four short iterations between February and May. Deovandski led the team and, when the class ended, took full ownership of the game. The plan was a version 1.0 for the Windows Phone Store with more backgrounds, obstacles, power-ups and challenges. It never shipped.</p>
+    <p class="lede">In 2026 the game came back: the original is kept in the repository for history, v1 is that original running again in Godot, and v2 finishes the plan from the 2014 design document.</p>
+    <figure class="poster">
+      <Image src={poster} alt="The Superb Hawk poster from May 2014: The C Team in partnership with BIDU Games presents Superb Hawk, available worldwide July 2014" widths={[600, 1000]} sizes="(max-width: 760px) 100vw, 640px" data-full={posterFull.src} data-date="2014-05-06" />
+      <figcaption>The poster made for the end of the class, May 2014.</figcaption>
+    </figure>
   </section>
 
   <section id="privacy">
     <h2>Privacy</h2>
     <p class="lede">This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href={`${REPO_URL}/issues`}>GitHub issues</a>.</p>
     <p class="lede">Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.</p>
+    <p class="lede">v2 saves your progress in this browser only: best score and distance, the food you've collected, Hawk Market upgrades, challenges done, the kinds of obstacles you've flown into, and your music and sound switches. v1 saves nothing. Sharing a score from v2 opens your device's own share sheet (or copies the text); the game itself sends nothing anywhere. v2's Credits screen has a button that erases its saved progress.</p>
     <p class="lede">To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.</p>
   </section>
-
-  <Fragment slot="ui-strings">
-    <span data-k="demo-done">Pressed. This sentence came from the page, so it is translated too.</span>
-  </Fragment>
 </Base>
 
-<script>
-  // Example of script text from #ui-strings. Delete it with the demo button.
-  import { t } from '../scripts/i18n.ts';
-  const out = document.querySelector('#demo-out');
-  document.querySelector('#demo')?.addEventListener('click', () => { if (out) out.textContent = t('demo-done'); });
-</script>
+<style>
+  .versions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 20px; }
+  .version { display: grid; gap: 8px; align-content: start; text-decoration: none; border: 1px solid var(--rule); border-radius: 14px; padding: 12px 12px 16px; background: var(--paper-2); }
+  .version:hover { border-color: var(--accent); }
+  .version img { width: 100%; height: auto; border-radius: 10px; }
+  .version strong { font-size: calc(19px * var(--scale)); }
+  .version span { color: var(--ink-soft); }
+  .poster { margin: 24px 0 0; max-width: 40rem; }
+  .poster img { width: 100%; height: auto; border-radius: 12px; }
+  .poster figcaption { color: var(--ink-soft); font-size: calc(14px * var(--scale)); margin-top: 6px; }
+</style>

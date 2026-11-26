@@ -2,16 +2,30 @@
 
 ## The website
 
-The website at https://deovandski.github.io/REPO-NAME/ has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) sees your IP address when it sends you the page.
+The website at https://deovandski.github.io/Superb-Hawk/ has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) sees your IP address when it sends you the page.
 
-The Settings menu (the gear, top right) saves your Language and Text size choices in your browser's local storage, under the key `REPO-NAME-site`, so they are remembered next time. They never leave your device; clearing the site's data removes them.
+The Settings menu (the gear, top right) saves your Language and Text size choices in your browser's local storage, under the key `Superb-Hawk-site`, so they are remembered next time. They never leave your device; clearing the site's data removes them.
 
 **Offline copies.** So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser's Cache Storage. Images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.
 
 The website is also offered in other languages. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top.
 
-<!-- If the project also ships an app, add a section for it: what it stores, where, and what it sends (if anything). -->
+## The games
 
-Questions: open an [issue](https://github.com/Deovandski/REPO-NAME/issues).
+**v1** (the 2014 game) saves nothing.
+
+**v2** saves your progress in this browser only (Godot's `user://` folder, which the browser keeps in IndexedDB), in one file, `superb_hawk_v2.json`, with:
+- your best score and best distance, and how many flights you've flown;
+- the food in your food bank, and the Hawk Market upgrades you've bought;
+- which challenges you've finished, and the kinds of obstacles you've flown into (for the "every kind of obstacle" challenge);
+- your music and sound switches, and whether you've seen the tutorial.
+
+It never leaves your device. The **Reset saved progress** button on v2's Credits screen erases it, and so does clearing the site's data.
+
+**Sharing a score** (v2's Game Over screen) opens your device's own share sheet, or copies the text and a link to the clipboard when there isn't one. The game sends nothing anywhere itself; what happens next is up to you and the app you pick.
+
+The games load only from this website: no fonts, scripts or trackers from anywhere else.
+
+Questions: open an [issue](https://github.com/Deovandski/Superb-Hawk/issues).
 
 Copyright (c) 2026, Deovandski Skibinski Junior.

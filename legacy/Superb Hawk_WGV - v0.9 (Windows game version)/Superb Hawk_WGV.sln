@@ -1,0 +1,24 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Superb Hawk_Windows Game version", "Superb Hawk_Windows Game version\Superb Hawk_Windows Game version\Superb Hawk_Windows Game version.csproj", "{1A6B4124-9645-48FC-82BC-4E0CE29FC559}"
+EndProject
+Project("{96E2B04D-8817-42C6-938A-82C39BA4D311}") = "Superb Hawk_Windows Game versionContent", "Superb Hawk_Windows Game version\Superb Hawk_Windows Game versionContent\Superb Hawk_Windows Game versionContent.contentproj", "{5EFCE72F-7FD7-4F94-A0B9-3EA8DE8F2B00}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A6B4124-9645-48FC-82BC-4E0CE29FC559}.Debug|x86.ActiveCfg = Debug|x86
+		{1A6B4124-9645-48FC-82BC-4E0CE29FC559}.Debug|x86.Build.0 = Debug|x86
+		{1A6B4124-9645-48FC-82BC-4E0CE29FC559}.Release|x86.ActiveCfg = Release|x86
+		{1A6B4124-9645-48FC-82BC-4E0CE29FC559}.Release|x86.Build.0 = Release|x86
+		{5EFCE72F-7FD7-4F94-A0B9-3EA8DE8F2B00}.Debug|x86.ActiveCfg = Debug|x86
+		{5EFCE72F-7FD7-4F94-A0B9-3EA8DE8F2B00}.Release|x86.ActiveCfg = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

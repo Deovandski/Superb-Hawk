@@ -21,3 +21,11 @@ Desktop.ini
 *.cer
 *.pem
 *.key
+
+# Godot: editor cache (also where export credentials would live) and the web export, which CI makes
+.godot/
+**/.godot/
+public/play/
+export_credentials.cfg
+*.tpz
+__pycache__/
