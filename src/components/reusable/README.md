@@ -8,6 +8,7 @@ Copy one into another repo as is.
 |---|---|---|
 | [GodotGame.astro](GodotGame.astro) | A browser game (a Godot web export or any game page) behind a press-to-play cover: nothing loads until play is pressed, then it opens in a frame with a Full screen button and a link to the game on its own. Adapted from Deovandski/Deovandski's `YouTube.astro`. | v1 and v2 pages |
 | [InstallApp.astro](InstallApp.astro) | An "Install app" button for an installable site (PWA): shown only when the browser can install it right now, otherwise a short line on how (open in Chrome on Android, Share → Add to Home Screen on iPhone), and "You're using the installed app" inside the app. Copied unchanged from Deovandski/Deovandski. | Settings dialog (#1) |
+| [TerminalScreen.astro](TerminalScreen.astro) | An old computer terminal (green on black, amber headings) that types its text out fast, one character at a time; click or a key shows it all, reduced motion shows it at once, always left to right. Copied from Deovandski-repo-template. | Stats for nerds (`/debug/`, #2) |
 | [PhotoViewer.astro](PhotoViewer.astro) | The one photo viewer (lightbox) for a page: every content picture, gallery button and link to an image file opens in it, with its caption and date; ‹ › between pictures. From Deovandski/Deovandski, with translatable words and dates in the page's language. | Every page (in `Base.astro`) |
 
 ## PhotoViewer
