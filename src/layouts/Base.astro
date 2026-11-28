@@ -5,6 +5,8 @@ import '../styles/site.css';
 import Gear from '../components/Gear.astro';
 import SettingsDialog from '../components/SettingsDialog.astro';
 import PhotoViewer from '../components/reusable/PhotoViewer.astro';
+import PixelLoader from '../components/reusable/PixelLoader.astro';
+import { HAWK_SPRITE } from '../lib/hawkSprite';
 import { BASE, NAV, REPO_URL, SITE_NAME, STORAGE_KEY, THEME_COLOR, url } from '../lib/site';
 
 interface Props {
@@ -69,6 +71,8 @@ const markdownTwin = Astro.url.pathname.endsWith('/') && !/\/404\/?$/.test(Astro
   </script>
 </head>
 <body class={bodyClass}>
+  <!-- Covers the page until its scripts have laid it out (#3): the Hawk, shrunk from the 2014 sprite sheet. -->
+  <PixelLoader shapes={HAWK_SPRITE} text="Please wait a sec" label="Loading" />
   <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="top">

@@ -19,6 +19,10 @@
   "en": "Language",
   "t": "Idioma"
  },
+ "8f26c6520d61": {
+  "en": "Loading",
+  "t": "Cargando"
+ },
  "9e3f4c60afcd": {
   "en": "No install button? Open this page in Chrome (⋮ → Open in Chrome), then ⋮ → Install app.",
   "t": "¿No ves el botón de instalar? Abre esta página en Chrome (⋮ → Abrir en Chrome) y luego ⋮ → Instalar aplicación."
@@ -30,6 +34,10 @@
  "b7ac1c49db50": {
   "en": "Enlarge",
   "t": "Ampliar"
+ },
+ "b9cb8c5b1ef0": {
+  "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>",
+  "t": "Espera un segundo<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>"
  },
  "bbfa773e5a63": {
   "en": "Close",
