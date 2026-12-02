@@ -7,10 +7,6 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "「言語」と「文字サイズ」の選択はこのブラウザにだけ保存され、次回も覚えておけるようにしています。あなたの端末の外に出ることはありません。"
  },
- "2874748eeb75": {
-  "en": "v2 saves your progress in this browser only: best score and distance, the food you've collected, Hawk Market upgrades, challenges done, the kinds of obstacles you've flown into, and your music and sound switches. v1 saves nothing. Sharing a score from v2 opens your device's own share sheet (or copies the text); the game itself sends nothing anywhere. v2's Credits screen has a button that erases its saved progress.",
-  "t": "v2 の進行状況は、このブラウザの中だけに保存されます：最高スコアと最長距離、集めた食べ物、Hawk Market のアップグレード、達成したチャレンジ、ぶつかったことのある障害物の種類、音楽と効果音のスイッチ。v1 は何も保存しません。v2 でスコアを共有すると、端末自身の共有メニューが開きます（またはテキストをコピーします）。ゲーム自体はどこにも何も送りません。v2 のクレジット画面には、保存データを消去するボタンがあります。"
- },
  "37c4cbd170f8": {
   "en": "From 2014, back in 2026",
   "t": "2014年から、2026年によみがえる"
@@ -30,6 +26,10 @@
  "502f253ee02d": {
   "en": "Hawk is a young bird who has to leave the nest and eat or starve. Hold to fly up, let go to glide, catch the small birds and dodge everything else. Superb Hawk was a college game made in 2014; here it is again, playable in your browser.",
   "t": "ホークは巣立ちを迎えた若い鳥。食べなければ飢えてしまいます。押し続けると上昇、離すと滑空。小さな鳥を捕まえ、それ以外はすべてよけましょう。Superb Hawk は2014年に作られた大学のゲームで、今ふたたびブラウザで遊べるようになりました。"
+ },
+ "8c4e04a9af50": {
+  "en": "v2 saves your progress in this browser only: best score and distance, the food you've collected, Hawk Market upgrades and power-ups bought for the next flight, challenges done, the kinds of obstacles you've flown into, and your music and sound switches. v1 saves nothing. Sharing a score from v2 opens your device's own share sheet (or copies the text); the game itself sends nothing anywhere. v2's Credits screen has a button that erases its saved progress.",
+  "t": "v2 の進行状況は、このブラウザの中だけに保存されます：最高スコアと最長距離、集めた食べ物、Hawk Market のアップグレードと次の飛行用に買ったパワーアップ、達成したチャレンジ、ぶつかったことのある障害物の種類、音楽と効果音のスイッチ。v1 は何も保存しません。v2 でスコアを共有すると、端末自身の共有メニューが開きます（またはテキストをコピーします）。ゲーム自体はどこにも何も送りません。v2 のクレジット画面には、保存データを消去するボタンがあります。"
  },
  "8d124782277c": {
   "en": "v1: the 2014 game, as it was",

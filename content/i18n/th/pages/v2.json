@@ -47,10 +47,6 @@
   "en": "<strong data-astro-cid-2vwsk6e5=\"\">Dodge:</strong> bigger birds, telephone poles, windmills, buildings, fences, drones, RC helicopters, hunters and kids with slingshots each cost stamina. Power grids and the pro hunters' red shots end the flight at once. Wind currents push Hawk up or down.",
   "t": "<strong data-astro-cid-2vwsk6e5=\"\">หลบ:</strong> นกตัวใหญ่ เสาโทรศัพท์ กังหันลม อาคาร รั้ว โดรน เฮลิคอปเตอร์บังคับวิทยุ นักล่า และเด็กถือหนังสติ๊ก ล้วนทำให้เสียพลัง สายไฟฟ้าและกระสุนสีแดงของนักล่ามืออาชีพทำให้การบินจบทันที กระแสลมจะดันฮอว์กขึ้นหรือลง"
  },
- "3f69ca2624b2": {
-  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses.",
-  "t": "กดค้าง (เมาส์ นิ้ว Space หรือลูกศรขึ้น) เพื่อบินขึ้น ปล่อยเพื่อร่อน Esc หรือ P เพื่อหยุดชั่วคราว"
- },
  "45d4f0352caf": {
   "en": "What's new in v2",
   "t": "สิ่งใหม่ใน v2"
@@ -79,6 +75,10 @@
   "en": "<strong data-astro-cid-2vwsk6e5=\"\">Fly:</strong> hold to climb, let go to glide. The ground stops Hawk but never hurts him.",
   "t": "<strong data-astro-cid-2vwsk6e5=\"\">บิน:</strong> กดค้างเพื่อบินขึ้น ปล่อยเพื่อร่อน พื้นดินหยุดฮอว์กไว้แต่ไม่เคยทำให้เขาเจ็บ"
  },
+ "865e9bd797eb": {
+  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses. On the menus, Esc goes back.",
+  "t": "กดค้าง (เมาส์ นิ้ว Space หรือลูกศรขึ้น) เพื่อบินขึ้น ปล่อยเพื่อร่อน Esc หรือ P เพื่อหยุดชั่วคราว ในเมนู กด Esc เพื่อย้อนกลับ"
+ },
  "89026c8ec3a4": {
   "en": "Food is the money, as in Jetpack Joyride. Spend it on upgrades that last: a bigger stomach, slower hunger, longer power-ups, more power-ups, and a helmet at the start of every flight.",
   "t": "อาหารคือเงิน เหมือนใน Jetpack Joyride ใช้มันซื้ออัปเกรดถาวร: กระเพาะที่ใหญ่ขึ้น หิวช้าลง พาวเวอร์อัปที่อยู่นานขึ้น พาวเวอร์อัปที่มาบ่อยขึ้น และหมวกกันน็อกตอนเริ่มบินทุกครั้ง"
@@ -99,6 +99,10 @@
   "en": "<strong data-astro-cid-2vwsk6e5=\"\">Score</strong> goes up with every metre, every bird eaten, every obstacle dodged and every challenge finished.",
   "t": "<strong data-astro-cid-2vwsk6e5=\"\">คะแนน</strong>เพิ่มขึ้นทุกเมตร ทุกครั้งที่กินนก หลบสิ่งกีดขวาง และทำภารกิจสำเร็จ"
  },
+ "9f30baae8897": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Scenarios:</strong> the forest, the desert and the city follow each other, each with its own obstacles and music. The city is the busiest.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">ฉาก:</strong> ป่า ทะเลทราย และเมืองจะสลับกันมา แต่ละที่มีสิ่งกีดขวางและเพลงของตัวเอง เมืองวุ่นวายที่สุด"
+ },
  "a02e2557da97": {
   "en": "Slow Time",
   "t": "เวลาช้าลง"
@@ -114,6 +118,10 @@
  "ba21d4c79ca5": {
   "en": "From the 2014 design",
   "t": "จากการออกแบบปี 2014"
+ },
+ "bd665fc6de67": {
+  "en": "Or buy power-ups for the next flight only: each one starts when the flight starts, then it's used up.",
+  "t": "หรือซื้อพาวเวอร์อัปสำหรับเที่ยวบินถัดไปเท่านั้น: แต่ละอันจะเริ่มทำงานเมื่อเริ่มบิน แล้วก็หมดไป"
  },
  "bfbcdd86e0fb": {
   "en": "Hunt Mode: food counts double",

@@ -47,10 +47,6 @@
   "en": "<strong data-astro-cid-2vwsk6e5=\"\">Dodge:</strong> bigger birds, telephone poles, windmills, buildings, fences, drones, RC helicopters, hunters and kids with slingshots each cost stamina. Power grids and the pro hunters' red shots end the flight at once. Wind currents push Hawk up or down.",
   "t": "<strong data-astro-cid-2vwsk6e5=\"\">المراوغة:</strong> الطيور الكبيرة وأعمدة الهاتف وطواحين الهواء والمباني والأسوار والطائرات المسيّرة ومروحيات التحكم عن بُعد والصيادون والأطفال حاملو المقاليع، كلها تكلّف قدرة على التحمل. شبكات الكهرباء وطلقات الصيادين المحترفين الحمراء تُنهي الطيران فورًا. وتيارات الرياح تدفع هوك إلى أعلى أو إلى أسفل."
  },
- "3f69ca2624b2": {
-  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses.",
-  "t": "اضغط باستمرار (بالفأرة أو الإصبع أو المسافة أو السهم لأعلى) لتصعد، وارفع لتنزلق. Esc أو P للإيقاف المؤقت."
- },
  "45d4f0352caf": {
   "en": "What's new in v2",
   "t": "الجديد في v2"
@@ -79,6 +75,10 @@
   "en": "<strong data-astro-cid-2vwsk6e5=\"\">Fly:</strong> hold to climb, let go to glide. The ground stops Hawk but never hurts him.",
   "t": "<strong data-astro-cid-2vwsk6e5=\"\">الطيران:</strong> اضغط باستمرار لتصعد، وارفع لتنزلق. الأرض توقف هوك لكنها لا تؤذيه أبدًا."
  },
+ "865e9bd797eb": {
+  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses. On the menus, Esc goes back.",
+  "t": "اضغط باستمرار (بالفأرة أو الإصبع أو المسافة أو السهم لأعلى) لتصعد، وارفع لتنزلق. Esc أو P للإيقاف المؤقت. وفي القوائم، يعيدك Esc إلى الخلف."
+ },
  "89026c8ec3a4": {
   "en": "Food is the money, as in Jetpack Joyride. Spend it on upgrades that last: a bigger stomach, slower hunger, longer power-ups, more power-ups, and a helmet at the start of every flight.",
   "t": "الطعام هو المال، كما في Jetpack Joyride. أنفقه على ترقيات دائمة: معدة أكبر، وجوع أبطأ، وقوى إضافية تدوم أطول، وقوى إضافية أكثر، وخوذة في بداية كل طيران."
@@ -99,6 +99,10 @@
   "en": "<strong data-astro-cid-2vwsk6e5=\"\">Score</strong> goes up with every metre, every bird eaten, every obstacle dodged and every challenge finished.",
   "t": "<strong data-astro-cid-2vwsk6e5=\"\">النتيجة</strong> ترتفع مع كل متر، وكل طائر يؤكل، وكل عقبة تُتجنّب، وكل تحدٍّ يُنجز."
  },
+ "9f30baae8897": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Scenarios:</strong> the forest, the desert and the city follow each other, each with its own obstacles and music. The city is the busiest.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">المشاهد:</strong> تتعاقب الغابة والصحراء والمدينة، ولكلٍّ منها عقباتها وموسيقاها. والمدينة أكثرها ازدحامًا."
+ },
  "a02e2557da97": {
   "en": "Slow Time",
   "t": "إبطاء الوقت"
@@ -114,6 +118,10 @@
  "ba21d4c79ca5": {
   "en": "From the 2014 design",
   "t": "من تصميم 2014"
+ },
+ "bd665fc6de67": {
+  "en": "Or buy power-ups for the next flight only: each one starts when the flight starts, then it's used up.",
+  "t": "أو اشترِ قوى إضافية للطيران التالي فقط: كل واحدة تبدأ مع بداية الطيران، ثم تنفد."
  },
  "bfbcdd86e0fb": {
   "en": "Hunt Mode: food counts double",

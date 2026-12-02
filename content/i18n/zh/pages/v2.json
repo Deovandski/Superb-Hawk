@@ -47,10 +47,6 @@
   "en": "<strong data-astro-cid-2vwsk6e5=\"\">Dodge:</strong> bigger birds, telephone poles, windmills, buildings, fences, drones, RC helicopters, hunters and kids with slingshots each cost stamina. Power grids and the pro hunters' red shots end the flight at once. Wind currents push Hawk up or down.",
   "t": "<strong data-astro-cid-2vwsk6e5=\"\">躲：</strong>大鸟、电线杆、风车、大楼、栅栏、无人机、遥控直升机、猎人和拿弹弓的小孩都会消耗体力。电网和职业猎人的红色子弹会立刻结束飞行。气流会把霍克往上或往下推。"
  },
- "3f69ca2624b2": {
-  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses.",
-  "t": "按住（鼠标、手指、空格或上键）向上飞，松开就滑翔。Esc 或 P 暂停。"
- },
  "45d4f0352caf": {
   "en": "What's new in v2",
   "t": "v2 的新内容"
@@ -79,6 +75,10 @@
   "en": "<strong data-astro-cid-2vwsk6e5=\"\">Fly:</strong> hold to climb, let go to glide. The ground stops Hawk but never hurts him.",
   "t": "<strong data-astro-cid-2vwsk6e5=\"\">飞：</strong>按住向上飞，松开就滑翔。地面会挡住霍克，但从不伤害他。"
  },
+ "865e9bd797eb": {
+  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses. On the menus, Esc goes back.",
+  "t": "按住（鼠标、手指、空格或上键）向上飞，松开就滑翔。Esc 或 P 暂停。在菜单里，Esc 返回。"
+ },
  "89026c8ec3a4": {
   "en": "Food is the money, as in Jetpack Joyride. Spend it on upgrades that last: a bigger stomach, slower hunger, longer power-ups, more power-ups, and a helmet at the start of every flight.",
   "t": "像 Jetpack Joyride 一样，食物就是货币。用它购买永久升级：更大的胃、更慢的饥饿、更持久的道具、更常出现的道具，以及每次飞行开始时戴上的头盔。"
@@ -99,6 +99,10 @@
   "en": "<strong data-astro-cid-2vwsk6e5=\"\">Score</strong> goes up with every metre, every bird eaten, every obstacle dodged and every challenge finished.",
   "t": "<strong data-astro-cid-2vwsk6e5=\"\">分数</strong>随着每一米、每只吃掉的鸟、每个躲开的障碍和每个完成的挑战而增加。"
  },
+ "9f30baae8897": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Scenarios:</strong> the forest, the desert and the city follow each other, each with its own obstacles and music. The city is the busiest.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">场景：</strong>森林、沙漠和城市轮流出现，各有自己的障碍物和音乐。城市最忙。"
+ },
  "a02e2557da97": {
   "en": "Slow Time",
   "t": "时间变慢"
@@ -114,6 +118,10 @@
  "ba21d4c79ca5": {
   "en": "From the 2014 design",
   "t": "来自 2014 年的设计"
+ },
+ "bd665fc6de67": {
+  "en": "Or buy power-ups for the next flight only: each one starts when the flight starts, then it's used up.",
+  "t": "也可以只为下一次飞行购买道具：每个道具在飞行开始时生效，然后就用完了。"
  },
  "bfbcdd86e0fb": {
   "en": "Hunt Mode: food counts double",

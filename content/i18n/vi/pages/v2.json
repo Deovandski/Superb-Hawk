@@ -47,10 +47,6 @@
   "en": "<strong data-astro-cid-2vwsk6e5=\"\">Dodge:</strong> bigger birds, telephone poles, windmills, buildings, fences, drones, RC helicopters, hunters and kids with slingshots each cost stamina. Power grids and the pro hunters' red shots end the flight at once. Wind currents push Hawk up or down.",
   "t": "<strong data-astro-cid-2vwsk6e5=\"\">Né:</strong> chim lớn, cột điện thoại, cối xay gió, tòa nhà, hàng rào, máy bay không người lái, trực thăng điều khiển, thợ săn và trẻ em cầm ná đều làm mất thể lực. Lưới điện và đạn đỏ của thợ săn chuyên nghiệp kết thúc chuyến bay ngay lập tức. Luồng gió đẩy Hawk lên hoặc xuống."
  },
- "3f69ca2624b2": {
-  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses.",
-  "t": "Giữ (chuột, ngón tay, Space hoặc phím mũi tên lên) để bay lên, thả ra để lượn. Esc hoặc P để tạm dừng."
- },
  "45d4f0352caf": {
   "en": "What's new in v2",
   "t": "Điểm mới trong v2"
@@ -79,6 +75,10 @@
   "en": "<strong data-astro-cid-2vwsk6e5=\"\">Fly:</strong> hold to climb, let go to glide. The ground stops Hawk but never hurts him.",
   "t": "<strong data-astro-cid-2vwsk6e5=\"\">Bay:</strong> giữ để bay lên, thả ra để lượn. Mặt đất chặn Hawk lại nhưng không bao giờ làm nó đau."
  },
+ "865e9bd797eb": {
+  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses. On the menus, Esc goes back.",
+  "t": "Giữ (chuột, ngón tay, Space hoặc phím mũi tên lên) để bay lên, thả ra để lượn. Esc hoặc P để tạm dừng. Ở các menu, Esc để quay lại."
+ },
  "89026c8ec3a4": {
   "en": "Food is the money, as in Jetpack Joyride. Spend it on upgrades that last: a bigger stomach, slower hunger, longer power-ups, more power-ups, and a helmet at the start of every flight.",
   "t": "Thức ăn là tiền, giống như trong Jetpack Joyride. Dùng nó cho những nâng cấp lâu dài: dạ dày to hơn, đói chậm hơn, vật phẩm kéo dài hơn, nhiều vật phẩm hơn và một chiếc mũ bảo hiểm khi bắt đầu mỗi chuyến bay."
@@ -99,6 +99,10 @@
   "en": "<strong data-astro-cid-2vwsk6e5=\"\">Score</strong> goes up with every metre, every bird eaten, every obstacle dodged and every challenge finished.",
   "t": "<strong data-astro-cid-2vwsk6e5=\"\">Điểm số</strong> tăng theo từng mét, từng con chim bị ăn, từng chướng ngại vật được né và từng thử thách hoàn thành."
  },
+ "9f30baae8897": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Scenarios:</strong> the forest, the desert and the city follow each other, each with its own obstacles and music. The city is the busiest.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">Bối cảnh:</strong> rừng, sa mạc và thành phố lần lượt nối tiếp nhau, mỗi nơi có chướng ngại vật và nhạc riêng. Thành phố là nơi đông đúc nhất."
+ },
  "a02e2557da97": {
   "en": "Slow Time",
   "t": "Làm chậm thời gian"
@@ -114,6 +118,10 @@
  "ba21d4c79ca5": {
   "en": "From the 2014 design",
   "t": "Từ bản thiết kế năm 2014"
+ },
+ "bd665fc6de67": {
+  "en": "Or buy power-ups for the next flight only: each one starts when the flight starts, then it's used up.",
+  "t": "Hoặc mua vật phẩm chỉ cho chuyến bay sau: mỗi món bắt đầu khi chuyến bay bắt đầu, rồi hết."
  },
  "bfbcdd86e0fb": {
   "en": "Hunt Mode: food counts double",

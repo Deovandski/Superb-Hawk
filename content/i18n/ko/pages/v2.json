@@ -47,10 +47,6 @@
   "en": "<strong data-astro-cid-2vwsk6e5=\"\">Dodge:</strong> bigger birds, telephone poles, windmills, buildings, fences, drones, RC helicopters, hunters and kids with slingshots each cost stamina. Power grids and the pro hunters' red shots end the flight at once. Wind currents push Hawk up or down.",
   "t": "<strong data-astro-cid-2vwsk6e5=\"\">피하기:</strong> 큰 새, 전봇대, 풍차, 건물, 울타리, 드론, RC 헬리콥터, 사냥꾼, 새총을 든 아이는 모두 스태미나를 깎습니다. 송전선과 프로 사냥꾼의 빨간 총알은 그 자리에서 비행을 끝냅니다. 바람은 호크를 위나 아래로 밀어냅니다."
  },
- "3f69ca2624b2": {
-  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses.",
-  "t": "누르고 있으면(마우스, 손가락, 스페이스, 위쪽 키) 올라가고, 떼면 활공합니다. Esc나 P로 일시 정지합니다."
- },
  "45d4f0352caf": {
   "en": "What's new in v2",
   "t": "v2에서 새로워진 점"
@@ -79,6 +75,10 @@
   "en": "<strong data-astro-cid-2vwsk6e5=\"\">Fly:</strong> hold to climb, let go to glide. The ground stops Hawk but never hurts him.",
   "t": "<strong data-astro-cid-2vwsk6e5=\"\">날기:</strong> 누르고 있으면 올라가고, 떼면 활공합니다. 땅은 호크를 멈추게 하지만 절대 다치게 하지는 않습니다."
  },
+ "865e9bd797eb": {
+  "en": "Hold (mouse, finger, Space or Up) to climb, let go to glide. Esc or P pauses. On the menus, Esc goes back.",
+  "t": "누르고 있으면(마우스, 손가락, 스페이스, 위쪽 키) 올라가고, 떼면 활공합니다. Esc나 P로 일시 정지합니다. 메뉴에서는 Esc로 돌아갑니다."
+ },
  "89026c8ec3a4": {
   "en": "Food is the money, as in Jetpack Joyride. Spend it on upgrades that last: a bigger stomach, slower hunger, longer power-ups, more power-ups, and a helmet at the start of every flight.",
   "t": "Jetpack Joyride처럼 먹이가 돈이 됩니다. 계속 유지되는 업그레이드에 쓰세요: 더 큰 위, 더 느린 배고픔, 더 오래가는 파워업, 더 자주 나오는 파워업, 그리고 매 비행을 시작할 때 쓰는 헬멧."
@@ -99,6 +99,10 @@
   "en": "<strong data-astro-cid-2vwsk6e5=\"\">Score</strong> goes up with every metre, every bird eaten, every obstacle dodged and every challenge finished.",
   "t": "<strong data-astro-cid-2vwsk6e5=\"\">점수</strong>는 1미터마다, 새를 먹을 때마다, 장애물을 피할 때마다, 도전 과제를 마칠 때마다 올라갑니다."
  },
+ "9f30baae8897": {
+  "en": "<strong data-astro-cid-2vwsk6e5=\"\">Scenarios:</strong> the forest, the desert and the city follow each other, each with its own obstacles and music. The city is the busiest.",
+  "t": "<strong data-astro-cid-2vwsk6e5=\"\">장면:</strong> 숲, 사막, 도시가 번갈아 나오며, 저마다 장애물과 음악이 다릅니다. 가장 붐비는 곳은 도시입니다."
+ },
  "a02e2557da97": {
   "en": "Slow Time",
   "t": "슬로 타임"
@@ -114,6 +118,10 @@
  "ba21d4c79ca5": {
   "en": "From the 2014 design",
   "t": "2014년 설계에서"
+ },
+ "bd665fc6de67": {
+  "en": "Or buy power-ups for the next flight only: each one starts when the flight starts, then it's used up.",
+  "t": "다음 비행에만 쓰는 파워업을 살 수도 있습니다: 비행이 시작될 때 함께 시작되고, 그 뒤에는 사라집니다."
  },
  "bfbcdd86e0fb": {
   "en": "Hunt Mode: food counts double",

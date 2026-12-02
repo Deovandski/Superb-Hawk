@@ -7,10 +7,6 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "你在“语言”和“文字大小”中的选择只保存在这个浏览器里，方便网站下次记住。它们不会离开你的设备。"
  },
- "2874748eeb75": {
-  "en": "v2 saves your progress in this browser only: best score and distance, the food you've collected, Hawk Market upgrades, challenges done, the kinds of obstacles you've flown into, and your music and sound switches. v1 saves nothing. Sharing a score from v2 opens your device's own share sheet (or copies the text); the game itself sends nothing anywhere. v2's Credits screen has a button that erases its saved progress.",
-  "t": "v2 只在这个浏览器里保存你的进度：最高分和最远距离、收集到的食物、Hawk Market 的升级、完成的挑战、撞到过的障碍物种类，以及音乐和音效开关。v1 什么都不保存。在 v2 里分享分数会打开你设备自带的分享菜单（或者复制文字）；游戏本身不会向任何地方发送任何东西。v2 的制作人员名单画面有一个按钮，可以清除保存的进度。"
- },
  "37c4cbd170f8": {
   "en": "From 2014, back in 2026",
   "t": "始于 2014，重生于 2026"
@@ -30,6 +26,10 @@
  "502f253ee02d": {
   "en": "Hawk is a young bird who has to leave the nest and eat or starve. Hold to fly up, let go to glide, catch the small birds and dodge everything else. Superb Hawk was a college game made in 2014; here it is again, playable in your browser.",
   "t": "霍克是一只刚离巢的小鸟，不吃东西就会饿死。按住向上飞，松开就滑翔，抓住小鸟，躲开其他一切。Superb Hawk 是 2014 年做的大学游戏；现在你又可以在浏览器里玩它了。"
+ },
+ "8c4e04a9af50": {
+  "en": "v2 saves your progress in this browser only: best score and distance, the food you've collected, Hawk Market upgrades and power-ups bought for the next flight, challenges done, the kinds of obstacles you've flown into, and your music and sound switches. v1 saves nothing. Sharing a score from v2 opens your device's own share sheet (or copies the text); the game itself sends nothing anywhere. v2's Credits screen has a button that erases its saved progress.",
+  "t": "v2 只在这个浏览器里保存你的进度：最高分和最远距离、收集到的食物、Hawk Market 的升级和为下一次飞行买的道具、完成的挑战、撞到过的障碍物种类，以及音乐和音效开关。v1 什么都不保存。在 v2 里分享分数会打开你设备自带的分享菜单（或者复制文字）；游戏本身不会向任何地方发送任何东西。v2 的制作人员名单画面有一个按钮，可以清除保存的进度。"
  },
  "8d124782277c": {
   "en": "v1: the 2014 game, as it was",

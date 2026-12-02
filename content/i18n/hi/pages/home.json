@@ -7,10 +7,6 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "आपकी भाषा और टेक्स्ट के आकार की पसंद सिर्फ़ इसी ब्राउज़र में सेव होती है, ताकि साइट अगली बार उसे याद रखे। यह कभी आपके डिवाइस से बाहर नहीं जाती।"
  },
- "2874748eeb75": {
-  "en": "v2 saves your progress in this browser only: best score and distance, the food you've collected, Hawk Market upgrades, challenges done, the kinds of obstacles you've flown into, and your music and sound switches. v1 saves nothing. Sharing a score from v2 opens your device's own share sheet (or copies the text); the game itself sends nothing anywhere. v2's Credits screen has a button that erases its saved progress.",
-  "t": "v2 आपकी प्रगति सिर्फ़ इसी ब्राउज़र में सहेजता है: सबसे अच्छा स्कोर और सबसे लंबी दूरी, आपका जमा किया खाना, Hawk Market के अपग्रेड, पूरी की गई चुनौतियाँ, जिन तरह की बाधाओं से आप टकरा चुके हैं, और आपके संगीत व आवाज़ के स्विच। v1 कुछ भी नहीं सहेजता। v2 में स्कोर शेयर करने पर आपके डिवाइस का अपना शेयर मेनू खुलता है (या टेक्स्ट कॉपी होता है); गेम खुद कहीं कुछ नहीं भेजता। v2 की क्रेडिट स्क्रीन पर एक बटन है जो सहेजी गई प्रगति मिटा देता है।"
- },
  "37c4cbd170f8": {
   "en": "From 2014, back in 2026",
   "t": "2014 से, 2026 में वापसी"
@@ -30,6 +26,10 @@
  "502f253ee02d": {
   "en": "Hawk is a young bird who has to leave the nest and eat or starve. Hold to fly up, let go to glide, catch the small birds and dodge everything else. Superb Hawk was a college game made in 2014; here it is again, playable in your browser.",
   "t": "हॉक एक नन्हा पक्षी है जिसे घोंसला छोड़कर खाना ढूँढना है, वरना वह भूखा मर जाएगा। ऊपर उड़ने के लिए दबाए रखें, ग्लाइड करने के लिए छोड़ दें, छोटे पक्षियों को पकड़ें और बाकी सब से बचें। Superb Hawk 2014 में बना एक कॉलेज गेम था; अब यह फिर से आपके ब्राउज़र में खेलने के लिए है।"
+ },
+ "8c4e04a9af50": {
+  "en": "v2 saves your progress in this browser only: best score and distance, the food you've collected, Hawk Market upgrades and power-ups bought for the next flight, challenges done, the kinds of obstacles you've flown into, and your music and sound switches. v1 saves nothing. Sharing a score from v2 opens your device's own share sheet (or copies the text); the game itself sends nothing anywhere. v2's Credits screen has a button that erases its saved progress.",
+  "t": "v2 आपकी प्रगति सिर्फ़ इसी ब्राउज़र में सहेजता है: सबसे अच्छा स्कोर और सबसे लंबी दूरी, आपका जमा किया खाना, Hawk Market के अपग्रेड और अगली उड़ान के लिए खरीदे गए पावर-अप, पूरी की गई चुनौतियाँ, जिन तरह की बाधाओं से आप टकरा चुके हैं, और आपके संगीत व आवाज़ के स्विच। v1 कुछ भी नहीं सहेजता। v2 में स्कोर शेयर करने पर आपके डिवाइस का अपना शेयर मेनू खुलता है (या टेक्स्ट कॉपी होता है); गेम खुद कहीं कुछ नहीं भेजता। v2 की क्रेडिट स्क्रीन पर एक बटन है जो सहेजी गई प्रगति मिटा देता है।"
  },
  "8d124782277c": {
   "en": "v1: the 2014 game, as it was",
