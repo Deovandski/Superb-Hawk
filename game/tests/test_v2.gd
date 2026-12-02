@@ -47,7 +47,7 @@ func _ready() -> void:
 	check(w.eaten > 20, "the autopilot eats (%d)" % w.eaten)
 	w.queue_free()
 
-	# 2. The city sends more obstacles than the forest (#5): the same flight, once in each, nothing can hurt Hawk.
+	# 2. The city sends more obstacles than the forest (#5): six minutes in each, nothing can hurt Hawk.
 	var per_100m := {}
 	for biome in ["forest", "city"]:
 		var wb = WorldScript.new()
@@ -58,7 +58,7 @@ func _ready() -> void:
 		wb.test_biome = biome
 		add_child(wb)
 		wb.rng.seed = 313
-		for frame in 60 * 240:
+		for frame in 60 * 360:
 			wb._process(1.0 / 60.0)
 		per_100m[biome] = wb.obstacles_spawned / (wb.distance / 1000.0)
 		check(wb.hawk_biome == biome, "a %s-only test flight stays in the %s (%s)" % [biome, biome, wb.hawk_biome])
@@ -79,6 +79,55 @@ func _ready() -> void:
 	check(not result.is_empty(), "a flight ends")
 	for key in ["score", "distance", "food", "eaten", "cause", "killer", "challenges", "kinds_hit"]:
 		check(result.has(key), "the result has %s" % key)
+	# 4. Esc goes back from every screen (#6), and Backspace does the same.
+	Save.data.music = false  # headless: a sound still playing at exit is reported as a leak
+	Save.data.sound = false
+	var main = load("res://v2/main.tscn").instantiate()
+	add_child(main)
+	await get_tree().process_frame
+	var lands := {}
+	for start in ["market", "challenges", "credits", "game_over"]:
+		match start:
+			"market": main.show_market()
+			"challenges": main.show_challenges()
+			"credits": main.show_credits()
+			"game_over":
+				main.last_result = result
+				main.show_game_over(false)
+		await _press(KEY_ESCAPE)
+		lands[start] = main.screen_name
+		check(main.screen_name == "menu", "Esc on %s goes to the menu (got %s)" % [start, main.screen_name])
+	main._tutorial_page(2, false)
+	await _press(KEY_BACKSPACE)
+	check(main.screen_name == "tutorial", "Backspace on a tutorial page goes to the page before")
+	await _press(KEY_ESCAPE)
+	await _press(KEY_ESCAPE)
+	check(main.screen_name == "menu", "Esc from the first tutorial page goes to the menu")
+	await _press(KEY_ESCAPE)
+	check(main.screen_name == "menu", "Esc on the menu stays there")
+	Save.data.seen_tutorial = true
+	main.start_flight()
+	main._toggle_pause()
+	check(main.pause_layer != null, "a flight can pause")
+	await _press(KEY_ESCAPE)
+	check(main.pause_layer == null and not get_tree().paused, "Esc on the pause screen resumes")
+	check(main.screen_name == "flight", "and the flight goes on")
+	main.queue_free()
+	for i in 3:
+		await get_tree().process_frame  # let the menus go before quitting
+
 	print("v2: ten minutes = %d m, biomes %s, %d kinds; obstacles per 100 m %s; the normal flight: %s" % [meters, biomes.keys(), kinds.size(), per_100m, result])
 	print("v2 tests: ", "OK" if failures == 0 else "%d FAILED" % failures)
 	get_tree().quit(1 if failures else 0)
+
+
+## Press and let go of a key through Godot's own input, as a player would, and wait for the screens to react.
+func _press(key: Key) -> void:
+	for down in [true, false]:
+		var ev := InputEventKey.new()
+		ev.keycode = key
+		ev.physical_keycode = key
+		ev.pressed = down
+		Input.parse_input_event(ev)
+	for i in 2:
+		await get_tree().process_frame

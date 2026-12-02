@@ -20,6 +20,10 @@ var last_result := {}
 ## the frame is shown, and draws as a white box.
 var tex_cache := {}
 var shared_this_result := false
+## Which screen is showing ("menu", "market", "challenges", "tutorial", "credits", "game_over", "flight"), and what Esc
+## or Backspace does there. v0.9 added "Back button in every state" for the phone's Back button (#6).
+var screen_name := ""
+var back_action := Callable()
 
 
 func _ready() -> void:
@@ -127,6 +131,7 @@ func _clear() -> void:
 
 func _new_screen(bg_path := "res://original/Menu Images/MainMenu -- V2.png", dim := 0.0) -> Control:
 	_clear()
+	back_action = Callable()
 	screen = Control.new()
 	add_child(screen)
 	_fill(screen)
@@ -177,6 +182,7 @@ func _picture_button(path: String, pos: Vector2, label: String, cb: Callable) ->
 
 func show_menu() -> void:
 	var s := _new_screen()
+	screen_name = "menu"  # Esc does nothing here: it's the top
 	audio.play_music("res://audio/v2_menu.ogg")
 	var title := _label("Superb Hawk", 40, title_font, Color("fff9db"))
 	title.position = Vector2(0, 14)
@@ -242,6 +248,24 @@ func start_flight() -> void:
 	world.finished.connect(_on_finished)
 	world.pause_requested.connect(_toggle_pause)
 	add_child(world)
+	screen_name = "flight"
+
+
+## Esc or Backspace goes back from every screen (#6; the 2014 v0.9 "Back button in every state"). During a flight the
+## world gets the key first and pauses; on the pause screen it resumes.
+func _unhandled_input(event: InputEvent) -> void:
+	if not (event is InputEventKey and event.pressed and not event.echo):
+		return
+	if not (event.is_action("ui_cancel") or event.keycode == KEY_BACKSPACE):
+		return
+	if pause_layer:
+		_toggle_pause()
+	elif world == null and back_action.is_valid():
+		audio.sfx("click", -8.0)
+		back_action.call()
+	else:
+		return
+	get_viewport().set_input_as_handled()
 
 
 func _notification(what: int) -> void:
@@ -314,6 +338,8 @@ func _on_finished(result: Dictionary) -> void:
 func show_game_over(new_best: bool) -> void:
 	var r := last_result
 	var s := _new_screen("res://original/Menu Images/MainMenu -- V2.png", 0.45)
+	screen_name = "game_over"
+	back_action = show_menu
 	audio.play_music("res://audio/v2_menu.ogg")
 	var panel := PanelContainer.new()
 	panel.position = Vector2(170, 40)
@@ -388,6 +414,8 @@ func _share(button: Button) -> void:
 
 func show_market() -> void:
 	var s := _new_screen("res://original/Menu Images/MainMenu -- V2.png", 0.55)
+	screen_name = "market"
+	back_action = show_menu
 	var panel := PanelContainer.new()
 	panel.position = Vector2(60, 24)
 	panel.custom_minimum_size = Vector2(680, 430)
@@ -442,6 +470,8 @@ func show_market() -> void:
 
 func show_challenges() -> void:
 	var s := _new_screen("res://original/Menu Images/MainMenu -- V2.png", 0.55)
+	screen_name = "challenges"
+	back_action = show_menu
 	var panel := PanelContainer.new()
 	panel.position = Vector2(60, 24)
 	panel.custom_minimum_size = Vector2(680, 430)
@@ -491,6 +521,8 @@ func show_tutorial(then_fly := false) -> void:
 
 func _tutorial_page(page: int, then_fly: bool) -> void:
 	var s := _new_screen("res://original/Menu Images/MainMenu -- V2.png", 0.6)
+	screen_name = "tutorial"
+	back_action = (func(): _tutorial_page(page - 1, then_fly)) if page > 0 else show_menu
 	var pages := [
 		["Fly", "Hold anywhere (or Space) and Hawk climbs. Let go and he glides down. The ground stops him but never hurts him."],
 		["Eat", "Hawk gets hungry as he flies: the stamina bar at the top slowly empties. Catch small birds to fill it up. Every bird also goes into your food bank for the Hawk Market."],
@@ -588,6 +620,8 @@ func _draw_tutorial_art(ci: Control, page: int, t: float) -> void:
 
 func show_credits() -> void:
 	var s := _new_screen("res://original/Menu Images/MainMenu -- V2.png", 0.6)
+	screen_name = "credits"
+	back_action = show_menu
 	var panel := PanelContainer.new()
 	panel.position = Vector2(90, 30)
 	panel.custom_minimum_size = Vector2(620, 0)
@@ -618,6 +652,7 @@ func show_credits() -> void:
 
 
 func _confirm_reset(row: HBoxContainer) -> void:
+	back_action = show_credits  # Esc means "Keep"
 	for c in row.get_children():
 		c.queue_free()
 	row.add_child(_label("Erase best scores, food, upgrades and challenges?", 15, bold_font))
