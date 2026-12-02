@@ -29,6 +29,11 @@ var back_action := Callable()
 func _ready() -> void:
 	_fill(self)
 	process_mode = Node.PROCESS_MODE_ALWAYS
+	# Fira Sans and Archivo Black have no ● ○ ✓ (the market's level dots, finished challenges). On a desktop the
+	# system fills them in, but a browser has no system fonts for Godot, so they showed as boxes. DejaVu Sans Mono has them.
+	var symbols: Font = preload("res://fonts/DejaVuSansMono-Bold.ttf")
+	for f in [title_font, body_font, bold_font]:
+		f.fallbacks = [symbols]
 	theme = _make_theme()
 	audio = AudioScript.new()
 	audio.process_mode = Node.PROCESS_MODE_ALWAYS
