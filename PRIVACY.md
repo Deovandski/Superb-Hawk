@@ -18,7 +18,7 @@ The website is also offered in other languages. Those versions were translated a
 
 **v2** saves your progress in this browser only (Godot's `user://` folder, which the browser keeps in IndexedDB), in one file, `superb_hawk_v2.json`, with:
 - your best score and best distance, and how many flights you've flown;
-- the food in your food bank, and the Hawk Market upgrades you've bought;
+- the food in your food bank, the Hawk Market upgrades you've bought, and any power-ups you've bought for your next flight;
 - which challenges you've finished, and the kinds of obstacles you've flown into (for the "every kind of obstacle" challenge);
 - your music and sound switches, and whether you've seen the tutorial.
 

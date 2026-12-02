@@ -42,6 +42,8 @@ var cause := ""
 var killer := ""  ## what took the last stamina bar (an obstacle kind), for the Game Over screen
 ## Test runs only: nothing hurts Hawk.
 var test_invulnerable := false
+## Power-ups bought in the Hawk Market for this flight (#4). They start with the flight.
+var start_powerups: Array = []
 ## Tests only: fly in this one scenario the whole time ("" = the 2014 rule).
 var test_biome := ""
 ## Obstacles sent so far (the boss and its dashes aren't counted). For tests and the city check (#5).
@@ -121,6 +123,8 @@ func _ready() -> void:
 		audio.sfx("startup")
 		audio.play_music(Data.BIOMES[first].music)
 	_banner(Data.BIOMES[first].name)
+	for i in start_powerups.size():
+		_power(start_powerups[i], Vector2(0, -50 - 28 * i))
 
 
 func _tex(path: String) -> Texture2D:
@@ -693,7 +697,7 @@ func _eat(e: Dictionary) -> void:
 		audio.sfx("munch")
 
 
-func _power(kind: String) -> void:
+func _power(kind: String, popup_offset := Vector2(0, -50)) -> void:
 	var d: Dictionary = Data.POWERUPS[kind]
 	match kind:
 		"helmet":
@@ -703,7 +707,7 @@ func _power(kind: String) -> void:
 			stamina = minf(float(max_stamina), stamina + 1.0)
 		_:
 			effects[kind] = d.seconds * lasting
-	_popup(d.name, _hawk_center() + Vector2(0, -50), d.color.lightened(0.4))
+	_popup(d.name, _hawk_center() + popup_offset, d.color.lightened(0.4))
 	if audio:
 		audio.sfx("pickup")
 

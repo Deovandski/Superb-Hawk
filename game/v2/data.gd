@@ -97,6 +97,10 @@ const UPGRADES := {
 	"helmet_start": {"name": "Hard Head", "desc": "Start every flight wearing a helmet.", "costs": [150]},
 }
 
+## Power-ups sold in the Hawk Market for the next flight (#4; the 2014 design: "a Hawk Market where the player buys
+## power-ups"). Bought before a flight, they start when it starts and are used up. Prices in food are new tuning.
+const POWERUP_PRICES := {"helmet": 12, "stamina_up": 18, "slow": 20, "rocket": 25, "hunt": 25, "invincible": 30, "strike_team": 30}
+
 ## Challenges (2014 design, "Player Rewards"): "Fly X amount of distance in 1 game", "Eat X amount of Birds",
 ## "Fly for 30 seconds without eating a single bird", "Die at X distance", "Fly into every single obstacle once",
 ## "Collect every type of food once". Numbered ones have tiers; each tier pays food and adds to the flight's score.

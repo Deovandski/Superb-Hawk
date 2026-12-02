@@ -227,6 +227,11 @@ func show_menu() -> void:
 	var stats := _label("Best %d  ·  %d m  ·  Food %d" % [Save.data.best_score, Save.data.best_distance, Save.data.food], 16, bold_font)
 	stats.position = Vector2(14, 440)
 	s.add_child(stats)
+	if not Save.data.next_flight.is_empty():
+		var names: Array = Save.data.next_flight.map(func(k): return Data.POWERUPS[k].name)
+		var ready := _label("Next flight: " + ", ".join(names), 15, bold_font, Color("ffe066"))
+		ready.position = Vector2(14, 414)
+		s.add_child(ready)
 	var v1 := _label("v2 · 2026", 13, body_font, Color(1, 1, 1, 0.7))
 	v1.position = Vector2(690, 14)
 	s.add_child(v1)
@@ -245,6 +250,11 @@ func start_flight() -> void:
 	world.title_font = title_font
 	world.body_font = body_font
 	world.process_mode = Node.PROCESS_MODE_PAUSABLE
+	# Power-ups bought for this flight start with it and are used up (#4).
+	world.start_powerups = Save.data.next_flight.duplicate()
+	if not Save.data.next_flight.is_empty():
+		Save.data.next_flight = []
+		Save.save()
 	world.finished.connect(_on_finished)
 	world.pause_requested.connect(_toggle_pause)
 	add_child(world)
@@ -412,24 +422,48 @@ func _share(button: Button) -> void:
 
 # ================================================================ market
 
-func show_market() -> void:
+## The Hawk Market has two parts: upgrades that last for every flight, and power-ups for the next flight only (#4).
+func show_market(part := "upgrades") -> void:
 	var s := _new_screen("res://original/Menu Images/MainMenu -- V2.png", 0.55)
 	screen_name = "market"
 	back_action = show_menu
 	var panel := PanelContainer.new()
-	panel.position = Vector2(60, 24)
-	panel.custom_minimum_size = Vector2(680, 430)
+	panel.position = Vector2(60, 18)
+	panel.custom_minimum_size = Vector2(680, 444)
 	s.add_child(panel)
 	var box := VBoxContainer.new()
-	box.add_theme_constant_override("separation", 8)
+	box.add_theme_constant_override("separation", 6)
 	panel.add_child(box)
 	var head := HBoxContainer.new()
+	head.add_theme_constant_override("separation", 10)
 	box.add_child(head)
 	head.add_child(_label("Hawk Market", 28, title_font, Color("fff9db")))
 	var spacer := Control.new()
 	spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	head.add_child(spacer)
 	head.add_child(_label("Food: %d" % Save.data.food, 22, title_font, Color("fff3bf")))
+	var tabs := HBoxContainer.new()
+	tabs.add_theme_constant_override("separation", 8)
+	box.add_child(tabs)
+	var tab_up := _button("Upgrades", func(): show_market("upgrades"), Vector2(150, 36))
+	var tab_next := _button("For the next flight", func(): show_market("next"), Vector2(200, 36))
+	tab_up.toggle_mode = true
+	tab_next.toggle_mode = true
+	tab_up.button_pressed = part == "upgrades"
+	tab_next.button_pressed = part == "next"
+	(tab_next if part == "upgrades" else tab_up).modulate = Color(1, 1, 1, 0.6)  # the part not showing is dimmed
+	tabs.add_child(tab_up)
+	tabs.add_child(tab_next)
+	if part == "next":
+		_market_next(box)
+	else:
+		_market_upgrades(box)
+	var back := _button("Back", show_menu, Vector2(120, 40))
+	box.add_child(back)
+	(tab_next if part == "next" else tab_up).grab_focus()
+
+
+func _market_upgrades(box: VBoxContainer) -> void:
 	box.add_child(_label("Spend the food Hawk catches on upgrades that last for every flight.", 15, body_font, Color(1, 1, 1, 0.8)))
 	for id in Data.UPGRADES:
 		var u: Dictionary = Data.UPGRADES[id]
@@ -461,9 +495,51 @@ func show_market() -> void:
 					show_market(), Vector2(150, 40))
 			b.disabled = int(Save.data.food) < cost
 		row.add_child(b)
-	var back := _button("Back", show_menu, Vector2(120, 40))
-	box.add_child(back)
-	back.grab_focus()
+
+
+func _market_next(box: VBoxContainer) -> void:
+	box.add_child(_label("Power-ups that start with your next flight, then they're used up. One of each.", 15, body_font, Color(1, 1, 1, 0.8)))
+	for id in Data.POWERUP_PRICES:
+		var d: Dictionary = Data.POWERUPS[id]
+		var row := HBoxContainer.new()
+		row.add_theme_constant_override("separation", 12)
+		box.add_child(row)
+		var badge := Control.new()
+		badge.custom_minimum_size = Vector2(30, 30)
+		badge.draw.connect(func(): badge.draw_circle(Vector2(15, 15), 12.0, d.color))
+		row.add_child(badge)
+		var l := _label("%s: %s" % [d.name, d.desc], 15, body_font)
+		l.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		row.add_child(l)
+		var b := _button("", func(): _buy_powerup(id), Vector2(150, 34))
+		var reason := _cant_buy_powerup(id)
+		b.text = "Ready" if reason == "ready" else ("Have it" if reason == "have" else "Buy: %d food" % Data.POWERUP_PRICES[id])
+		b.disabled = reason != ""
+		if reason == "have":
+			b.tooltip_text = "Hard Head already starts every flight with a helmet."
+		row.add_child(b)
+
+
+## Why a power-up can't be bought for the next flight: "ready" (already bought), "have" (the Hard Head upgrade gives a
+## helmet anyway), "food" (not enough food), or "" when it can.
+func _cant_buy_powerup(id: String) -> String:
+	if Save.data.next_flight.has(id):
+		return "ready"
+	if id == "helmet" and Save.level("helmet_start") > 0:
+		return "have"
+	if int(Save.data.food) < int(Data.POWERUP_PRICES[id]):
+		return "food"
+	return ""
+
+
+func _buy_powerup(id: String) -> void:
+	if _cant_buy_powerup(id) != "":
+		return
+	Save.data.food = int(Save.data.food) - int(Data.POWERUP_PRICES[id])
+	Save.data.next_flight.append(id)
+	Save.save()
+	audio.sfx("pickup")
+	show_market("next")
 
 
 # ================================================================ challenges

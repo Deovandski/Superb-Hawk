@@ -20,6 +20,7 @@ func defaults() -> Dictionary:
 		"food": 0,
 		"flights": 0,
 		"upgrades": {},  # id -> level bought
+		"next_flight": [],  # power-ups bought for the next flight (#4), used up when it starts
 		"challenges": {},  # id -> tiers done
 		"obstacles_hit": [],  # kinds flown into, for "every kind of obstacle"
 		"music": true,

@@ -105,8 +105,26 @@ func _ready() -> void:
 	check(main.screen_name == "menu", "Esc from the first tutorial page goes to the menu")
 	await _press(KEY_ESCAPE)
 	check(main.screen_name == "menu", "Esc on the menu stays there")
+	# 5. Power-ups bought for the next flight (#4): paid for, waiting, started with the flight, then used up.
+	Save.data.food = 60
+	main.show_market("next")
+	check(main.screen_name == "market", "the market's next-flight part opens")
+	main._buy_powerup("rocket")
+	main._buy_powerup("rocket")
+	main._buy_powerup("stamina_up")
+	main._buy_powerup("invincible")  # 60 - 25 - 18 = 17 left, not enough
+	check(int(Save.data.food) == 17, "food pays for a rocket and more stamina, once each (food left %d)" % Save.data.food)
+	check(Save.data.next_flight == ["rocket", "stamina_up"], "they wait for the next flight (%s)" % [Save.data.next_flight])
+	Save.data.upgrades["helmet_start"] = 1
+	check(main._cant_buy_powerup("helmet") == "have", "no helmet for sale with Hard Head")
+	Save.data.upgrades.erase("helmet_start")
 	Save.data.seen_tutorial = true
 	main.start_flight()
+	check(main.world.effects.has("rocket"), "the bought rocket starts with the flight")
+	check(main.world.max_stamina == 6, "the bought stamina bar is there (%d)" % main.world.max_stamina)
+	check(Save.data.next_flight.is_empty(), "and they're used up")
+	main.start_flight()
+	check(not main.world.effects.has("rocket"), "the flight after has none")
 	main._toggle_pause()
 	check(main.pause_layer != null, "a flight can pause")
 	await _press(KEY_ESCAPE)
