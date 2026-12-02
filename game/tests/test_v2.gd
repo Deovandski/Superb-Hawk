@@ -47,7 +47,25 @@ func _ready() -> void:
 	check(w.eaten > 20, "the autopilot eats (%d)" % w.eaten)
 	w.queue_free()
 
-	# 2. A flight with nobody holding: Hawk glides to the ground, gets hit and hungry, and the flight ends.
+	# 2. The city sends more obstacles than the forest (#5): the same flight, once in each, nothing can hurt Hawk.
+	var per_100m := {}
+	for biome in ["forest", "city"]:
+		var wb = WorldScript.new()
+		wb.title_font = font
+		wb.body_font = font
+		wb.autopilot = true
+		wb.test_invulnerable = true
+		wb.test_biome = biome
+		add_child(wb)
+		wb.rng.seed = 313
+		for frame in 60 * 240:
+			wb._process(1.0 / 60.0)
+		per_100m[biome] = wb.obstacles_spawned / (wb.distance / 1000.0)
+		check(wb.hawk_biome == biome, "a %s-only test flight stays in the %s (%s)" % [biome, biome, wb.hawk_biome])
+		wb.queue_free()
+	check(per_100m.city > per_100m.forest * 1.15, "the city sends more obstacles per 100 m than the forest (%.2f vs %.2f)" % [per_100m.city, per_100m.forest])
+
+	# 3. A flight with nobody holding: Hawk glides to the ground, gets hit and hungry, and the flight ends.
 	var w2 = WorldScript.new()
 	w2.title_font = font
 	w2.body_font = font
@@ -61,6 +79,6 @@ func _ready() -> void:
 	check(not result.is_empty(), "a flight ends")
 	for key in ["score", "distance", "food", "eaten", "cause", "killer", "challenges", "kinds_hit"]:
 		check(result.has(key), "the result has %s" % key)
-	print("v2: ten minutes = %d m, biomes %s, %d kinds; the normal flight: %s" % [meters, biomes.keys(), kinds.size(), result])
+	print("v2: ten minutes = %d m, biomes %s, %d kinds; obstacles per 100 m %s; the normal flight: %s" % [meters, biomes.keys(), kinds.size(), per_100m, result])
 	print("v2 tests: ", "OK" if failures == 0 else "%d FAILED" % failures)
 	get_tree().quit(1 if failures else 0)

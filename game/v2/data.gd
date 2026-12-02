@@ -4,13 +4,15 @@ extends RefCounted
 ## says otherwise; the numbers (speeds, costs, targets) are new tuning.
 
 ## Scenarios. The 2014 backgrounds are used as they were.
+## busy: how many more obstacles the scenario sends (the gap between them is divided by it). The 2014 design:
+## "Harder scenarios (the city) bring more obstacles" (#5). The numbers are new tuning.
 const BIOMES := {
 	"forest": {"name": "Forest", "bg": "res://original/Backgrounds/FlorestBackground - V2.png", "music": "res://audio/v2_forest.ogg",
-		"sky": Color("9dd9ea")},
+		"sky": Color("9dd9ea"), "busy": 1.0},
 	"desert": {"name": "Desert", "bg": "res://original/Backgrounds/DesertBackground - V2.png", "music": "res://audio/v2_desert.ogg",
-		"sky": Color("b9e2ea")},
+		"sky": Color("b9e2ea"), "busy": 1.1},
 	"city": {"name": "City", "bg": "res://original/Backgrounds/CityBackground - V2.png", "music": "res://audio/v2_city.ogg",
-		"sky": Color("a9cfe0")},
+		"sky": Color("a9cfe0"), "busy": 1.3},
 }
 const BIOME_ORDER := ["forest", "desert", "city"]
 

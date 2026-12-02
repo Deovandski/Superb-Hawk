@@ -42,6 +42,10 @@ var cause := ""
 var killer := ""  ## what took the last stamina bar (an obstacle kind), for the Game Over screen
 ## Test runs only: nothing hurts Hawk.
 var test_invulnerable := false
+## Tests only: fly in this one scenario the whole time ("" = the 2014 rule).
+var test_biome := ""
+## Obstacles sent so far (the boss and its dashes aren't counted). For tests and the city check (#5).
+var obstacles_spawned := 0
 var challenges_done: Array[String] = []
 var bonus_score := 0
 var shake := 0.0
@@ -94,7 +98,9 @@ func _ready() -> void:
 	stamina = max_stamina
 	lasting = 1.0 + 0.2 * Save.level("lasting")
 	helmet = Save.level("helmet_start") > 0
-	tiles = [{"biome": "forest", "x": 0.0}, {"biome": "forest", "x": 800.0}]
+	var first := test_biome if test_biome != "" else "forest"
+	tiles = [{"biome": first, "x": 0.0}, {"biome": first, "x": 800.0}]
+	hawk_biome = first
 	biome_left = [2, 4, 6][rng.randi_range(0, 2)]
 	for i in 7:
 		clouds.append({"x": rng.randf_range(0, 900), "y": rng.randf_range(20, 170), "s": rng.randf_range(0.6, 1.3), "p": rng.randf_range(0.08, 0.2)})
@@ -113,8 +119,8 @@ func _ready() -> void:
 	add_child(bg_layer)
 	if audio:
 		audio.sfx("startup")
-		audio.play_music(Data.BIOMES.forest.music)
-	_banner("Forest")
+		audio.play_music(Data.BIOMES[first].music)
+	_banner(Data.BIOMES[first].name)
 
 
 func _tex(path: String) -> Texture2D:
@@ -295,6 +301,8 @@ func _scroll_tiles(move: float) -> void:
 
 ## The 2014 rule: a scenario repeats 2, 4 or 6 times, then one of the other two follows at random.
 func _next_biome() -> String:
+	if test_biome != "":
+		return test_biome
 	if biome_left <= 0:
 		var others: Array = Data.BIOME_ORDER.filter(func(b): return b != biome_run)
 		biome_run = others[rng.randi_range(0, others.size() - 1)]
@@ -324,6 +332,7 @@ func _spawn(move: float) -> void:
 
 	if next_obstacle <= 0:
 		var gap := lerpf(560.0, 250.0, difficulty) * (1.0 - 0.25 * skill) * rng.randf_range(0.8, 1.3)
+		gap /= float(Data.BIOMES[spawn_biome].busy)  # the city sends more (#5)
 		if boss != null:
 			gap *= 2.5
 		next_obstacle = gap
@@ -385,6 +394,7 @@ func _spawn_obstacle(kind: String) -> void:
 	if kind == "wind":
 		e.up = rng.randf() < 0.5
 		e.y = rng.randf_range(40.0, 260.0)
+	obstacles_spawned += 1
 	entities.append(e)
 	if audio and d.get("sound", "") == "screech":
 		audio.sfx("screech", -6.0)
