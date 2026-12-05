@@ -91,6 +91,10 @@
   "en": "After any hit or meal, nothing else counts for about 3.6 seconds, not even food.",
   "t": "หลังจากชนหรือกินอะไร ราว 3.6 วินาทีจะไม่นับอะไรเลย แม้แต่อาหาร"
  },
+ "a2b85cd6dd66": {
+  "en": "<strong>A banner on the main menu:</strong> \"Experimental stuff!\", the same as v2's. It wasn't there in 2014, and it takes no clicks.",
+  "t": "<strong>แบนเนอร์ที่เมนูหลัก:</strong> \"Experimental stuff!\" แบบเดียวกับใน v2 ปี 2014 ไม่มี และกดไม่ได้"
+ },
  "bf817349b777": {
   "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a>, next to the 2014 original in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a>. More about the original: <a href=\"/Superb-Hawk/original/\">the 2014 original</a>.",
   "t": "โค้ดอยู่ใน <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a> ข้างต้นฉบับปี 2014 ใน <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a> อ่านเพิ่มเติมเกี่ยวกับต้นฉบับ: <a href=\"/Superb-Hawk/original/\">ต้นฉบับปี 2014</a>"

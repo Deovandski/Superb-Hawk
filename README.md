@@ -1,5 +1,8 @@
 # Superb Hawk
 
+> [!WARNING]
+> **Experimental stuff!** Deo is archiving his game dev learning in public: humble, failure-driven, and kept for good.
+
 *Hawk! Hawk! Superb Hawk.* A young hawk leaves the nest and has to eat or starve: hold to fly up, let go to glide, catch the small birds and dodge everything else.
 
 **Play it in your browser:** https://deovandski.github.io/Superb-Hawk/

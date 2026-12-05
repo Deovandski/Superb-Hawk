@@ -10,6 +10,7 @@ One Godot project with both versions of Superb Hawk:
 | [audio/](audio) | Music and sounds, all made by [tools/game/make_audio.py](../tools/game/make_audio.py). See [audio/README.md](audio/README.md). |
 | [fonts/](fonts) | Free fonts, with their licenses. See [fonts/README.md](fonts/README.md). |
 | [tests/](tests) | Headless tests (run in CI) and `shots.tscn`, which plays a script of taps and saves screenshots. Not exported. |
+| `experimental_banner.gd` | The "Experimental stuff!" banner on both main menus (#7). Deo's words, one copy for both games (the top of the repo's README repeats them). In v1 it's a port extra, like the Back key. |
 | `boot.gd` | Picks the version: `game.html?v=1` or `?v=2` on the web, `-- --v=1` / `-- --v=2` on a desktop, else a small chooser. |
 
 ## Run, test, export

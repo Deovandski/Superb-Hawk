@@ -91,6 +91,10 @@
   "en": "After any hit or meal, nothing else counts for about 3.6 seconds, not even food.",
   "t": "부딪히거나 먹은 뒤 약 3.6초 동안은 먹이를 포함해 아무것도 인정되지 않습니다."
  },
+ "a2b85cd6dd66": {
+  "en": "<strong>A banner on the main menu:</strong> \"Experimental stuff!\", the same as v2's. It wasn't there in 2014, and it takes no clicks.",
+  "t": "<strong>메인 메뉴의 배너:</strong> \"Experimental stuff!\", v2와 같은 것입니다. 2014년에는 없었고, 클릭을 받지 않습니다."
+ },
  "bf817349b777": {
   "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a>, next to the 2014 original in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a>. More about the original: <a href=\"/Superb-Hawk/original/\">the 2014 original</a>.",
   "t": "코드는 <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a>에 있고, 그 옆 <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a>에 2014년 원작이 있습니다. 원작에 대해 더 알아보기: <a href=\"/Superb-Hawk/original/\">2014년 원작</a>."

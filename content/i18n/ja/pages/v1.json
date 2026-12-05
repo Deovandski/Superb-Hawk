@@ -91,6 +91,10 @@
   "en": "After any hit or meal, nothing else counts for about 3.6 seconds, not even food.",
   "t": "ぶつかったり食べたりしたあと約3.6秒は、食べ物も含めて何も数えられません。"
  },
+ "a2b85cd6dd66": {
+  "en": "<strong>A banner on the main menu:</strong> \"Experimental stuff!\", the same as v2's. It wasn't there in 2014, and it takes no clicks.",
+  "t": "<strong>メインメニューのバナー：</strong>\"Experimental stuff!\"。v2 と同じものです。2014 年にはなく、クリックも受け付けません。"
+ },
  "bf817349b777": {
   "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a>, next to the 2014 original in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a>. More about the original: <a href=\"/Superb-Hawk/original/\">the 2014 original</a>.",
   "t": "コードは <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a> にあり、2014年のオリジナルは <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a> にあります。オリジナルについてもっと知るには：<a href=\"/Superb-Hawk/original/\">2014年のオリジナル</a>。"

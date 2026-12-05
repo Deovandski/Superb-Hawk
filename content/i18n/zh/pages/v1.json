@@ -91,6 +91,10 @@
   "en": "After any hit or meal, nothing else counts for about 3.6 seconds, not even food.",
   "t": "每次撞到东西或吃到东西后，大约 3.6 秒内什么都不算，连食物也不算。"
  },
+ "a2b85cd6dd66": {
+  "en": "<strong>A banner on the main menu:</strong> \"Experimental stuff!\", the same as v2's. It wasn't there in 2014, and it takes no clicks.",
+  "t": "<strong>主菜单上的横幅：</strong>\"Experimental stuff!\"，和 v2 的一样。2014 年没有它，它也不接收点击。"
+ },
  "bf817349b777": {
   "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a>, next to the 2014 original in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a>. More about the original: <a href=\"/Superb-Hawk/original/\">the 2014 original</a>.",
   "t": "代码在 <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a>，旁边就是 <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a> 里的 2014 年原版。了解更多原版信息：<a href=\"/Superb-Hawk/original/\">2014 年原版</a>。"

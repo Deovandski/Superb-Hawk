@@ -2,6 +2,7 @@ extends Control
 ## Superb Hawk v2: menus around the flight. The main menu keeps the 2014 picture and buttons; behind them now are the
 ## things the 2014 design planned: Challenges, Credits, the Hawk Market, music and sound switches, and sharing a score.
 
+const ExperimentalBanner := preload("res://experimental_banner.gd")
 const Data := preload("res://v2/data.gd")
 const Art := preload("res://v2/art.gd")
 const WorldScript := preload("res://v2/world.gd")
@@ -199,6 +200,14 @@ func show_menu() -> void:
 	phrase.size = Vector2(800, 24)
 	phrase.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	s.add_child(phrase)
+	# "Experimental stuff!" (#7), between the title and the buttons; it takes no clicks.
+	var banner := Control.new()
+	banner.position = Vector2(110, 98)
+	banner.size = Vector2(580, 46)
+	banner.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	banner.tooltip_text = ExperimentalBanner.TITLE + " " + ExperimentalBanner.LINE
+	banner.draw.connect(func(): ExperimentalBanner.draw(banner, Rect2(Vector2.ZERO, banner.size)))
+	s.add_child(banner)
 	var mi := "res://original/Menu Images/"
 	var credits := _picture_button(mi + "CreditButton.png", Vector2(150, 150), "Credits", show_credits)
 	var challenges := _picture_button(mi + "ChallengesButton.png", Vector2(425, 150), "Challenges", show_challenges)

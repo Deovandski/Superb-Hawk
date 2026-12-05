@@ -91,6 +91,10 @@
   "en": "After any hit or meal, nothing else counts for about 3.6 seconds, not even food.",
   "t": "Nach jedem Treffer und jeder Mahlzeit zählt etwa 3,6 Sekunden lang nichts mehr, nicht einmal Futter."
  },
+ "a2b85cd6dd66": {
+  "en": "<strong>A banner on the main menu:</strong> \"Experimental stuff!\", the same as v2's. It wasn't there in 2014, and it takes no clicks.",
+  "t": "<strong>Ein Banner im Hauptmenü:</strong> \"Experimental stuff!\", dasselbe wie in v2. 2014 gab es das nicht, und es nimmt keine Klicks an."
+ },
  "bf817349b777": {
   "en": "The code is in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a>, next to the 2014 original in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a>. More about the original: <a href=\"/Superb-Hawk/original/\">the 2014 original</a>.",
   "t": "Der Code liegt in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/game/v1\">game/v1</a>, neben dem Original von 2014 in <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\">legacy</a>. Mehr über das Original: <a href=\"/Superb-Hawk/original/\">das Original von 2014</a>."

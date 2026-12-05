@@ -14,6 +14,10 @@ extends Node2D
 
 const Statics := preload("res://v1/statics.gd")
 const CButton := preload("res://v1/c_button.gd")
+const ExperimentalBanner := preload("res://experimental_banner.gd")  ## port extra (#7), not in 2014
+## Port extra (#7): the "Experimental stuff!" banner on the main menu, between the top and the buttons (which start at
+## y = 150). Not in the 2014 game; it draws on top and takes no clicks, so the 2014 menu works exactly as before.
+const BANNER_RECT := Rect2(110, 90, 580, 50)
 const SpriteManagerScript := preload("res://v1/sprite_manager.gd")
 const BackgroundManagerScript := preload("res://v1/background_manager.gd")
 const HUDManagerScript := preload("res://v1/hud_manager.gd")
@@ -244,6 +248,7 @@ func _draw() -> void:
 			_draw_button(sound_mute_off if not mute_sound else sound_mute_on)
 			for b in [btn_play, btn_challenges, btn_credits, btn_tutorial]:
 				_draw_button(b)
+			ExperimentalBanner.draw(self, BANNER_RECT)  # port extra (#7)
 		GameState.PLAYING:
 			draw_rect(Rect2(Vector2.ZERO, VIEWPORT), Color.BLACK)
 			_draw_backgrounds()

@@ -85,6 +85,9 @@ func _ready() -> void:
 	var main = load("res://v2/main.tscn").instantiate()
 	add_child(main)
 	await get_tree().process_frame
+	var banners: Array = main.find_children("*", "Control", true, false).filter(func(c): return c.tooltip_text.begins_with("Experimental stuff!"))
+	check(banners.size() == 1 and banners[0].mouse_filter == Control.MOUSE_FILTER_IGNORE and banners[0].get_rect().end.y <= 150.0,
+		"the menu has the Experimental stuff! banner (#7), above the buttons, taking no clicks")
 	var lands := {}
 	for start in ["market", "challenges", "credits", "game_over"]:
 		match start:

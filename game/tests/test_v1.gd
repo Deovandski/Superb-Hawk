@@ -56,5 +56,9 @@ func _init() -> void:
 	check(sm.current_difficulty == 9, "difficulty reaches 9 (got %d)" % sm.current_difficulty)
 	check(games > 0, "at least one game ended")
 	print("v1: %d ticks, %d games over, biomes %s, difficulty %d" % [20000, games, seen_biomes.keys(), sm.current_difficulty])
+	# Port extra (#7): the "Experimental stuff!" banner sits above the menu buttons (the top row starts at y = 150).
+	var banner: Rect2 = load("res://v1/game1.gd").BANNER_RECT
+	check(banner.end.y <= 150.0 and banner.position.y >= 60.0, "the menu banner stays clear of the buttons and the mute button (%s)" % banner)
+
 	print("v1 tests: ", "OK" if failures == 0 else "%d FAILED" % failures)
 	quit(1 if failures else 0)
