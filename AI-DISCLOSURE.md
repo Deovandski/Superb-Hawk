@@ -22,7 +22,7 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 
 | Path | Where it comes from | What the AI did |
 |---|---|---|
-| [legacy/](legacy) | The 2014 v0.9, by The C Team. | Picked the files to keep, removed the team members' names from the source headers (the only change), and wrote [legacy/README.md](legacy/README.md) and [legacy/docs/ORIGINAL-DESIGN.md](legacy/docs/ORIGINAL-DESIGN.md) (a summary of the 2014 design document and change log). |
+| [legacy/](legacy) | The 2014 v0.9, by The C Team. | Picked the files to keep, removed the team members' names from the source headers, and removed location (GPS) data from the metadata of one photo, `MainMenu.JPG`, without touching the picture (the only two changes), and wrote [legacy/README.md](legacy/README.md) and [legacy/docs/ORIGINAL-DESIGN.md](legacy/docs/ORIGINAL-DESIGN.md) (a summary of the 2014 design document and change log). |
 | [game/v1/](game/v1) | The 2014 C# code in legacy/. | **Ported by the AI** to GDScript, class by class, keeping the numbers and the order of steps. |
 | [game/v2/](game/v2) | The 2014 design document's lists (obstacles, power-ups, market, challenges, boss, sounds). | **Designed and written by the AI**, including the tuning (speeds, costs, targets) the 2014 document left open, and the art drawn in code (`art.gd`). |
 | [game/original/](game/original) | Copies of the 2014 pictures. | Copied unchanged. |
