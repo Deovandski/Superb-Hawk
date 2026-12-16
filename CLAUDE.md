@@ -1,7 +1,7 @@
 # Superb Hawk
 
 Superb Hawk is Deovandski's 2014 college game (CSCI 313, North Dakota State University, made with XNA for Windows Phone), brought back in Godot and played on the website. Three parts, each with its own rule:
-- **`legacy/`** is the 2014 v0.9 as handed in. Never change it. The one change ever made: the team members' names were removed from source headers, at the owner's request. Never add people's names (other than Deovandski) or documents about them anywhere in the repo. The two 2014 songs are licensed and must not be committed (the license forbids sharing the files).
+- **`legacy/`** is the 2014 v0.9 as handed in. Never change it. Two changes have been made, both at the owner's request: the team members' names were removed from source headers, and location (GPS) data was removed from the metadata of one photo, `MainMenu.JPG` (the picture itself is unchanged). Never add people's names (other than Deovandski) or documents about them anywhere in the repo. The two 2014 songs are licensed and must not be committed (the license forbids sharing the files).
 - **`game/v1/`** is v0.9 ported to Godot *as it was*: same numbers, same order of steps, quirks included (each is noted in a comment). Don't "fix" v1; improvements go in v2.
 - **`game/v2/`** is the full game the 2014 design document asked for ([legacy/docs/ORIGINAL-DESIGN.md](legacy/docs/ORIGINAL-DESIGN.md)). New features should trace back to that list.
 
