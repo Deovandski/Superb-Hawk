@@ -11,9 +11,17 @@
   "en": "In the repository",
   "t": "Dalam repositori"
  },
+ "12e72ff98e68": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.4:</strong> the first alpha, built from the prototypes.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.4:</strong> alfa pertama, dibina daripada prototaip."
+ },
  "1370ce442da7": {
   "en": "The CSCI 313 Game Project banner from the first status report",
   "t": "Sepanduk CSCI 313 Game Project daripada laporan status pertama"
+ },
+ "146f7ab0adf0": {
+  "en": "<a href=\"/Superb-Hawk/\" data-astro-cid-umcrrkwt=\"\">Home</a> › The 2014 original",
+  "t": "<a href=\"/Superb-Hawk/\" data-astro-cid-umcrrkwt=\"\">Laman utama</a> › Versi asal 2014"
  },
  "1803cea9c27b": {
   "en": "The 2014 original",
@@ -23,9 +31,9 @@
   "en": "v0.9 in pictures",
   "t": "v0.9 dalam gambar"
  },
- "35e59166082e": {
-  "en": "<a href=\"/Superb-Hawk/\" data-astro-cid-umcrrkwt=\"\">Home</a> › The 2014 original",
-  "t": "<a href=\"/Superb-Hawk/\" data-astro-cid-umcrrkwt=\"\">Laman utama</a> › Versi asal 2014"
+ "34a2b49db7b4": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.1 to v0.3:</strong> prototypes, including \"Superb Owl\" with a scrolling background.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.1 hingga v0.3:</strong> prototaip, termasuk \"Superb Owl\" dengan latar yang menatal."
  },
  "42236ba4759d": {
   "en": "The 2014 tutorial screen: Movement, Goal, Collect and Obstacles",
@@ -35,14 +43,6 @@
   "en": "The design document's pitch: \"Superb Hawk is an infinite running platform where the player controls the height of the main character Hawk while it flies around eating birds and avoiding obstacles.\" Its catch phrase: \"Hawk! Hawk! Superb Hawk.\" It named Flappy Bird and Jetpack Joyride as inspirations.",
   "t": "Pengenalan dalam dokumen reka bentuk: \"Superb Hawk ialah permainan platform larian tanpa henti, di mana pemain mengawal ketinggian watak utama, Hawk, ketika ia terbang sambil memakan burung dan mengelak halangan.\" Slogannya: \"Hawk! Hawk! Superb Hawk.\" Dokumen itu menyebut Flappy Bird dan Jetpack Joyride sebagai inspirasi."
  },
- "6bde4e7596de": {
-  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.1 to v0.3:</strong> prototypes, including \"Superb Owl\" with a scrolling background.",
-  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.1 hingga v0.3:</strong> prototaip, termasuk \"Superb Owl\" dengan latar yang menatal."
- },
- "6d06164eb909": {
-  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.4:</strong> the first alpha, built from the prototypes.",
-  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.4:</strong> alfa pertama, dibina daripada prototaip."
- },
  "71be7db4b0bd": {
   "en": "The city in v0.9, with its street lamps",
   "t": "Bandar dalam v0.9, dengan lampu-lampu jalannya"
@@ -51,21 +51,29 @@
   "en": "Four iterations, from 19 February to 2 May 2014. The change log in the final report, in short:",
   "t": "Empat lelaran, dari 19 Februari hingga 2 Mei 2014. Log perubahan dalam laporan akhir, secara ringkas:"
  },
- "80ccc65640ea": {
-  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.7:</strong> several backgrounds, obstacle type numbers, the stamina bar, collision detection, a new score system.",
-  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.7:</strong> beberapa latar, nombor jenis halangan, bar stamina, pengesanan perlanggaran, sistem skor baharu."
- },
- "8e8f754d0dc6": {
+ "8d7e0e7910ca": {
   "en": "The <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\" data-astro-cid-umcrrkwt=\"\">legacy folder</a> keeps v0.9 as it was handed in: both Visual Studio solutions, the C# source, every sprite and background, the poster and a summary of the design document. Left out: the team members' names (at the owner's request), the licensed music (its license doesn't allow sharing the files), build output, older zipped versions and videos. Details are in its <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/legacy/README.md\" data-astro-cid-umcrrkwt=\"\">README</a>.",
   "t": "<a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\" data-astro-cid-umcrrkwt=\"\">Folder legacy</a> menyimpan v0.9 seperti yang dihantar: kedua-dua penyelesaian Visual Studio, kod sumber C#, setiap sprite dan latar, poster dan ringkasan dokumen reka bentuk. Yang tidak dimasukkan: nama ahli pasukan (atas permintaan pemilik), muzik berlesen (lesennya tidak membenarkan fail dikongsi), hasil binaan, versi zip lama dan video. Butirannya ada dalam <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/legacy/README.md\" data-astro-cid-umcrrkwt=\"\">README</a>nya."
  },
- "9fbfe165f969": {
-  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.5:</strong> resources organised, an input counter, in-game debug text, the first background manager.",
-  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.5:</strong> sumber disusun, pembilang input, teks nyahpepijat dalam permainan, pengurus latar pertama."
+ "90fc33c54774": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.6:</strong> the menu with pictures and buttons, random enemies, the score counter, new backgrounds.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.6:</strong> menu dengan gambar dan butang, musuh rawak, pembilang skor, latar baharu."
+ },
+ "9a716758d29b": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.7:</strong> several backgrounds, obstacle type numbers, the stamina bar, collision detection, a new score system.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.7:</strong> beberapa latar, nombor jenis halangan, bar stamina, pengesanan perlanggaran, sistem skor baharu."
+ },
+ "ae785ede10b2": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.8:</strong> the game over state, obstacles by scenario, better background picking.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.8:</strong> keadaan tamat permainan, halangan mengikut senario, pemilihan latar yang lebih baik."
  },
  "b1797dfc9d30": {
   "en": "The in-game tutorial, April 2014.",
   "t": "Tutorial dalam permainan, April 2014."
+ },
+ "c1dcebaae090": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.9:</strong> the finished Game Over screen, the Back button everywhere, the difficulty factor, all three small birds.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.9:</strong> skrin Game Over yang siap, butang Kembali di mana-mana, faktor kesukaran, ketiga-tiga burung kecil."
  },
  "c367f96a3991": {
   "en": "v0.9 crossing from the forest into the desert",
@@ -75,13 +83,9 @@
   "en": "The screenshots from the final report, May 2014. Press one to see it bigger.",
   "t": "Tangkapan skrin daripada laporan akhir, Mei 2014. Tekan salah satu untuk melihatnya lebih besar."
  },
- "d08f551fce09": {
-  "en": "The code has a manager for each job: sprites (spawning, moving and collisions), backgrounds (Deovandski's \"multiple background\" algorithm, where a scenario repeats 2, 4 or 6 times before another follows), and the HUD (score and stamina). The plan after the class was a version 1.0 for the Windows Phone Store in July 2014, with more backgrounds, obstacles, power-ups and challenges. <a href=\"/Superb-Hawk/v2/\" data-astro-cid-umcrrkwt=\"\">v2</a> is that plan, finished.",
-  "t": "Kodnya ada pengurus untuk setiap tugas: sprite (muncul, bergerak dan berlanggar), latar (algoritma \"pelbagai latar\" Deovandski, di mana satu senario berulang 2, 4 atau 6 kali sebelum senario lain menyusul) dan HUD (skor dan stamina). Rancangan selepas kursus ialah melancarkan versi 1.0 di Windows Phone Store pada Julai 2014, dengan lebih banyak latar, halangan, kuasa tambahan dan cabaran. <a href=\"/Superb-Hawk/v2/\" data-astro-cid-umcrrkwt=\"\">v2</a> ialah rancangan itu, yang kini siap."
- },
- "d2193bd3cb8d": {
-  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.9:</strong> the finished Game Over screen, the Back button everywhere, the difficulty factor, all three small birds.",
-  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.9:</strong> skrin Game Over yang siap, butang Kembali di mana-mana, faktor kesukaran, ketiga-tiga burung kecil."
+ "c7535705bbce": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.5:</strong> resources organised, an input counter, in-game debug text, the first background manager.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.5:</strong> sumber disusun, pembilang input, teks nyahpepijat dalam permainan, pengurus latar pertama."
  },
  "d2893b4c1d97": {
   "en": "The first logo, February 2014.",
@@ -107,13 +111,13 @@
   "en": "Play v0.9 again (v1)",
   "t": "Main v0.9 sekali lagi (v1)"
  },
+ "f473074cb6cf": {
+  "en": "The code has a manager for each job: sprites (spawning, moving and collisions), backgrounds (Deovandski's \"multiple background\" algorithm, where a scenario repeats 2, 4 or 6 times before another follows), and the HUD (score and stamina). The plan after the class was a version 1.0 for the Windows Phone Store in July 2014, with more backgrounds, obstacles, power-ups and challenges. <a href=\"/Superb-Hawk/v2/\" data-astro-cid-umcrrkwt=\"\">v2</a> is that plan, finished.",
+  "t": "Kodnya ada pengurus untuk setiap tugas: sprite (muncul, bergerak dan berlanggar), latar (algoritma \"pelbagai latar\" Deovandski, di mana satu senario berulang 2, 4 atau 6 kali sebelum senario lain menyusul) dan HUD (skor dan stamina). Rancangan selepas kursus ialah melancarkan versi 1.0 di Windows Phone Store pada Julai 2014, dengan lebih banyak latar, halangan, kuasa tambahan dan cabaran. <a href=\"/Superb-Hawk/v2/\" data-astro-cid-umcrrkwt=\"\">v2</a> ialah rancangan itu, yang kini siap."
+ },
  "f613207ee778": {
   "en": "The v0.9 Game Over screen with the score and a Play button",
   "t": "Skrin Game Over v0.9 dengan skor dan butang Play"
- },
- "f61c4c17ebe0": {
-  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.8:</strong> the game over state, obstacles by scenario, better background picking.",
-  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.8:</strong> keadaan tamat permainan, halangan mengikut senario, pemilihan latar yang lebih baik."
  },
  "fcbc55dc44b7": {
   "en": "How it was built",
@@ -122,9 +126,5 @@
  "fdade7855343": {
   "en": "The 2014 original · Superb Hawk",
   "t": "Versi asal 2014 · Superb Hawk"
- },
- "fe2acea1e723": {
-  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.6:</strong> the menu with pictures and buttons, random enemies, the score counter, new backgrounds.",
-  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.6:</strong> menu dengan gambar dan butang, musuh rawak, pembilang skor, latar baharu."
  }
 }

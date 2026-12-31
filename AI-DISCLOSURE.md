@@ -33,6 +33,7 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 | [src/lib/hawkSprite.ts](src/lib/hawkSprite.ts), [tools/game/hawk_sprite.py](tools/game/hawk_sprite.py) | The wings-up frame of the 2014 Hawk sprite sheet. | Shrunk by a script the AI wrote to 32 × 32 pixel art for the loading screen, keeping the drawing's own colours. Nothing drawn by hand. |
 | [public/icons/](public/icons), [public/icon.svg](public/icon.svg) | A frame of the 2014 Hawk sprite. | Made into app icons by the AI. |
 | [tools/](tools) | `i18n.ts` is a TypeScript port of [HusbandOutWorld's](https://github.com/Deovandski/HusbandOutWorld) `tools/i18n.py`. | Written by the AI. |
+| [public/link-preview.jpg](public/link-preview.jpg) | A screenshot of v2. | Laid out by the AI in HTML and CSS (`tools/link-preview.html`). |
 | [content/i18n](content/i18n) | The website's English. | **Translated by the AI**, segment by segment. Name spellings in each `glossary.json` follow the author's rule (by sound, never translated) and match HusbandOutWorld's. |
 | [.github/](.github) | The workflows of Deovandski's other repositories, and sinoi-the-fisherman's Godot export. | Written by the AI. |
 | [README.md](README.md), [CLAUDE.md](CLAUDE.md), [docs/](docs), [PRIVACY.md](PRIVACY.md), [SECURITY.md](SECURITY.md), this page | Patterns from Deovandski's other repositories. | Written by the AI, from [Deovandski-repo-template](https://github.com/Deovandski/Deovandski-repo-template). |

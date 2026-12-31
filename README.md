@@ -1,5 +1,7 @@
 # Superb Hawk
 
+[![Tests](https://raw.githubusercontent.com/Deovandski/Superb-Hawk/badges/tests.svg)](https://github.com/Deovandski/Superb-Hawk/actions/workflows/ci.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/Superb-Hawk/badges/coverage.svg)](https://github.com/Deovandski/Superb-Hawk/actions/workflows/ci.yml)
+
 > [!WARNING]
 > **Experimental stuff!** Deo is archiving his game dev learning in public: humble, failure-driven, and kept for good.
 
@@ -35,7 +37,7 @@ content/i18n/          the website's translations
 ## Build and run
 
 - **The game:** [Godot 4.7](https://godotengine.org). Open `game/project.godot` and press F5. Tests, screenshots and the web export: [game/README.md](game/README.md).
-- **The website:** Node 22. `npm ci`, then export the game into `public/play/` (see game/README.md), then `npm run check`, `npm run build` and `npm run preview`.
+- **The website:** Node 22. `npm ci`, then export the game into `public/play/` (see game/README.md), then `npm run check`, `npm test`, `npm run build` and `npm run preview`.
 - **Deploy:** every push to `main` runs the game tests, exports the game and deploys the site to GitHub Pages ([.github/workflows/pages.yml](.github/workflows/pages.yml)).
 
 The website itself follows [Deovandski-repo-template](https://github.com/Deovandski/Deovandski-repo-template): 15 languages translated ahead of time, a Settings gear, `llms.txt` for AI tools, and an installable app. Rules for working on it are in [CLAUDE.md](CLAUDE.md).

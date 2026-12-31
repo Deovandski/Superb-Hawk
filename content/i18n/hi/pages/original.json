@@ -11,9 +11,17 @@
   "en": "In the repository",
   "t": "रिपॉज़िटरी में"
  },
+ "12e72ff98e68": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.4:</strong> the first alpha, built from the prototypes.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.4:</strong> प्रोटोटाइप से बना पहला अल्फ़ा।"
+ },
  "1370ce442da7": {
   "en": "The CSCI 313 Game Project banner from the first status report",
   "t": "पहली स्टेटस रिपोर्ट का CSCI 313 Game Project बैनर"
+ },
+ "146f7ab0adf0": {
+  "en": "<a href=\"/Superb-Hawk/\" data-astro-cid-umcrrkwt=\"\">Home</a> › The 2014 original",
+  "t": "<a href=\"/Superb-Hawk/\" data-astro-cid-umcrrkwt=\"\">होम</a> › 2014 का मूल गेम"
  },
  "1803cea9c27b": {
   "en": "The 2014 original",
@@ -23,9 +31,9 @@
   "en": "v0.9 in pictures",
   "t": "तस्वीरों में v0.9"
  },
- "35e59166082e": {
-  "en": "<a href=\"/Superb-Hawk/\" data-astro-cid-umcrrkwt=\"\">Home</a> › The 2014 original",
-  "t": "<a href=\"/Superb-Hawk/\" data-astro-cid-umcrrkwt=\"\">होम</a> › 2014 का मूल गेम"
+ "34a2b49db7b4": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.1 to v0.3:</strong> prototypes, including \"Superb Owl\" with a scrolling background.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.1 से v0.3:</strong> प्रोटोटाइप, जिनमें स्क्रॉल होती पृष्ठभूमि वाला \"Superb Owl\" भी है।"
  },
  "42236ba4759d": {
   "en": "The 2014 tutorial screen: Movement, Goal, Collect and Obstacles",
@@ -35,14 +43,6 @@
   "en": "The design document's pitch: \"Superb Hawk is an infinite running platform where the player controls the height of the main character Hawk while it flies around eating birds and avoiding obstacles.\" Its catch phrase: \"Hawk! Hawk! Superb Hawk.\" It named Flappy Bird and Jetpack Joyride as inspirations.",
   "t": "डिज़ाइन दस्तावेज़ का परिचय: \"Superb Hawk एक अंतहीन दौड़ वाला प्लेटफ़ॉर्म गेम है, जिसमें खिलाड़ी मुख्य पात्र हॉक की ऊँचाई नियंत्रित करता है, जब वह पक्षियों को खाते और बाधाओं से बचते हुए उड़ता है।\" इसका नारा: \"Hawk! Hawk! Superb Hawk.\"। प्रेरणा के रूप में इसमें Flappy Bird और Jetpack Joyride का नाम है।"
  },
- "6bde4e7596de": {
-  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.1 to v0.3:</strong> prototypes, including \"Superb Owl\" with a scrolling background.",
-  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.1 से v0.3:</strong> प्रोटोटाइप, जिनमें स्क्रॉल होती पृष्ठभूमि वाला \"Superb Owl\" भी है।"
- },
- "6d06164eb909": {
-  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.4:</strong> the first alpha, built from the prototypes.",
-  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.4:</strong> प्रोटोटाइप से बना पहला अल्फ़ा।"
- },
  "71be7db4b0bd": {
   "en": "The city in v0.9, with its street lamps",
   "t": "v0.9 का शहर, अपनी स्ट्रीट लाइटों के साथ"
@@ -51,21 +51,29 @@
   "en": "Four iterations, from 19 February to 2 May 2014. The change log in the final report, in short:",
   "t": "चार चरण, 19 फ़रवरी से 2 मई 2014 तक। अंतिम रिपोर्ट का बदलाव लॉग, संक्षेप में:"
  },
- "80ccc65640ea": {
-  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.7:</strong> several backgrounds, obstacle type numbers, the stamina bar, collision detection, a new score system.",
-  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.7:</strong> कई पृष्ठभूमियाँ, बाधाओं के प्रकार के नंबर, स्टैमिना बार, टक्कर की पहचान, नया स्कोर सिस्टम।"
- },
- "8e8f754d0dc6": {
+ "8d7e0e7910ca": {
   "en": "The <a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\" data-astro-cid-umcrrkwt=\"\">legacy folder</a> keeps v0.9 as it was handed in: both Visual Studio solutions, the C# source, every sprite and background, the poster and a summary of the design document. Left out: the team members' names (at the owner's request), the licensed music (its license doesn't allow sharing the files), build output, older zipped versions and videos. Details are in its <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/legacy/README.md\" data-astro-cid-umcrrkwt=\"\">README</a>.",
   "t": "<a href=\"https://github.com/Deovandski/Superb-Hawk/tree/main/legacy\" data-astro-cid-umcrrkwt=\"\">legacy फ़ोल्डर</a> में v0.9 वैसा ही रखा है जैसा जमा किया गया था: दोनों Visual Studio सॉल्यूशन, C# सोर्स कोड, हर स्प्राइट और पृष्ठभूमि, पोस्टर और डिज़ाइन दस्तावेज़ का सार। जो बाहर रखा गया: टीम के सदस्यों के नाम (मालिक के अनुरोध पर), लाइसेंस वाला संगीत (उसका लाइसेंस फ़ाइलें साझा करने की अनुमति नहीं देता), बिल्ड आउटपुट, पुराने ज़िप संस्करण और वीडियो। विवरण इसकी <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/legacy/README.md\" data-astro-cid-umcrrkwt=\"\">README</a> में है।"
  },
- "9fbfe165f969": {
-  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.5:</strong> resources organised, an input counter, in-game debug text, the first background manager.",
-  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.5:</strong> संसाधन व्यवस्थित, एक इनपुट काउंटर, गेम में डीबग टेक्स्ट, पहला बैकग्राउंड मैनेजर।"
+ "90fc33c54774": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.6:</strong> the menu with pictures and buttons, random enemies, the score counter, new backgrounds.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.6:</strong> तस्वीरों और बटनों वाला मेनू, बेतरतीब दुश्मन, स्कोर काउंटर, नई पृष्ठभूमियाँ।"
+ },
+ "9a716758d29b": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.7:</strong> several backgrounds, obstacle type numbers, the stamina bar, collision detection, a new score system.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.7:</strong> कई पृष्ठभूमियाँ, बाधाओं के प्रकार के नंबर, स्टैमिना बार, टक्कर की पहचान, नया स्कोर सिस्टम।"
+ },
+ "ae785ede10b2": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.8:</strong> the game over state, obstacles by scenario, better background picking.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.8:</strong> गेम ओवर स्थिति, दृश्य के हिसाब से बाधाएँ, पृष्ठभूमि का बेहतर चुनाव।"
  },
  "b1797dfc9d30": {
   "en": "The in-game tutorial, April 2014.",
   "t": "गेम के अंदर का ट्यूटोरियल, अप्रैल 2014।"
+ },
+ "c1dcebaae090": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.9:</strong> the finished Game Over screen, the Back button everywhere, the difficulty factor, all three small birds.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.9:</strong> पूरी गेम ओवर स्क्रीन, हर जगह बैक बटन, कठिनाई का स्तर, तीनों छोटे पक्षी।"
  },
  "c367f96a3991": {
   "en": "v0.9 crossing from the forest into the desert",
@@ -75,13 +83,9 @@
   "en": "The screenshots from the final report, May 2014. Press one to see it bigger.",
   "t": "अंतिम रिपोर्ट के स्क्रीनशॉट, मई 2014। बड़ा देखने के लिए किसी एक को दबाएँ।"
  },
- "d08f551fce09": {
-  "en": "The code has a manager for each job: sprites (spawning, moving and collisions), backgrounds (Deovandski's \"multiple background\" algorithm, where a scenario repeats 2, 4 or 6 times before another follows), and the HUD (score and stamina). The plan after the class was a version 1.0 for the Windows Phone Store in July 2014, with more backgrounds, obstacles, power-ups and challenges. <a href=\"/Superb-Hawk/v2/\" data-astro-cid-umcrrkwt=\"\">v2</a> is that plan, finished.",
-  "t": "कोड में हर काम के लिए एक मैनेजर है: स्प्राइट (आना, चलना और टकराना), पृष्ठभूमि (Deovandski का \"कई पृष्ठभूमि\" वाला एल्गोरिदम, जिसमें एक दृश्य 2, 4 या 6 बार दोहराता है, फिर दूसरा आता है), और HUD (स्कोर और स्टैमिना)। कोर्स के बाद योजना जुलाई 2014 में Windows Phone Store पर संस्करण 1.0 लाने की थी, जिसमें ज़्यादा पृष्ठभूमियाँ, बाधाएँ, पावर-अप और चुनौतियाँ होतीं। <a href=\"/Superb-Hawk/v2/\" data-astro-cid-umcrrkwt=\"\">v2</a> वही योजना है, पूरी की हुई।"
- },
- "d2193bd3cb8d": {
-  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.9:</strong> the finished Game Over screen, the Back button everywhere, the difficulty factor, all three small birds.",
-  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.9:</strong> पूरी गेम ओवर स्क्रीन, हर जगह बैक बटन, कठिनाई का स्तर, तीनों छोटे पक्षी।"
+ "c7535705bbce": {
+  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.5:</strong> resources organised, an input counter, in-game debug text, the first background manager.",
+  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.5:</strong> संसाधन व्यवस्थित, एक इनपुट काउंटर, गेम में डीबग टेक्स्ट, पहला बैकग्राउंड मैनेजर।"
  },
  "d2893b4c1d97": {
   "en": "The first logo, February 2014.",
@@ -107,13 +111,13 @@
   "en": "Play v0.9 again (v1)",
   "t": "v0.9 फिर से खेलें (v1)"
  },
+ "f473074cb6cf": {
+  "en": "The code has a manager for each job: sprites (spawning, moving and collisions), backgrounds (Deovandski's \"multiple background\" algorithm, where a scenario repeats 2, 4 or 6 times before another follows), and the HUD (score and stamina). The plan after the class was a version 1.0 for the Windows Phone Store in July 2014, with more backgrounds, obstacles, power-ups and challenges. <a href=\"/Superb-Hawk/v2/\" data-astro-cid-umcrrkwt=\"\">v2</a> is that plan, finished.",
+  "t": "कोड में हर काम के लिए एक मैनेजर है: स्प्राइट (आना, चलना और टकराना), पृष्ठभूमि (Deovandski का \"कई पृष्ठभूमि\" वाला एल्गोरिदम, जिसमें एक दृश्य 2, 4 या 6 बार दोहराता है, फिर दूसरा आता है), और HUD (स्कोर और स्टैमिना)। कोर्स के बाद योजना जुलाई 2014 में Windows Phone Store पर संस्करण 1.0 लाने की थी, जिसमें ज़्यादा पृष्ठभूमियाँ, बाधाएँ, पावर-अप और चुनौतियाँ होतीं। <a href=\"/Superb-Hawk/v2/\" data-astro-cid-umcrrkwt=\"\">v2</a> वही योजना है, पूरी की हुई।"
+ },
  "f613207ee778": {
   "en": "The v0.9 Game Over screen with the score and a Play button",
   "t": "v0.9 की गेम ओवर स्क्रीन, स्कोर और Play बटन के साथ"
- },
- "f61c4c17ebe0": {
-  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.8:</strong> the game over state, obstacles by scenario, better background picking.",
-  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.8:</strong> गेम ओवर स्थिति, दृश्य के हिसाब से बाधाएँ, पृष्ठभूमि का बेहतर चुनाव।"
  },
  "fcbc55dc44b7": {
   "en": "How it was built",
@@ -122,9 +126,5 @@
  "fdade7855343": {
   "en": "The 2014 original · Superb Hawk",
   "t": "2014 का मूल गेम · Superb Hawk"
- },
- "fe2acea1e723": {
-  "en": "<strong data-astro-cid-umcrrkwt=\"\">v0.6:</strong> the menu with pictures and buttons, random enemies, the score counter, new backgrounds.",
-  "t": "<strong data-astro-cid-umcrrkwt=\"\">v0.6:</strong> तस्वीरों और बटनों वाला मेनू, बेतरतीब दुश्मन, स्कोर काउंटर, नई पृष्ठभूमियाँ।"
  }
 }

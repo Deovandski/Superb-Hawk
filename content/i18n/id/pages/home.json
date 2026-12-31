@@ -3,10 +3,6 @@
   "en": "Skip to content",
   "t": "Langsung ke konten"
  },
- "0c8df973e24e": {
-  "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
-  "t": "Pilihan Bahasa dan Ukuran teks Anda hanya disimpan di peramban ini, agar situs mengingatnya di kunjungan berikutnya. Pilihan itu tidak pernah meninggalkan perangkat Anda."
- },
  "37c4cbd170f8": {
   "en": "From 2014, back in 2026",
   "t": "Dari 2014, kembali di 2026"
@@ -19,17 +15,9 @@
   "en": "Two ways to play",
   "t": "Dua cara bermain"
  },
- "4df02cc740c3": {
-  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
-  "t": "Agar bisa dibuka tanpa koneksi, situs ini menyimpan salinan halaman yang Anda kunjungi, beserta gaya dan skripnya, di penyimpanan peramban Anda. Gambar tidak pernah disimpan. Salinan tetap di perangkat Anda dan tidak pernah dikirim ke mana pun; menghapus data situs akan menghapusnya."
- },
  "502f253ee02d": {
   "en": "Hawk is a young bird who has to leave the nest and eat or starve. Hold to fly up, let go to glide, catch the small birds and dodge everything else. Superb Hawk was a college game made in 2014; here it is again, playable in your browser.",
   "t": "Hawk adalah burung muda yang harus meninggalkan sarang dan makan, atau ia akan kelaparan. Tahan untuk terbang naik, lepaskan untuk melayang, tangkap burung-burung kecil, dan hindari semua yang lain. Superb Hawk adalah gim kuliah yang dibuat pada 2014; kini ia hadir lagi, bisa dimainkan di peramban Anda."
- },
- "8c4e04a9af50": {
-  "en": "v2 saves your progress in this browser only: best score and distance, the food you've collected, Hawk Market upgrades and power-ups bought for the next flight, challenges done, the kinds of obstacles you've flown into, and your music and sound switches. v1 saves nothing. Sharing a score from v2 opens your device's own share sheet (or copies the text); the game itself sends nothing anywhere. v2's Credits screen has a button that erases its saved progress.",
-  "t": "v2 menyimpan kemajuan Anda hanya di peramban ini: skor dan jarak terbaik, makanan yang Anda kumpulkan, peningkatan dari Hawk Market dan power-up yang dibeli untuk penerbangan berikutnya, tantangan yang selesai, jenis rintangan yang pernah Anda tabrak, serta sakelar musik dan suara. v1 tidak menyimpan apa pun. Membagikan skor dari v2 membuka menu berbagi milik perangkat Anda sendiri (atau menyalin teksnya); gim itu sendiri tidak mengirim apa pun ke mana pun. Layar kredit v2 punya tombol untuk menghapus kemajuan yang tersimpan."
  },
  "8d124782277c": {
   "en": "v1: the 2014 game, as it was",
@@ -54,10 +42,6 @@
  "e70473fb2f22": {
   "en": "Superb Hawk began in spring 2014 as a group project for CSCI 313 at North Dakota State University, made with XNA for Windows Phone. See the original: its screenshots, poster, logo, how it was built, and what's kept in the repository.",
   "t": "Superb Hawk dimulai pada musim semi 2014 sebagai proyek kelompok mata kuliah CSCI 313 di North Dakota State University, dibuat dengan XNA untuk Windows Phone. Lihat versi aslinya: tangkapan layar, poster, logo, cara pembuatannya, dan apa saja yang disimpan di repositori."
- },
- "e98e8b1ba5b9": {
-  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>.",
-  "t": "Situs ini tidak memakai cookie, analitik, atau iklan. Situs ini di-hosting di GitHub Pages, jadi <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> melihat alamat IP Anda saat mengirim halamannya. Pertanyaan bisa diajukan di <a href=\"https://github.com/Deovandski/Superb-Hawk/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>."
  },
  "f07a6fefe158": {
   "en": "Superb Hawk, a 2014 college game about a hungry young hawk, brought back to play in the browser: the original as it was (v1) and the full game its design asked for (v2).",

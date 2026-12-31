@@ -10,6 +10,8 @@ The Settings menu (the gear, top right) saves your Language and Text size choice
 
 **Offline copies.** So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser's Cache Storage. Images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.
 
+**Master reset.** Settings › **Master reset** removes everything above from the browser at once: your settings and the offline copies. It asks first. Your progress in v2 stays: the **Reset saved progress** button on its Credits screen removes that. It touches nothing that Deovandski's other websites saved, and nothing is sent anywhere.
+
 The website is also offered in other languages. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top.
 
 ## The games
