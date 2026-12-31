@@ -1,11 +1,23 @@
 {
+ "00b7051632fd": {
+  "en": "Share this page",
+  "t": "Compartir esta página"
+ },
  "09972524c11e": {
   "en": "Previous photo",
   "t": "Foto anterior"
  },
+ "0ad489992e9d": {
+  "en": "That is your settings and the pages saved for offline.",
+  "t": "Es decir, tus ajustes y las páginas guardadas para usar sin conexión."
+ },
  "15c61d430df1": {
   "en": "You’re using the installed app.",
   "t": "Estás usando la aplicación instalada."
+ },
+ "1e50990fb8a1": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "Enlace copiado. Pégalo donde quieras."
  },
  "3cc6e124a8e4": {
   "en": "Text size",
@@ -15,9 +27,25 @@
   "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">MIT license</a>.",
   "t": "Hecho por <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Código bajo la <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">licencia MIT</a>."
  },
+ "5109a4cb080f": {
+  "en": "This removes everything this website keeps in this browser. It then opens as if for the first time. It can’t be undone.",
+  "t": "Esto elimina todo lo que este sitio web guarda en este navegador. Después se abre como si fuera la primera vez. No se puede deshacer."
+ },
+ "554ec65970f7": {
+  "en": "There is no connection, and the website can’t open again without one. Nothing was removed.",
+  "t": "No hay conexión, y sin ella el sitio web no puede volver a abrirse. No se ha eliminado nada."
+ },
+ "898b7e2f142c": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/Superb-Hawk/privacy/\">Privacy</a>.",
+  "t": "Hecho con ayuda de IA a partir de los originales del autor: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">declaración sobre IA</a>. <a href=\"/Superb-Hawk/privacy/\">Privacidad</a>."
+ },
  "89b86ab0e66f": {
   "en": "Language",
   "t": "Idioma"
+ },
+ "89cce8c8a597": {
+  "en": "Reset everything",
+  "t": "Restablecer todo"
  },
  "8f26c6520d61": {
   "en": "Loading",
@@ -35,10 +63,6 @@
   "en": "Enlarge",
   "t": "Ampliar"
  },
- "b9cb8c5b1ef0": {
-  "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>",
-  "t": "Espera un segundo<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>"
- },
  "bbfa773e5a63": {
   "en": "Close",
   "t": "Cerrar"
@@ -47,9 +71,17 @@
   "en": "Installed! Open it from your home screen or app list.",
   "t": "¡Instalada! Ábrela desde la pantalla de inicio o la lista de aplicaciones."
  },
+ "bf218730a9e9": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "No se ha podido compartir aquí. La dirección es {url}"
+ },
  "c7f73bb54d92": {
   "en": "Settings",
   "t": "Ajustes"
+ },
+ "c88a312fc445": {
+  "en": "Start as new",
+  "t": "Empezar de cero"
  },
  "ccd62e5d37a0": {
   "en": "To install it, open this page in Chrome, Edge or Samsung Internet. On iPhone or iPad: Share, then Add to Home Screen.",
@@ -59,9 +91,17 @@
   "en": "Privacy",
   "t": "Privacidad"
  },
+ "cfcc82e728f4": {
+  "en": "Reset everything?",
+  "t": "¿Restablecer todo?"
+ },
  "d01d900383e4": {
   "en": "Photo",
   "t": "Foto"
+ },
+ "d29f9d420fd0": {
+  "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>",
+  "t": "Espera un momento<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>"
  },
  "d36880a182c5": {
   "en": "Want a language added?",
@@ -71,13 +111,25 @@
   "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
   "t": "En iPhone o iPad: toca Compartir y luego Añadir a pantalla de inicio."
  },
+ "e2670601b453": {
+  "en": "Superb Hawk",
+  "t": "Superb Hawk"
+ },
  "e5f79aa13bd5": {
   "en": "Install app",
   "t": "Instalar aplicación"
  },
- "f254171c8443": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/Superb-Hawk/#privacy\">Privacy</a>.",
-  "t": "Hecho con ayuda de IA a partir de los originales del autor: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">declaración sobre IA</a>. <a href=\"/Superb-Hawk/#privacy\">Privacidad</a>."
+ "f6f551093606": {
+  "en": "Keep everything",
+  "t": "Conservar todo"
+ },
+ "f87f7bf69fdc": {
+  "en": "The browser refused, so some things may still be there. Clearing the site’s data in the browser’s own settings removes them.",
+  "t": "El navegador se ha negado, así que puede que algunas cosas sigan ahí. Si borras los datos del sitio en los ajustes del propio navegador, se eliminan."
+ },
+ "fbb688209bea": {
+  "en": "Master reset",
+  "t": "Restablecimiento total"
  },
  "fc4a695f02a8": {
   "en": "App",

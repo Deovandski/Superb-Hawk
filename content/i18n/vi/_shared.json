@@ -1,11 +1,23 @@
 {
+ "00b7051632fd": {
+  "en": "Share this page",
+  "t": "Chia sẻ trang này"
+ },
  "09972524c11e": {
   "en": "Previous photo",
   "t": "Ảnh trước"
  },
+ "0ad489992e9d": {
+  "en": "That is your settings and the pages saved for offline.",
+  "t": "Đó là cài đặt của bạn và các trang đã lưu để dùng ngoại tuyến."
+ },
  "15c61d430df1": {
   "en": "You’re using the installed app.",
   "t": "Bạn đang dùng ứng dụng đã cài."
+ },
+ "1e50990fb8a1": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "Đã sao chép liên kết. Dán vào bất cứ đâu."
  },
  "3cc6e124a8e4": {
   "en": "Text size",
@@ -15,9 +27,25 @@
   "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">MIT license</a>.",
   "t": "Thực hiện bởi <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Mã nguồn theo <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/LICENSE\">giấy phép MIT</a>."
  },
+ "5109a4cb080f": {
+  "en": "This removes everything this website keeps in this browser. It then opens as if for the first time. It can’t be undone.",
+  "t": "Thao tác này xóa mọi thứ mà trang web này lưu trong trình duyệt này. Sau đó trang web sẽ mở ra như lần đầu tiên. Không thể hoàn tác."
+ },
+ "554ec65970f7": {
+  "en": "There is no connection, and the website can’t open again without one. Nothing was removed.",
+  "t": "Không có kết nối, và trang web không thể mở lại nếu thiếu kết nối. Chưa có gì bị xóa."
+ },
+ "898b7e2f142c": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/Superb-Hawk/privacy/\">Privacy</a>.",
+  "t": "Được làm với sự hỗ trợ của AI từ bản gốc của tác giả: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">công bố về AI</a>. <a href=\"/Superb-Hawk/privacy/\">Quyền riêng tư</a>."
+ },
  "89b86ab0e66f": {
   "en": "Language",
   "t": "Ngôn ngữ"
+ },
+ "89cce8c8a597": {
+  "en": "Reset everything",
+  "t": "Đặt lại mọi thứ"
  },
  "8f26c6520d61": {
   "en": "Loading",
@@ -35,10 +63,6 @@
   "en": "Enlarge",
   "t": "Phóng to"
  },
- "b9cb8c5b1ef0": {
-  "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>",
-  "t": "Chờ một chút nhé<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>"
- },
  "bbfa773e5a63": {
   "en": "Close",
   "t": "Đóng"
@@ -47,9 +71,17 @@
   "en": "Installed! Open it from your home screen or app list.",
   "t": "Đã cài xong! Mở nó từ màn hình chính hoặc danh sách ứng dụng."
  },
+ "bf218730a9e9": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "Không chia sẻ được ở đây. Địa chỉ là {url}"
+ },
  "c7f73bb54d92": {
   "en": "Settings",
   "t": "Cài đặt"
+ },
+ "c88a312fc445": {
+  "en": "Start as new",
+  "t": "Bắt đầu lại từ đầu"
  },
  "ccd62e5d37a0": {
   "en": "To install it, open this page in Chrome, Edge or Samsung Internet. On iPhone or iPad: Share, then Add to Home Screen.",
@@ -59,9 +91,17 @@
   "en": "Privacy",
   "t": "Quyền riêng tư"
  },
+ "cfcc82e728f4": {
+  "en": "Reset everything?",
+  "t": "Đặt lại mọi thứ?"
+ },
  "d01d900383e4": {
   "en": "Photo",
   "t": "Ảnh"
+ },
+ "d29f9d420fd0": {
+  "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>",
+  "t": "Chờ một chút nhé<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>"
  },
  "d36880a182c5": {
   "en": "Want a language added?",
@@ -71,13 +111,25 @@
   "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
   "t": "Trên iPhone hoặc iPad: chạm Chia sẻ, rồi Thêm vào MH chính."
  },
+ "e2670601b453": {
+  "en": "Superb Hawk",
+  "t": "Superb Hawk"
+ },
  "e5f79aa13bd5": {
   "en": "Install app",
   "t": "Cài đặt ứng dụng"
  },
- "f254171c8443": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/Superb-Hawk/#privacy\">Privacy</a>.",
-  "t": "Được làm với sự hỗ trợ của AI từ bản gốc của tác giả: <a href=\"https://github.com/Deovandski/Superb-Hawk/blob/main/AI-DISCLOSURE.md\">công bố về AI</a>. <a href=\"/Superb-Hawk/#privacy\">Quyền riêng tư</a>."
+ "f6f551093606": {
+  "en": "Keep everything",
+  "t": "Giữ lại mọi thứ"
+ },
+ "f87f7bf69fdc": {
+  "en": "The browser refused, so some things may still be there. Clearing the site’s data in the browser’s own settings removes them.",
+  "t": "Trình duyệt đã từ chối, nên có thể vẫn còn vài thứ. Xóa dữ liệu của trang web trong phần cài đặt của chính trình duyệt sẽ xóa chúng."
+ },
+ "fbb688209bea": {
+  "en": "Master reset",
+  "t": "Đặt lại toàn bộ"
  },
  "fc4a695f02a8": {
   "en": "App",
