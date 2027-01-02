@@ -10,8 +10,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
@@ -24,6 +22,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    permissions:
+      contents: read
+      pages: read        # is Pages on, and at which address
     outputs:
       pages: ${{ steps.pages.outputs.on }}
     steps:
@@ -148,6 +149,9 @@ jobs:
     if: needs.build.outputs.pages == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:         # only this job can publish; it runs no code of the repo or its packages
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
