@@ -1,6 +1,6 @@
 # Superb Hawk
 
-[![Tests](https://raw.githubusercontent.com/Deovandski/Superb-Hawk/badges/tests.svg)](https://github.com/Deovandski/Superb-Hawk/actions/workflows/ci.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/Superb-Hawk/badges/coverage.svg)](https://github.com/Deovandski/Superb-Hawk/actions/workflows/ci.yml)
+[![Group](https://raw.githubusercontent.com/Deovandski/Superb-Hawk/badges/group.svg)](https://github.com/Deovandski/Repo-Badges#who-uses-it) [![Tests](https://raw.githubusercontent.com/Deovandski/Superb-Hawk/badges/tests.svg)](https://github.com/Deovandski/Superb-Hawk/actions/workflows/ci.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/Superb-Hawk/badges/coverage.svg)](https://github.com/Deovandski/Superb-Hawk/actions/workflows/ci.yml)
 
 > [!WARNING]
 > **Experimental stuff!** Deo is archiving his game dev learning in public: humble, failure-driven, and kept for good.
